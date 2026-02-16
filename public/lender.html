@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lender Dashboard - SkillFi</title>
+
+    <!-- Fonts -->
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#CCFF00', // Acid Lime
+                            dim: '#b3e600',
+                            dark: '#0A0A0A',
+                            surface: '#111111',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Clash Display', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-card {
+            background: rgba(20, 20, 20, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+    </style>
+</head>
+
+<body class="h-screen flex flex-col overflow-hidden selection:bg-brand selection:text-black">
+
+    <!-- Navbar -->
+    <nav class="border-b border-white/5 bg-[#080808]/80 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-3 group">
+                <div
+                    class="w-10 h-10 bg-brand rounded-full flex items-center justify-center font-display font-bold text-black text-xl group-hover:scale-105 transition-transform">
+                    S</div>
+                <span class="font-display font-bold text-xl">SkillFi <span
+                        class="text-white/40 font-normal">Lender</span></span>
+            </a>
+            <div class="flex items-center gap-4">
+                <div class="hidden md:flex flex-col items-end mr-2">
+                    <span class="text-[10px] text-white/40 font-mono tracking-widest uppercase">Pool Contract</span>
+                    <div class="flex items-center gap-2">
+                        <span class="text-xs text-brand font-mono" id="pool-address-display">Loading...</span>
+                        <i class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></i>
+                    </div>
+                </div>
+                <button id="btn-connect" onclick="connectLender()"
+                    class="px-5 py-2.5 bg-white/10 hover:bg-white/20 border border-white/10 rounded-xl font-mono text-sm transition-all flex items-center gap-2">
+                    <i data-lucide="wallet" class="w-4 h-4"></i>
+                    <span>Connect Wallet</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-1 overflow-y-auto relative p-6">
+        <div class="max-w-7xl mx-auto space-y-8">
+
+            <!-- Hero Stats -->
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+                <div class="glass-card p-6 rounded-2xl md:col-span-2 relative overflow-hidden group">
+                    <div
+                        class="absolute right-0 top-0 w-32 h-32 bg-brand/10 rounded-full blur-3xl -mr-10 -mt-10 group-hover:bg-brand/20 transition-all">
+                    </div>
+                    <div class="text-white/40 text-xs font-mono uppercase tracking-wider mb-2">Total Value Locked (TVL)
+                    </div>
+                    <div class="text-4xl font-display font-bold flex items-end gap-2">
+                        $<span id="stat-tvl">0.00</span>
+                        <span class="text-xs font-mono text-brand mb-2">+5.2% APY</span>
+                    </div>
+                </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="text-white/40 text-xs font-mono uppercase tracking-wider mb-2">My Liquidity</div>
+                    <div class="text-2xl font-display font-bold text-white">$<span id="stat-my-liquidity">0.00</span>
+                    </div>
+                    <div class="text-xs text-white/30 mt-1">~ <span id="stat-share-pct">0</span>% of Pool</div>
+                </div>
+                <div class="glass-card p-6 rounded-2xl">
+                    <div class="text-white/40 text-xs font-mono uppercase tracking-wider mb-2">Earnings</div>
+                    <div class="text-2xl font-display font-bold text-brand">+$<span id="stat-earnings">0.00</span></div>
+                    <div class="text-xs text-white/30 mt-1">Lifetime</div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <!-- Main Action: Deposit -->
+                <div class="lg:col-span-2 glass-card p-8 rounded-3xl">
+                    <div class="flex items-center justify-between mb-8">
+                        <h2 class="text-2xl font-display font-bold">Supply Liquidity</h2>
+
+                        <!-- Currency Toggle (Visual Only) -->
+                        <div class="flex bg-white/5 p-1 rounded-lg border border-white/5">
+                            <button
+                                class="px-3 py-1 bg-brand text-black rounded-md text-xs font-bold font-mono">USD</button>
+                            <button
+                                class="px-3 py-1 text-white/50 hover:text-white rounded-md text-xs font-bold font-mono">INR</button>
+                            <button
+                                class="px-3 py-1 text-white/50 hover:text-white rounded-md text-xs font-bold font-mono">EUR</button>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <label class="block text-xs font-mono uppercase text-white/40 mb-2">Deposit Amount</label>
+                            <div class="relative">
+                                <input type="number" id="deposit-amount"
+                                    class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-4 text-2xl font-display focus:border-brand/50 focus:outline-none transition-colors"
+                                    placeholder="0.00">
+                                <div
+                                    class="absolute right-4 top-1/2 -translate-y-1/2 text-sm font-bold text-white/30 pointer-events-none">
+                                    USDC</div>
+                            </div>
+                            <div class="flex justify-between mt-2 px-1">
+                                <span class="text-xs text-white/30">Wallet Balance: $<span
+                                        id="wallet-bal">0.00</span></span>
+                                <button onclick="setMaxDeposit()"
+                                    class="text-xs text-brand font-bold hover:underline">MAX</button>
+                            </div>
+
+                            <div class="mt-8 space-y-3">
+                                <div class="flex justify-between text-sm">
+                                    <span class="text-white/40">Proj. Weekly Yield</span>
+                                    <span class="text-brand font-mono">~$1.24</span>
+                                </div>
+                                <div class="flex justify-between text-sm">
+                                    <span class="text-white/40">Risk Rating</span>
+                                    <span class="text-green-400 font-mono">LOW (AA)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="bg-white/5 rounded-2xl p-6 flex flex-col justify-center border border-white/5">
+                            <h3 class="font-bold text-white mb-4">How it works</h3>
+                            <ul class="space-y-3 text-sm text-white/60">
+                                <li class="flex gap-2"><i data-lucide="check-circle"
+                                        class="w-4 h-4 text-brand"></i>Funds are pooled to diversify risk.</li>
+                                <li class="flex gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand"></i>Earn
+                                    interest from every borrower.</li>
+                                <li class="flex gap-2"><i data-lucide="check-circle"
+                                        class="w-4 h-4 text-brand"></i>Withdraw liquidity at any time.</li>
+                            </ul>
+                            <button onclick="handleDeposit()" id="btn-deposit"
+                                class="mt-6 w-full py-4 bg-brand text-black font-bold rounded-xl hover:scale-[1.02] transition-transform shadow-[0_0_20px_rgba(204,255,0,0.2)]">
+                                Confirm Deposit
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Withdraw Section -->
+                <div class="glass-card p-8 rounded-3xl flex flex-col">
+                    <h2 class="text-xl font-display font-bold mb-6">Withdraw</h2>
+                    <div class="flex-1 flex flex-col justify-center">
+                        <label class="block text-xs font-mono uppercase text-white/40 mb-2">Withdraw Amount</label>
+                        <div class="relative mb-4">
+                            <input type="number" id="withdraw-amount"
+                                class="w-full bg-black/40 border border-white/10 rounded-xl px-4 py-3 text-xl font-display focus:border-brand/50 focus:outline-none transition-colors"
+                                placeholder="0.00">
+                            <div
+                                class="absolute right-4 top-1/2 -translate-y-1/2 text-sm font-bold text-white/30 pointer-events-none">
+                                USDC</div>
+                        </div>
+                        <button onclick="handleWithdraw()" id="btn-withdraw"
+                            class="w-full py-3 bg-white/10 text-white font-bold rounded-xl hover:bg-white/20 border border-white/10 transition-colors">
+                            Withdraw Funds
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pending Loans Section -->
+            <div class="glass-card p-6 rounded-3xl">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-xl font-display font-bold">Pending Loan Requests</h2>
+                    <span class="text-xs text-brand font-mono px-3 py-1 bg-brand/10 rounded-full">Action Required</span>
+                </div>
+                <!-- Container for JS Injection -->
+                <div id="pending-loans-container" class="space-y-3">
+                    <div class="text-center text-white/30 py-4 italic">Connect wallet to view pending requests...</div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <!-- Ethers.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <!-- Contracts Config -->
+    <script src="contracts-config.js"></script>
+    <script type="module">
+        import { LoanService, NotificationService, LenderService, db } from './firebase.js';
+        import { collection, query, where, getDocs, updateDoc, doc, serverTimestamp, onSnapshot, orderBy } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+
+        lucide.createIcons();
+
+        // ------------------ LENDER LOGIC ------------------
+
+        let provider, signer, userAddress;
+
+        // Stats State
+        let stats = {
+            deposited: 0,
+            earnings: 0,
+            walletBalance: 5000 // Mock wallet balance for demo
+        };
+
+        async function init() {
+            if (window.SkillFiContracts?.LENDING_POOL_ADDRESS) {
+                document.getElementById('pool-address-display').innerText = window.SkillFiContracts.LENDING_POOL_ADDRESS.substring(0, 8) + "...";
+            }
+            const cachedWallet = localStorage.getItem('skillfi_wallet');
+            if (cachedWallet && window.ethereum) {
+                connectLender(true);
+            }
+            updateUI();
+        }
+
+        async function setupNotifications(wallet) {
+            const q = query(
+                collection(db, "notifications"),
+                where("wallet", "==", wallet.toLowerCase()),
+                where("read", "==", false),
+                orderBy("timestamp", "desc")
+            );
+
+            onSnapshot(q, (snapshot) => {
+                snapshot.docChanges().forEach((change) => {
+                    if (change.type === "added") {
+                        const notif = change.doc.data();
+                        // Assume a global showToast exists or use alert
+                        alert(`${notif.title}: ${notif.message}`);
+                    }
+                });
+            });
+        }
+
+        async function connectLender(silent = false) {
+            if (typeof window.ethereum === 'undefined') {
+                if (!silent) alert("Metamask is not installed!");
+                return;
+            }
+
+            try {
+                const accounts = await window.ethereum.request({ method: 'eth_requestAccounts' });
+                if (!accounts || accounts.length === 0) {
+                    if (!silent) alert("No accounts found. Please unlock your wallet.");
+                    return;
+                }
+
+                userAddress = accounts[0];
+                document.getElementById('btn-connect').innerHTML = `<i data-lucide="user" class="w-4 h-4"></i> ${userAddress.substring(0, 6)}...`;
+                lucide.createIcons();
+
+                if (typeof ethers !== 'undefined') {
+                    provider = new ethers.BrowserProvider(window.ethereum);
+                    signer = await provider.getSigner();
+                }
+
+                localStorage.setItem('skillfi_wallet', userAddress);
+
+                // Fetch Profile
+                const profile = await LenderService.getProfile(userAddress);
+                stats.deposited = profile.totalDeposited || 0;
+                stats.earnings = profile.totalEarnings || 0;
+
+                updateUI();
+                fetchPendingLoans();
+                setupNotifications(userAddress);
+
+            } catch (e) {
+                console.error("Connection Error:", e);
+                if (!silent) alert("Connection Failed");
+            }
+        }
+
+        async function fetchPendingLoans() {
+            const container = document.getElementById('pending-loans-container');
+            if (!container) return;
+
+            try {
+                // --- FIREBASE INTEGRATION ---
+                const q = query(collection(db, "loans"), where("status", "==", "pending"));
+                const querySnapshot = await getDocs(q);
+
+                const requests = [];
+                querySnapshot.forEach((doc) => {
+                    requests.push({ id: doc.id, ...doc.data() });
+                });
+
+                const html = requests.map(r => `
+                    <div class="flex items-center justify-between p-4 bg-white/5 border border-white/5 rounded-xl hover:border-brand/30 transition-all mb-3">
+                        <div>
+                            <div class="flex items-center gap-2 mb-1">
+                                <span class="text-xs font-mono text-brand">REQ #${r.id.substring(0, 6)}</span>
+                                <span class="text-xs text-white/40">• ${r.createdAt?.toDate().toLocaleDateString() || 'Recently'}</span>
+                            </div>
+                            <div class="font-bold text-lg">$${r.amount} <small class="text-white/40 font-normal">USDC</small></div>
+                            <div class="text-xs text-white/50">Borrower: ${r.borrower.substring(0, 8)}... • Purpose: ${r.purpose}</div>
+                        </div>
+                        <button onclick="approveLoan('${r.id}')" class="px-4 py-2 bg-brand text-black font-bold text-sm rounded-lg hover:bg-white hover:text-black transition-colors flex items-center gap-2">
+                            <i data-lucide="check-circle" class="w-4 h-4"></i> Approve
+                        </button>
+                    </div>
+                `).join('');
+
+                container.innerHTML = html || '<div class="text-center text-white/30 py-4">No pending requests</div>';
+                lucide.createIcons();
+            } catch (e) {
+                console.error("Failed to fetch loans from Firebase", e);
+                container.innerHTML = '<div class="text-center text-red-500 py-4 italic text-sm">Offline: Using Local Persistence</div>';
+            }
+        }
+
+        async function approveLoan(id) {
+            if (!confirm(`Approve Loan Request #${id}? Funds will be transferred from Pool.`)) return;
+
+            try {
+                // --- FIREBASE INTEGRATION ---
+                const loanRef = doc(db, "loans", id);
+                await updateDoc(loanRef, {
+                    status: 'active',
+                    approvedAt: serverTimestamp(),
+                    approvedBy: userAddress
+                });
+
+                // Notify borrower
+                const loanSnap = await getDocs(query(collection(db, "loans"), where("id", "==", id))); // Note: id is docId
+                // In our logic we don't have borrower address easily without fetching doc
+                // Let's assume we fetch it
+                const loanData = (await (await getDocs(query(collection(db, "loans"), where("__name__", "==", id)))).docs[0]).data();
+                await NotificationService.send(loanData.borrower, "Loan Approved", `Your request for $${loanData.amount} has been funded!`, 'success');
+
+                alert(`Loan Approved! Transaction broadcasted.`);
+                fetchPendingLoans();
+            } catch (e) {
+                console.error("Approval failed", e);
+                alert("Approval failed: " + e.message);
+            }
+        }
+
+        function updateUI() {
+            document.getElementById('stat-my-liquidity').innerText = stats.deposited.toFixed(2);
+            document.getElementById('stat-tvl').innerText = (124500 + stats.deposited).toLocaleString();
+            document.getElementById('stat-earnings').innerText = stats.earnings.toFixed(2);
+            document.getElementById('wallet-bal').innerText = (stats.walletBalance - stats.deposited).toFixed(2);
+            document.getElementById('stat-share-pct').innerText = stats.deposited > 0 ? ((stats.deposited / (124500 + stats.deposited)) * 100).toFixed(4) : "0";
+        }
+
+        window.connectLender = connectLender;
+        window.approveLoan = approveLoan;
+        window.setMaxDeposit = () => {
+            const avail = stats.walletBalance - stats.deposited;
+            document.getElementById('deposit-amount').value = avail;
+        };
+
+        window.handleDeposit = async () => {
+            if (!userAddress) return alert("Connect Wallet First");
+            const btn = document.getElementById('btn-deposit');
+            const amt = parseFloat(document.getElementById('deposit-amount').value);
+            if (!amt || amt <= 0) return alert("Enter amount");
+            if (amt > (stats.walletBalance - stats.deposited)) return alert("Insufficient Balance");
+            btn.disabled = true;
+            btn.innerText = "Depositing...";
+
+            try {
+                // --- FIREBASE INTEGRATION ---
+                await LenderService.updateStats(userAddress, amt);
+                stats.deposited += amt;
+                updateUI();
+
+                alert("Deposit Successful!");
+            } catch (e) {
+                console.error(e);
+                alert("Deposit failed");
+            } finally {
+                btn.disabled = false;
+                btn.innerText = "Confirm Deposit";
+                document.getElementById('deposit-amount').value = "";
+            }
+        };
+
+        window.handleWithdraw = async () => {
+            if (!userAddress) return alert("Connect Wallet First");
+            const amt = parseFloat(document.getElementById('withdraw-amount').value);
+            if (!amt || amt > stats.deposited) return alert("Invalid Amount");
+            if (confirm("Withdraw USDC?")) {
+                try {
+                    await LenderService.updateStats(userAddress, -amt);
+                    stats.deposited -= amt;
+                    updateUI();
+                    document.getElementById('withdraw-amount').value = "";
+                    alert("Withdrawal Successful.");
+                } catch (e) {
+                    console.error(e);
+                    alert("Withdrawal failed");
+                }
+            }
+        };
+
+        window.onload = init;
+    </script>
+    </script>
+    <script src="notification.js"></script>
+</body>
+
+</html>

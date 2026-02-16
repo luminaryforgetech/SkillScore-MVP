@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1601,
+    "question": "What is the primary role of civil engineering?",
+    "options": [
+      "Designing computer systems",
+      "Designing and constructing infrastructure",
+      "Developing chemical processes",
+      "Manufacturing mechanical parts"
+    ],
+    "answer": "Designing and constructing infrastructure",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1602,
+    "question": "Which material is most commonly used in concrete?",
+    "options": [
+      "Steel",
+      "Cement",
+      "Glass",
+      "Wood"
+    ],
+    "answer": "Cement",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1603,
+    "question": "What does RCC stand for?",
+    "options": [
+      "Reinforced Cement Concrete",
+      "Rigid Concrete Construction",
+      "Rapid Civil Construction",
+      "Reinforced Composite Concrete"
+    ],
+    "answer": "Reinforced Cement Concrete",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1604,
+    "question": "Which test is used to measure the workability of concrete?",
+    "options": [
+      "Tensile test",
+      "Compression test",
+      "Slump test",
+      "Hardness test"
+    ],
+    "answer": "Slump test",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1605,
+    "question": "What is the main function of a foundation?",
+    "options": [
+      "Improve aesthetics",
+      "Transfer load safely to the ground",
+      "Increase building height",
+      "Provide ventilation"
+    ],
+    "answer": "Transfer load safely to the ground",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1606,
+    "question": "Which type of load is due to the weight of the structure itself?",
+    "options": [
+      "Live load",
+      "Wind load",
+      "Dead load",
+      "Seismic load"
+    ],
+    "answer": "Dead load",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1607,
+    "question": "What is curing of concrete?",
+    "options": [
+      "Mixing materials",
+      "Maintaining moisture for strength gain",
+      "Removing formwork",
+      "Painting the surface"
+    ],
+    "answer": "Maintaining moisture for strength gain",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1608,
+    "question": "Which instrument is used for measuring horizontal angles in surveying?",
+    "options": [
+      "Level",
+      "Theodolite",
+      "Plumb bob",
+      "Chain"
+    ],
+    "answer": "Theodolite",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1609,
+    "question": "What is the standard unit of stress?",
+    "options": [
+      "Newton",
+      "Pascal",
+      "Joule",
+      "Watt"
+    ],
+    "answer": "Pascal",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1610,
+    "question": "Which structure is designed to store water?",
+    "options": [
+      "Bridge",
+      "Tunnel",
+      "Dam",
+      "Road"
+    ],
+    "answer": "Dam",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1611,
+    "question": "What is the main purpose of reinforcement in concrete?",
+    "options": [
+      "Increase weight",
+      "Improve tensile strength",
+      "Reduce cost",
+      "Improve appearance"
+    ],
+    "answer": "Improve tensile strength",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1612,
+    "question": "Which soil type has the highest bearing capacity?",
+    "options": [
+      "Clay",
+      "Silt",
+      "Sand",
+      "Gravel"
+    ],
+    "answer": "Gravel",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1613,
+    "question": "What is a beam?",
+    "options": [
+      "Vertical structural member",
+      "Horizontal structural member",
+      "Foundation element",
+      "Wall component"
+    ],
+    "answer": "Horizontal structural member",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1614,
+    "question": "Which civil engineering field deals with water supply and sewage?",
+    "options": [
+      "Structural engineering",
+      "Transportation engineering",
+      "Environmental engineering",
+      "Geotechnical engineering"
+    ],
+    "answer": "Environmental engineering",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1615,
+    "question": "What is the function of formwork?",
+    "options": [
+      "Provide reinforcement",
+      "Support concrete until it gains strength",
+      "Increase durability",
+      "Prevent corrosion"
+    ],
+    "answer": "Support concrete until it gains strength",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1616,
+    "question": "Which test determines compressive strength of concrete?",
+    "options": [
+      "Flexural test",
+      "Compression test",
+      "Impact test",
+      "Fatigue test"
+    ],
+    "answer": "Compression test",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1617,
+    "question": "What is the primary function of a column?",
+    "options": [
+      "Resist bending",
+      "Transfer axial load",
+      "Provide insulation",
+      "Improve aesthetics"
+    ],
+    "answer": "Transfer axial load",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1618,
+    "question": "Which material is used as reinforcement in RCC?",
+    "options": [
+      "Aluminum",
+      "Steel",
+      "Copper",
+      "Wood"
+    ],
+    "answer": "Steel",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1619,
+    "question": "What does BOD measure in water quality?",
+    "options": [
+      "Biological Oxygen Demand",
+      "Basic Oxygen Density",
+      "Bacterial Oxide Demand",
+      "Buffer Oxygen Degree"
+    ],
+    "answer": "Biological Oxygen Demand",
+    "difficulty": 3,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1620,
+    "question": "Which load is caused by earthquakes?",
+    "options": [
+      "Live load",
+      "Dead load",
+      "Wind load",
+      "Seismic load"
+    ],
+    "answer": "Seismic load",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1621,
+    "question": "What is the purpose of expansion joints?",
+    "options": [
+      "Improve strength",
+      "Allow thermal movement",
+      "Increase rigidity",
+      "Reduce cost"
+    ],
+    "answer": "Allow thermal movement",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1622,
+    "question": "Which surveying method is used for large areas?",
+    "options": [
+      "Chain surveying",
+      "Plane table surveying",
+      "Triangulation",
+      "Compass surveying"
+    ],
+    "answer": "Triangulation",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1623,
+    "question": "What is the function of a retaining wall?",
+    "options": [
+      "Support vertical loads",
+      "Retain soil laterally",
+      "Provide drainage",
+      "Improve aesthetics"
+    ],
+    "answer": "Retain soil laterally",
+    "difficulty": 2,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1624,
+    "question": "Which test determines soil shear strength?",
+    "options": [
+      "Proctor test",
+      "Direct shear test",
+      "CBR test",
+      "Permeability test"
+    ],
+    "answer": "Direct shear test",
+    "difficulty": 3,
+    "topic": "Civil Engineering"
+  },
+  {
+    "id": 1625,
+    "question": "What is the main objective of civil engineering projects?",
+    "options": [
+      "Maximize profit only",
+      "Ensure safe, durable, and sustainable infrastructure",
+      "Focus on aesthetics alone",
+      "Reduce construction time only"
+    ],
+    "answer": "Ensure safe, durable, and sustainable infrastructure",
+    "difficulty": 1,
+    "topic": "Civil Engineering"
+  }
+    ]

@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2901,
+    "question": "What is the primary goal of video production?",
+    "options": [
+      "Creating engaging and high-quality video content",
+      "Writing blogs",
+      "Designing websites",
+      "Managing databases"
+    ],
+    "answer": "Creating engaging and high-quality video content",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2902,
+    "question": "Which phase involves planning the video, scriptwriting, and storyboarding?",
+    "options": [
+      "Pre-production",
+      "Production",
+      "Post-production",
+      "Distribution"
+    ],
+    "answer": "Pre-production",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2903,
+    "question": "Which phase involves actual filming or recording of the video?",
+    "options": [
+      "Production",
+      "Pre-production",
+      "Post-production",
+      "Editing"
+    ],
+    "answer": "Production",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2904,
+    "question": "Which phase involves editing, adding effects, and sound mixing?",
+    "options": [
+      "Post-production",
+      "Pre-production",
+      "Production",
+      "Distribution"
+    ],
+    "answer": "Post-production",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2905,
+    "question": "Which equipment is essential for capturing high-quality video?",
+    "options": [
+      "Camera, tripod, lighting, and microphone",
+      "Keyboard and mouse",
+      "Scanner",
+      "Printer"
+    ],
+    "answer": "Camera, tripod, lighting, and microphone",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2906,
+    "question": "Which type of microphone is commonly used for recording dialogue?",
+    "options": [
+      "Lavalier or shotgun microphone",
+      "USB webcam mic",
+      "Headphones mic",
+      "Ambient mic only"
+    ],
+    "answer": "Lavalier or shotgun microphone",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2907,
+    "question": "Which editing software is widely used for video production?",
+    "options": [
+      "Adobe Premiere Pro",
+      "Microsoft Word",
+      "Excel",
+      "Photoshop"
+    ],
+    "answer": "Adobe Premiere Pro",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2908,
+    "question": "Which technique ensures smooth camera movement?",
+    "options": [
+      "Using gimbals or stabilizers",
+      "Handheld only",
+      "Tripod fixed only",
+      "No stabilization"
+    ],
+    "answer": "Using gimbals or stabilizers",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2909,
+    "question": "Which lighting setup is used to reduce shadows on the subject?",
+    "options": [
+      "Three-point lighting",
+      "Ambient lighting only",
+      "Backlighting only",
+      "Single spotlight"
+    ],
+    "answer": "Three-point lighting",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2910,
+    "question": "Which term describes the visual composition of elements in a frame?",
+    "options": [
+      "Framing and composition",
+      "Editing",
+      "Sound mixing",
+      "Color grading"
+    ],
+    "answer": "Framing and composition",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2911,
+    "question": "Which process adjusts colors and tones in a video for visual consistency?",
+    "options": [
+      "Color grading",
+      "Editing",
+      "Sound mixing",
+      "Scripting"
+    ],
+    "answer": "Color grading",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2912,
+    "question": "Which technique enhances the video by adding music, voiceover, or effects?",
+    "options": [
+      "Sound design and audio editing",
+      "Lighting setup",
+      "Camera operation",
+      "Storyboarding"
+    ],
+    "answer": "Sound design and audio editing",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2913,
+    "question": "Which term refers to combining multiple clips into a seamless sequence?",
+    "options": [
+      "Video editing",
+      "Color grading",
+      "Lighting",
+      "Storyboarding"
+    ],
+    "answer": "Video editing",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2914,
+    "question": "Which type of shot shows the subject from head to toe?",
+    "options": [
+      "Full shot",
+      "Close-up",
+      "Medium shot",
+      "Over-the-shoulder shot"
+    ],
+    "answer": "Full shot",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2915,
+    "question": "Which shot emphasizes facial expressions of the subject?",
+    "options": [
+      "Close-up",
+      "Full shot",
+      "Medium shot",
+      "Wide shot"
+    ],
+    "answer": "Close-up",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2916,
+    "question": "Which term describes the planned visual flow of a video?",
+    "options": [
+      "Storyboard",
+      "Script only",
+      "Lighting setup",
+      "Audio design"
+    ],
+    "answer": "Storyboard",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2917,
+    "question": "Which software is commonly used for motion graphics in video production?",
+    "options": [
+      "Adobe After Effects",
+      "Microsoft Word",
+      "Excel",
+      "PowerPoint"
+    ],
+    "answer": "Adobe After Effects",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2918,
+    "question": "Which term refers to the movement of the camera through space?",
+    "options": [
+      "Camera movement (pan, tilt, dolly, tracking)",
+      "Editing",
+      "Color grading",
+      "Audio mixing"
+    ],
+    "answer": "Camera movement (pan, tilt, dolly, tracking)",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2919,
+    "question": "Which type of microphone is ideal for outdoor location recording?",
+    "options": [
+      "Shotgun microphone",
+      "Lavalier mic only",
+      "USB mic",
+      "Built-in camera mic"
+    ],
+    "answer": "Shotgun microphone",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2920,
+    "question": "Which term refers to the final step before publishing the video?",
+    "options": [
+      "Exporting and rendering",
+      "Filming",
+      "Storyboarding",
+      "Lighting setup"
+    ],
+    "answer": "Exporting and rendering",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2921,
+    "question": "Which term refers to the arrangement of sounds and dialogue in a video?",
+    "options": [
+      "Sound mixing",
+      "Video editing",
+      "Color grading",
+      "Framing"
+    ],
+    "answer": "Sound mixing",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2922,
+    "question": "Which technique reduces camera shake during handheld shooting?",
+    "options": [
+      "Using stabilizers or gimbals",
+      "Manual hand holding",
+      "Tripod fixed only",
+      "No stabilization"
+    ],
+    "answer": "Using stabilizers or gimbals",
+    "difficulty": 1,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2923,
+    "question": "Which term refers to overlaying text or graphics on video?",
+    "options": [
+      "Motion graphics and titles",
+      "Color grading",
+      "Lighting setup",
+      "Audio recording"
+    ],
+    "answer": "Motion graphics and titles",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2924,
+    "question": "Which type of lighting reduces harsh shadows and creates soft illumination?",
+    "options": [
+      "Soft lighting or diffused lighting",
+      "Backlighting only",
+      "Spotlight only",
+      "Ambient sunlight only"
+    ],
+    "answer": "Soft lighting or diffused lighting",
+    "difficulty": 2,
+    "topic": "Video Production"
+  },
+  {
+    "id": 2925,
+    "question": "Why is pre-production important in video production?",
+    "options": [
+      "It ensures proper planning, saves time, and improves video quality",
+      "It reduces editing time only",
+      "It only improves lighting",
+      "It only manages cameras"
+    ],
+    "answer": "It ensures proper planning, saves time, and improves video quality",
+    "difficulty": 1,
+    "topic": "Video Production"
+  }
+    ]

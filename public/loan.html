@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liquidity Dashboard - SkillFi</title>
+
+    <!-- Fonts -->
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Icons (Lucide for this dashboard) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#CCFF00', // Acid Lime
+                            dim: '#b3e600',
+                            dark: '#0A0A0A',
+                            surface: '#111111',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Clash Display', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* Glassmorphism */
+        .glass-card {
+            background: rgba(20, 20, 20, 0.6);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.03);
+        }
+
+        .glass-card:hover {
+            border-color: rgba(204, 255, 0, 0.2);
+            background: rgba(30, 30, 30, 0.8);
+        }
+
+        /* Scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+
+        ::-webkit-scrollbar-track {
+            background: #000;
+        }
+
+        ::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 4px;
+        }
+
+        ::-webkit-scrollbar-thumb:hover {
+            background: #444;
+        }
+
+        input,
+        select {
+            color-scheme: dark;
+        }
+    </style>
+</head>
+
+<body class="h-screen flex overflow-hidden selection:bg-brand selection:text-black">
+
+    <!-- Sidebar -->
+    <aside class="w-72 bg-[#080808] border-r border-white/5 flex flex-col hidden md:flex z-20">
+        <!-- Brand -->
+        <div class="p-8 flex items-center gap-3">
+            <div
+                class="w-10 h-10 border border-white/10 bg-white/5 rounded-full flex items-center justify-center text-brand font-display font-bold text-xl">
+                S</div>
+            <span class="font-display font-bold text-xl tracking-wide text-white">SkillFi</span>
+        </div>
+
+        <!-- User Profile -->
+        <div
+            class="mx-6 mb-8 p-4 bg-white/5 rounded-2xl text-center border border-white/5 relative overflow-hidden group">
+            <div
+                class="absolute inset-0 bg-gradient-to-tr from-brand/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity">
+            </div>
+            <div class="w-16 h-16 mx-auto bg-brand rounded-full p-0.5 mb-3 relative z-10">
+                <div class="w-full h-full bg-black rounded-full flex items-center justify-center overflow-hidden">
+                    <span id="sidebar-initial" class="text-2xl font-bold text-brand font-display">U</span>
+                </div>
+            </div>
+            <h3 id="sidebar-name" class="font-bold text-white relative z-10 font-display">User</h3>
+            <div class="flex items-center justify-center gap-1 mt-1 relative z-10">
+                <span class="text-brand text-xs">●</span>
+                <span class="text-xs text-white/50 font-mono">ONLINE</span>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <nav class="flex-1 px-6 space-y-2 overflow-y-auto">
+            <div class="text-[10px] font-mono font-bold text-white/30 uppercase tracking-widest mb-4 pl-2">Protocol
+            </div>
+
+            <a href="#"
+                class="flex items-center gap-4 px-4 py-3.5 rounded-xl transition-all duration-300 font-medium bg-brand text-black shadow-[0_0_20px_rgba(204,255,0,0.2)]">
+                <i data-lucide="layout-dashboard" class="w-5 h-5"></i> <span class="font-display">Liquidity</span>
+            </a>
+
+            <a href="history.html"
+                class="flex items-center gap-4 px-4 py-3.5 rounded-xl transition-all duration-300 font-medium text-white/50 hover:bg-white/5 hover:text-white">
+                <i data-lucide="file-text" class="w-5 h-5"></i> <span class="font-display">History</span>
+            </a>
+
+            <a href="index.html"
+                class="flex items-center gap-4 px-4 py-3.5 rounded-xl transition-all duration-300 font-medium text-white/50 hover:bg-white/5 hover:text-white">
+                <i data-lucide="home" class="w-5 h-5"></i> <span class="font-display">Home</span>
+            </a>
+        </nav>
+
+        <!-- Logout -->
+        <div class="p-6 border-t border-white/5">
+            <button onclick="App.Service.logout()"
+                class="flex items-center justify-center gap-2 w-full py-3 rounded-xl border border-white/10 text-white/50 font-bold hover:bg-red-500/10 hover:text-red-500 hover:border-red-500/20 transition-all text-sm font-mono uppercase">
+                <span>Disconnect</span>
+            </button>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 overflow-y-auto relative bg-[#050505] p-4 lg:p-8">
+
+        <!-- Background Grids -->
+        <div
+            class="fixed inset-0 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] opacity-5 pointer-events-none">
+        </div>
+        <div
+            class="fixed top-[-20%] right-[-10%] w-[600px] h-[600px] bg-blue-500/10 rounded-full blur-[120px] pointer-events-none">
+        </div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <!-- Header -->
+            <header class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-4">
+                <div>
+                    <h1 class="text-4xl md:text-5xl font-display font-medium text-white tracking-tight">Dashboard</h1>
+                    <p class="text-white/40 mt-2 font-mono text-sm">Welcome back, <span id="welcome-name"
+                            class="text-white">User</span></p>
+                </div>
+                <div class="flex items-center gap-3">
+                    <div class="hidden md:flex flex-col items-end mr-2">
+                        <span class="text-[10px] text-white/40 font-mono tracking-widest uppercase">Lending Pool
+                            Contract</span>
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs text-brand font-mono">0xBDb0...139a</span>
+                            <i class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></i>
+                        </div>
+                    </div>
+                    <button
+                        class="p-3 bg-white/5 rounded-xl text-white/50 border border-white/5 hover:text-brand hover:border-brand/50 transition"><i
+                            data-lucide="bell" class="w-5 h-5"></i></button>
+                    <button
+                        class="px-5 py-3 bg-white/5 rounded-xl text-white border border-white/5 font-mono text-sm flex items-center gap-2">
+                        <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> Polygon Mainnet
+                    </button>
+                </div>
+            </header>
+
+            <!-- Stats Row -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+                <!-- Trust Score -->
+                <div class="glass-card p-6 rounded-3xl flex items-center gap-6 relative overflow-hidden">
+                    <div class="absolute right-0 top-0 w-32 h-32 bg-brand/5 rounded-full blur-2xl -mr-10 -mt-10"></div>
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-brand/10 text-brand flex items-center justify-center border border-brand/20">
+                        <i data-lucide="shield-check" class="w-7 h-7"></i>
+                    </div>
+                    <div>
+                        <div class="text-white/40 font-mono text-xs uppercase tracking-wider mb-1">Trust Score</div>
+                        <div id="stat-score" class="text-3xl font-display font-bold text-white">---</div>
+                    </div>
+                </div>
+
+                <!-- Repayments -->
+                <div class="glass-card p-6 rounded-3xl flex items-center gap-6">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-white/5 text-white flex items-center justify-center border border-white/10">
+                        <i data-lucide="history" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="text-white/40 font-mono text-xs uppercase tracking-wider mb-1">Repayments</div>
+                        <div id="stat-repayments" class="text-3xl font-display font-bold text-white">0</div>
+                    </div>
+                </div>
+
+                <!-- Tier -->
+                <div class="glass-card p-6 rounded-3xl flex items-center gap-6">
+                    <div
+                        class="w-14 h-14 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center border border-blue-500/20">
+                        <i data-lucide="award" class="w-6 h-6"></i>
+                    </div>
+                    <div>
+                        <div class="text-white/40 font-mono text-xs uppercase tracking-wider mb-1">Current Tier</div>
+                        <div id="stat-tier" class="text-xl font-display font-bold text-blue-400">ENTRY</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Layout -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+
+                <!-- Left Column (2/3) -->
+                <div class="lg:col-span-2 space-y-8">
+
+                    <!-- Banner -->
+                    <div
+                        class="relative bg-[#1A1A1A] rounded-[32px] p-8 md:p-10 overflow-hidden border border-white/10 group">
+                        <div class="absolute inset-0 bg-gradient-to-r from-brand/20 to-transparent opacity-20"></div>
+                        <div
+                            class="absolute top-0 right-0 w-64 h-64 bg-brand rounded-full blur-[100px] opacity-10 group-hover:opacity-20 transition-opacity duration-500">
+                        </div>
+
+                        <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-8">
+                            <div>
+                                <h2 class="text-2xl md:text-3xl font-display font-bold text-white mb-2">Upgrade to
+                                    Professional</h2>
+                                <p class="text-white/60 max-w-sm mb-6 text-sm leading-relaxed">
+                                    Increase your credit limit to $5,000 USDC by maintaining a 100% on-chain repayment
+                                    streak.
+                                </p>
+                                <div class="flex items-center gap-4">
+                                    <div
+                                        class="h-10 px-4 flex items-center bg-white/5 rounded-full border border-white/10 text-xs font-mono text-brand">
+                                        <div class="w-2 h-2 bg-brand rounded-full mr-2 animate-pulse"></div>
+                                        MAINTAIN STREAK
+                                    </div>
+                                </div>
+                            </div>
+                            <div
+                                class="w-32 h-32 flex items-center justify-center text-6xl grayscale group-hover:grayscale-0 transition-all duration-500 transform group-hover:scale-110">
+                                🚀
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Active Loan Status -->
+                    <div class="glass-card p-8 rounded-[32px] min-h-[300px] relative">
+                        <div class="flex items-center justify-between mb-8">
+                            <h3 class="font-display font-bold text-xl text-white">Active Balance</h3>
+                            <button onclick="renderActiveLoan()" class="text-white/30 hover:text-white transition"><i
+                                    data-lucide="refresh-cw" class="w-4 h-4"></i></button>
+                        </div>
+
+                        <div id="active-loan-content" class="h-full flex flex-col">
+                            <!-- Injected JS -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column (1/3) -->
+                <div class="space-y-8">
+
+                    <!-- Request Form -->
+                    <div class="glass-card p-8 rounded-[32px]">
+                        <h3 class="font-display font-bold text-lg text-white mb-6 flex items-center gap-3">
+                            <span class="w-8 h-8 rounded-full bg-brand flex items-center justify-center text-black"><i
+                                    data-lucide="plus" class="w-4 h-4"></i></span>
+                            Request Capital
+                        </h3>
+
+                        <form id="loan-form" onsubmit="handleRequestLoan(event)" class="space-y-5">
+                            <div>
+                                <label
+                                    class="block text-[10px] font-mono uppercase tracking-wider text-white/40 mb-2">Amount
+                                    (USDC)</label>
+                                <div class="relative">
+                                    <span class="absolute left-4 top-1/2 -translate-y-1/2 text-white/30">$</span>
+                                    <input type="number" id="loan-amount" min="10" max="5000"
+                                        class="w-full bg-white/5 border border-white/10 rounded-xl px-4 pl-8 py-3 text-white placeholder-white/20 focus:outline-none focus:border-brand/50 transition-colors"
+                                        placeholder="0.00" required>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label
+                                    class="block text-[10px] font-mono uppercase tracking-wider text-white/40 mb-2">Purpose</label>
+                                <select id="loan-purpose"
+                                    class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand/50 transition-colors">
+                                    <option value="Personal">Liquidity Provision</option>
+                                    <option value="Education">Yield Farming</option>
+                                    <option value="Business">NFT Purchasing</option>
+                                    <option value="Emergency">Bridge Fees</option>
+                                </select>
+                            </div>
+
+                            <button type="submit"
+                                class="w-full py-4 bg-brand text-black font-bold font-display rounded-xl hover:bg-white hover:scale-[1.02] transition-all shadow-[0_0_20px_rgba(204,255,0,0.1)]">
+                                Submit Proposal
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Quick Actions -->
+                    <div class="glass-card p-6 rounded-[32px]">
+                        <div class="space-y-3">
+                            <a href="#"
+                                class="block bg-white/5 border border-white/10 p-4 rounded-2xl flex items-center justify-between hover:bg-white/10 hover:border-white/20 transition group">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-white/50 group-hover:text-white">
+                                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                                    </div>
+                                    <div class="font-display font-medium text-sm">Bridge Assets</div>
+                                </div>
+                            </a>
+                            <a href="#"
+                                class="block bg-white/5 border border-white/10 p-4 rounded-2xl flex items-center justify-between hover:bg-white/10 hover:border-white/20 transition group">
+                                <div class="flex items-center gap-3">
+                                    <div
+                                        class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-white/50 group-hover:text-white">
+                                        <i data-lucide="wallet" class="w-4 h-4"></i>
+                                    </div>
+                                    <div class="font-display font-medium text-sm">Wallet Settings</div>
+                                </div>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- App Logic -->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    <script src="contracts-config.js"></script>
+    <script type="module" src="loan-app.js"></script>
+    <script>
+        // Init Icons
+        lucide.createIcons();
+
+        // Init Smooth Scroll
+        const lenis = new Lenis();
+
+        async function initDashboard() {
+            // Wait for App to be available (from module)
+            const checkApp = setInterval(async () => {
+                if (window.App) {
+                    clearInterval(checkApp);
+                    const currentUser = await window.App.UI.requireAuth();
+                    if (currentUser) {
+                        // Setup User Info
+                        document.getElementById('sidebar-name').innerText = currentUser.name;
+                        document.getElementById('sidebar-initial').innerText = currentUser.name.charAt(0);
+                        document.getElementById('welcome-name').innerText = currentUser.name;
+                        document.getElementById('stat-score').innerText = currentUser.creditScore;
+                        document.getElementById('stat-repayments').innerText = currentUser.repaymentCount;
+                        document.getElementById('stat-tier').innerText = currentUser.currentTier;
+
+                        renderActiveLoan();
+                        setupNotifications(currentUser.id);
+                    }
+                }
+            }, 100);
+        }
+
+        async function setupNotifications(wallet) {
+            const { db } = await import('./firebase.js');
+            const { collection, query, where, onSnapshot, orderBy } = await import("https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js");
+
+            const q = query(
+                collection(db, "notifications"),
+                where("wallet", "==", wallet.toLowerCase()),
+                where("read", "==", false),
+                orderBy("timestamp", "desc")
+            );
+
+            onSnapshot(q, (snapshot) => {
+                snapshot.docChanges().forEach((change) => {
+                    if (change.type === "added") {
+                        const notif = change.doc.data();
+                        window.App.UI.showToast(`${notif.title}: ${notif.message}`, notif.type);
+                    }
+                });
+            });
+        }
+
+        initDashboard();
+
+        async function renderActiveLoan() {
+            const container = document.getElementById('active-loan-content');
+            if (!window.App) return;
+
+            const currentUser = await window.App.Service.getCurrentUser();
+            if (!currentUser) return;
+
+            try {
+                const activeLoan = await window.App.Service.getActiveLoan(currentUser.id);
+                const pendingLoans = await window.App.Service.getPendingLoans();
+                const pendingLoan = pendingLoans.length > 0 ? pendingLoans[0] : null;
+
+                container.innerHTML = ''; // Clear
+
+                if (activeLoan) {
+                    const repayment = activeLoan.repayments.find(r => r.status === 'PENDING' || r.status === 'OVERDUE');
+                    const timeLeft = repayment ? calculateTimeLeft(repayment.dueDate) : 'All Paid';
+
+                    let html = `
+                    <div class="h-full flex flex-col justify-between animate-fade-in">
+                        <div class="flex justify-between items-start mb-6">
+                            <div>
+                                <div class="text-xs font-mono text-white/40 uppercase tracking-wider mb-1">Principal + Interest</div>
+                                <div class="text-5xl font-display font-medium text-white">$${activeLoan.amount}</div>
+                            </div>
+                            <div class="px-3 py-1 rounded-full text-[10px] font-mono font-bold tracking-wide uppercase bg-brand/10 text-brand border border-brand/20">ACTIVE</div>
+                        </div>`;
+
+                    if (repayment) {
+                        html += `
+                        <div class="space-y-6 mt-auto">
+                            <div class="p-4 bg-white/5 border border-white/10 rounded-2xl">
+                                <div class="flex items-end justify-between border-b border-white/5 pb-3 mb-3">
+                                    <span class="text-xs text-white/50 font-mono">DUE DATE</span>
+                                    <span class="text-sm font-bold text-white">${new Date(repayment.dueDate).toLocaleDateString()}</span>
+                                </div>
+                                <div class="flex items-end justify-between">
+                                    <span class="text-xs text-white/50 font-mono">STATUS</span>
+                                    <span class="text-md font-mono font-bold text-brand">${timeLeft}</span>
+                                </div>
+                            </div>
+
+                            <button onclick="handlePay('${activeLoan.id}')" class="w-full py-4 bg-white text-black rounded-xl font-bold font-display hover:bg-brand transition-colors">
+                                Repay $100.00 USDC
+                            </button>
+                        </div>
+                    `;
+                    } else {
+                        html += `<div>Processing...</div>`;
+                    }
+                    html += `</div>`;
+                    container.innerHTML = html;
+
+                } else if (pendingLoan) {
+                    container.innerHTML = `
+                    <div class="flex flex-col items-center justify-center h-full text-center py-12">
+                        <div class="w-16 h-16 bg-yellow-500/10 rounded-full flex items-center justify-center mb-4 border border-yellow-500/20">
+                            <i data-lucide="clock" class="w-8 h-8 text-yellow-500"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-white font-display">Under Review</h4>
+                        <p class="text-white/40 mt-2 font-mono text-sm max-w-xs mx-auto">Your proposal for $${pendingLoan.amount} is being analyzed by the protocol.</p>
+                    </div>
+                 `;
+                } else {
+                    container.innerHTML = `
+                    <div class="flex flex-col items-center justify-center h-full text-center py-12 text-white/30">
+                        <div class="mb-6 opacity-30">
+                            <i data-lucide="wallet" class="w-20 h-20"></i>
+                        </div>
+                        <p class="font-display text-lg">No Active Positions</p>
+                        <p class="text-xs font-mono mt-2">Request capital to begin.</p>
+                    </div>
+                `;
+                }
+                lucide.createIcons();
+            } catch (e) {
+                console.error(e);
+                container.innerHTML = `<div class="p-8 text-red-500 font-mono text-center">Sync Error: Using Local View</div>`;
+            }
+        }
+
+        function calculateTimeLeft(dueDateStr) {
+            const due = new Date(dueDateStr).getTime();
+            const now = new Date().getTime();
+            const diff = due - now;
+            if (diff <= 0) return "OVERDUE";
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            return `${days} DAYS LEFT`;
+        }
+
+        async function handleRequestLoan(e) {
+            e.preventDefault();
+            if (!window.App) return;
+            const amount = Number(document.getElementById('loan-amount').value);
+            const purpose = document.getElementById('loan-purpose').value;
+
+            const btn = e.target.querySelector('button');
+            const originalText = btn.innerText;
+            btn.innerText = "Processing...";
+            btn.disabled = true;
+
+            try {
+                const res = await window.App.Service.requestLoan(amount, purpose);
+                if (res.success) {
+                    window.App.UI.showToast(res.message, 'success');
+                    await renderActiveLoan();
+                    e.target.reset();
+                } else {
+                    window.App.UI.showToast(res.message, 'error');
+                }
+            } catch (err) {
+                console.error(err);
+                window.App.UI.showToast("An error occurred", 'error');
+            } finally {
+                btn.innerText = originalText;
+                btn.disabled = false;
+            }
+        }
+
+        async function handlePay(loanId) {
+            if (!window.App) return;
+            if (!confirm("Confirm transaction? This will deduct from your connected wallet.")) return;
+
+            try {
+                const res = await window.App.Service.payEMI(loanId);
+                if (res.success) {
+                    window.App.UI.showToast('Repayment Confirmed', 'success');
+                    await renderActiveLoan();
+                    // Update stats
+                    setTimeout(() => location.reload(), 1500);
+                } else {
+                    window.App.UI.showToast('Transaction Failed', 'error');
+                }
+            } catch (err) {
+                console.error(err);
+                window.App.UI.showToast("Repayment Error", 'error');
+            }
+        }
+    </script>
+    </script>
+    <script src="notification.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1701,
+    "question": "What is the primary focus of electrical engineering?",
+    "options": [
+      "Designing mechanical systems",
+      "Working with electricity and electronics",
+      "Developing chemical processes",
+      "Constructing buildings"
+    ],
+    "answer": "Working with electricity and electronics",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1702,
+    "question": "What is the SI unit of electric current?",
+    "options": [
+      "Volt",
+      "Ohm",
+      "Ampere",
+      "Watt"
+    ],
+    "answer": "Ampere",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1703,
+    "question": "Which device is used to measure electric current?",
+    "options": [
+      "Voltmeter",
+      "Ammeter",
+      "Ohmmeter",
+      "Wattmeter"
+    ],
+    "answer": "Ammeter",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1704,
+    "question": "What is Ohm’s Law?",
+    "options": [
+      "V = IR",
+      "P = VI",
+      "E = mc²",
+      "F = ma"
+    ],
+    "answer": "V = IR",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1705,
+    "question": "Which material is commonly used as an electrical conductor?",
+    "options": [
+      "Rubber",
+      "Glass",
+      "Copper",
+      "Plastic"
+    ],
+    "answer": "Copper",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1706,
+    "question": "What is the function of a transformer?",
+    "options": [
+      "Store electrical energy",
+      "Convert AC to DC",
+      "Change voltage levels",
+      "Measure power"
+    ],
+    "answer": "Change voltage levels",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1707,
+    "question": "Which current changes direction periodically?",
+    "options": [
+      "Direct current",
+      "Alternating current",
+      "Static current",
+      "Pulse current"
+    ],
+    "answer": "Alternating current",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1708,
+    "question": "What is the SI unit of electrical resistance?",
+    "options": [
+      "Ampere",
+      "Volt",
+      "Ohm",
+      "Watt"
+    ],
+    "answer": "Ohm",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1709,
+    "question": "Which device converts electrical energy into mechanical energy?",
+    "options": [
+      "Generator",
+      "Motor",
+      "Transformer",
+      "Rectifier"
+    ],
+    "answer": "Motor",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1710,
+    "question": "What does AC stand for?",
+    "options": [
+      "Alternating Current",
+      "Applied Current",
+      "Active Circuit",
+      "Alternated Charge"
+    ],
+    "answer": "Alternating Current",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1711,
+    "question": "Which law relates current and magnetic field?",
+    "options": [
+      "Ohm’s Law",
+      "Faraday’s Law",
+      "Ampere’s Circuital Law",
+      "Coulomb’s Law"
+    ],
+    "answer": "Ampere’s Circuital Law",
+    "difficulty": 2,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1712,
+    "question": "What is the function of a capacitor?",
+    "options": [
+      "Resist current",
+      "Store electrical energy",
+      "Convert AC to DC",
+      "Increase voltage"
+    ],
+    "answer": "Store electrical energy",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1713,
+    "question": "Which instrument measures electrical power?",
+    "options": [
+      "Voltmeter",
+      "Ammeter",
+      "Wattmeter",
+      "Ohmmeter"
+    ],
+    "answer": "Wattmeter",
+    "difficulty": 2,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1714,
+    "question": "What is the unit of electrical power?",
+    "options": [
+      "Joule",
+      "Watt",
+      "Volt",
+      "Ampere"
+    ],
+    "answer": "Watt",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1715,
+    "question": "Which device converts AC to DC?",
+    "options": [
+      "Transformer",
+      "Rectifier",
+      "Inverter",
+      "Motor"
+    ],
+    "answer": "Rectifier",
+    "difficulty": 2,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1716,
+    "question": "What is earthing?",
+    "options": [
+      "Connecting a circuit to power",
+      "Connecting electrical systems to ground for safety",
+      "Increasing voltage",
+      "Reducing resistance"
+    ],
+    "answer": "Connecting electrical systems to ground for safety",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1717,
+    "question": "Which motor is commonly used in household appliances?",
+    "options": [
+      "DC motor",
+      "Stepper motor",
+      "Single-phase induction motor",
+      "Synchronous motor"
+    ],
+    "answer": "Single-phase induction motor",
+    "difficulty": 2,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1718,
+    "question": "What is the purpose of a fuse?",
+    "options": [
+      "Increase current",
+      "Store energy",
+      "Protect circuits from overcurrent",
+      "Measure voltage"
+    ],
+    "answer": "Protect circuits from overcurrent",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1719,
+    "question": "Which quantity is measured in volts?",
+    "options": [
+      "Current",
+      "Resistance",
+      "Voltage",
+      "Power"
+    ],
+    "answer": "Voltage",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1720,
+    "question": "What does DC stand for?",
+    "options": [
+      "Direct Current",
+      "Dynamic Current",
+      "Distributed Charge",
+      "Dual Circuit"
+    ],
+    "answer": "Direct Current",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1721,
+    "question": "Which law explains electromagnetic induction?",
+    "options": [
+      "Ohm’s Law",
+      "Kirchhoff’s Law",
+      "Faraday’s Law",
+      "Ampere’s Law"
+    ],
+    "answer": "Faraday’s Law",
+    "difficulty": 2,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1722,
+    "question": "What is the function of an inverter?",
+    "options": [
+      "Convert AC to DC",
+      "Convert DC to AC",
+      "Store electrical energy",
+      "Reduce voltage"
+    ],
+    "answer": "Convert DC to AC",
+    "difficulty": 2,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1723,
+    "question": "Which factor affects electrical resistance?",
+    "options": [
+      "Length of conductor",
+      "Cross-sectional area",
+      "Material",
+      "All of the above"
+    ],
+    "answer": "All of the above",
+    "difficulty": 2,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1724,
+    "question": "What is power factor?",
+    "options": [
+      "Ratio of resistance to reactance",
+      "Ratio of real power to apparent power",
+      "Ratio of voltage to current",
+      "Ratio of current to voltage"
+    ],
+    "answer": "Ratio of real power to apparent power",
+    "difficulty": 3,
+    "topic": "Electrical Engineering"
+  },
+  {
+    "id": 1725,
+    "question": "What is the main role of electrical engineers?",
+    "options": [
+      "Design and maintain electrical systems",
+      "Construct buildings",
+      "Develop chemical products",
+      "Design mechanical engines"
+    ],
+    "answer": "Design and maintain electrical systems",
+    "difficulty": 1,
+    "topic": "Electrical Engineering"
+  }
+]

@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2301,
+    "question": "What is the primary role of a nurse?",
+    "options": [
+      "Perform surgeries",
+      "Provide patient care and support",
+      "Prescribe medications",
+      "Conduct laboratory research"
+    ],
+    "answer": "Provide patient care and support",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2302,
+    "question": "Which of the following is a core responsibility of nursing?",
+    "options": [
+      "Patient assessment",
+      "Hospital construction",
+      "Medical equipment manufacturing",
+      "Drug production"
+    ],
+    "answer": "Patient assessment",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2303,
+    "question": "What does vital signs monitoring include?",
+    "options": [
+      "Temperature, pulse, respiration, blood pressure",
+      "Height and weight only",
+      "Blood group testing",
+      "X-ray examination"
+    ],
+    "answer": "Temperature, pulse, respiration, blood pressure",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2304,
+    "question": "Which professional administers medications as prescribed?",
+    "options": [
+      "Pharmacist",
+      "Nurse",
+      "Laboratory technician",
+      "Radiologist"
+    ],
+    "answer": "Nurse",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2305,
+    "question": "What is hand hygiene important for in nursing?",
+    "options": [
+      "Improving speed of work",
+      "Preventing infection",
+      "Reducing workload",
+      "Patient identification"
+    ],
+    "answer": "Preventing infection",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2306,
+    "question": "Which term refers to patient confidentiality?",
+    "options": [
+      "Autonomy",
+      "Privacy",
+      "Justice",
+      "Beneficence"
+    ],
+    "answer": "Privacy",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2307,
+    "question": "What is the nurse’s role in pain management?",
+    "options": [
+      "Ignore pain complaints",
+      "Assess and help relieve pain",
+      "Diagnose disease",
+      "Perform surgery"
+    ],
+    "answer": "Assess and help relieve pain",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2308,
+    "question": "Which position helps patients breathe more easily?",
+    "options": [
+      "Supine",
+      "Prone",
+      "Semi-Fowler’s",
+      "Trendelenburg"
+    ],
+    "answer": "Semi-Fowler’s",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2309,
+    "question": "What is documentation in nursing?",
+    "options": [
+      "Writing prescriptions",
+      "Recording patient care information",
+      "Performing procedures",
+      "Teaching patients"
+    ],
+    "answer": "Recording patient care information",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2310,
+    "question": "Which body system is responsible for oxygen exchange?",
+    "options": [
+      "Digestive system",
+      "Respiratory system",
+      "Nervous system",
+      "Endocrine system"
+    ],
+    "answer": "Respiratory system",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2311,
+    "question": "What is the normal adult respiratory rate?",
+    "options": [
+      "5–10 breaths/min",
+      "12–20 breaths/min",
+      "25–35 breaths/min",
+      "40–50 breaths/min"
+    ],
+    "answer": "12–20 breaths/min",
+    "difficulty": 2,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2312,
+    "question": "Which nursing principle focuses on doing good for the patient?",
+    "options": [
+      "Autonomy",
+      "Justice",
+      "Beneficence",
+      "Veracity"
+    ],
+    "answer": "Beneficence",
+    "difficulty": 2,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2313,
+    "question": "What is ambulation?",
+    "options": [
+      "Medication administration",
+      "Assisting patient to walk",
+      "Wound dressing",
+      "Feeding the patient"
+    ],
+    "answer": "Assisting patient to walk",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2314,
+    "question": "Which condition requires monitoring blood sugar levels?",
+    "options": [
+      "Hypertension",
+      "Diabetes",
+      "Asthma",
+      "Anemia"
+    ],
+    "answer": "Diabetes",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2315,
+    "question": "What is the purpose of bed making in nursing care?",
+    "options": [
+      "Decoration",
+      "Patient comfort and hygiene",
+      "Hospital routine",
+      "Time management"
+    ],
+    "answer": "Patient comfort and hygiene",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2316,
+    "question": "Which nursing action prevents pressure ulcers?",
+    "options": [
+      "Restricting movement",
+      "Frequent repositioning",
+      "Reducing fluids",
+      "Avoiding hygiene"
+    ],
+    "answer": "Frequent repositioning",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2317,
+    "question": "What is patient education?",
+    "options": [
+      "Teaching patients about their health and care",
+      "Diagnosing illness",
+      "Performing surgery",
+      "Dispensing medicine"
+    ],
+    "answer": "Teaching patients about their health and care",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2318,
+    "question": "Which device is used to measure blood pressure?",
+    "options": [
+      "Thermometer",
+      "Sphygmomanometer",
+      "Stethoscope",
+      "Glucometer"
+    ],
+    "answer": "Sphygmomanometer",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2319,
+    "question": "What is infection control?",
+    "options": [
+      "Treating diseases",
+      "Preventing spread of infection",
+      "Administering drugs",
+      "Recording reports"
+    ],
+    "answer": "Preventing spread of infection",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2320,
+    "question": "Which route involves injecting medication into muscle?",
+    "options": [
+      "Oral",
+      "Intravenous",
+      "Intramuscular",
+      "Subcutaneous"
+    ],
+    "answer": "Intramuscular",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2321,
+    "question": "What is triage in nursing?",
+    "options": [
+      "Medication calculation",
+      "Prioritizing patients based on severity",
+      "Patient discharge",
+      "Documentation"
+    ],
+    "answer": "Prioritizing patients based on severity",
+    "difficulty": 2,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2322,
+    "question": "Which nursing skill involves listening to lung sounds?",
+    "options": [
+      "Inspection",
+      "Palpation",
+      "Percussion",
+      "Auscultation"
+    ],
+    "answer": "Auscultation",
+    "difficulty": 2,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2323,
+    "question": "What is holistic nursing care?",
+    "options": [
+      "Treating symptoms only",
+      "Treating physical, emotional, and social needs",
+      "Providing medication only",
+      "Emergency care only"
+    ],
+    "answer": "Treating physical, emotional, and social needs",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2324,
+    "question": "Which professional works closely with doctors to implement care plans?",
+    "options": [
+      "Pharmacist",
+      "Nurse",
+      "Radiologist",
+      "Lab technician"
+    ],
+    "answer": "Nurse",
+    "difficulty": 1,
+    "topic": "Nursing"
+  },
+  {
+    "id": 2325,
+    "question": "Why is nursing considered a vital profession?",
+    "options": [
+      "It reduces hospital costs",
+      "It provides continuous patient care",
+      "It replaces doctors",
+      "It avoids treatment"
+    ],
+    "answer": "It provides continuous patient care",
+    "difficulty": 1,
+    "topic": "Nursing"
+  }
+]

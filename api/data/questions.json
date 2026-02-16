@@ -1,0 +1,62 @@
+[
+    {
+        "id": "q1",
+        "text": "What does a 'reentrancy attack' exploit in a smart contract?",
+        "options": [
+            "Gas limit vulnerability",
+            "Recursive fallback function calls",
+            "Integer overflow",
+            "Timestamp dependence"
+        ],
+        "correctIndex": 1,
+        "timeLimit": 30
+    },
+    {
+        "id": "q2",
+        "text": "Which opcode is used to check the balance of an address in EVM?",
+        "options": [
+            "BALANCE",
+            "GETBAL",
+            "SLOAD",
+            "CHECK"
+        ],
+        "correctIndex": 0,
+        "timeLimit": 20
+    },
+    {
+        "id": "q3",
+        "text": "What is the purpose of 'gas' in the Ethereum network?",
+        "options": [
+            "To fuel transactions and computations",
+            "To store data",
+            "To encrypt messages",
+            "To mine blocks"
+        ],
+        "correctIndex": 0,
+        "timeLimit": 20
+    },
+    {
+        "id": "q4",
+        "text": "In a multisig wallet, what defines the 'M-of-N' scheme?",
+        "options": [
+            "M owners, N signatures required",
+            "N owners, M signatures required",
+            "M transactions per N blocks",
+            "Unknown"
+        ],
+        "correctIndex": 1,
+        "timeLimit": 30
+    },
+    {
+        "id": "q5",
+        "text": "Which of these is NOT a reliable source of randomness on-chain?",
+        "options": [
+            "Chainlink VRF",
+            "block.timestamp",
+            "Commit-reveal scheme",
+            "External Oracle"
+        ],
+        "correctIndex": 1,
+        "timeLimit": 25
+    }
+]

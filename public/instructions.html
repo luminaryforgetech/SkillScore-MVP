@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment - SkillFi</title>
+
+    <!-- Fonts & Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="security.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lime: '#DFFF00',
+                        dark: { bg: '#050505', card: '#121212', border: '#222222' }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    animation: {
+                        'slide-in': 'slideIn 0.5s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                        'pop-in': 'popIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                    },
+                    keyframes: {
+                        slideIn: {
+                            '0%': { opacity: '0', transform: 'translateX(50px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' }
+                        },
+                        popIn: {
+                            '0%': { opacity: '0', transform: 'scale(0.95)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body
+    class="bg-dark-bg text-white h-screen flex flex-col font-sans overflow-hidden selection:bg-lime selection:text-black">
+
+    <!-- ============================================ -->
+    <!-- PRE-TEST INSTRUCTION MODAL                   -->
+    <!-- ============================================ -->
+    <div id="instruction-modal"
+        class="fixed inset-0 z-[100] bg-black/80 backdrop-blur-md flex items-center justify-center p-4">
+        <div
+            class="bg-[#0f0f0f] border border-white/10 w-full max-w-2xl rounded-3xl shadow-2xl relative overflow-hidden animate-pop-in">
+            <!-- Glow Effect -->
+            <div
+                class="absolute top-0 right-0 w-[300px] h-[300px] bg-lime/10 rounded-full blur-[100px] pointer-events-none">
+            </div>
+
+            <div class="p-8 md:p-10 relative z-10">
+                <div class="flex justify-between items-start mb-8">
+                    <div>
+                        <div
+                            class="inline-flex items-center gap-2 px-3 py-1 bg-white/5 rounded-full border border-white/10 text-xs font-mono text-lime mb-3">
+                            <span class="w-2 h-2 bg-lime rounded-full animate-pulse"></span>
+                            PROTOCOL CHECK
+                        </div>
+                        <h2 class="font-display text-3xl font-bold">Final Pre-Flight Check</h2>
+                    </div>
+                    <i class="ri-shield-keyhole-line text-4xl text-white/10"></i>
+                </div>
+
+                <!-- Rules Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+                    <div class="bg-white/5 border border-white/5 p-4 rounded-xl flex items-center gap-4">
+                        <div class="w-10 h-10 rounded-lg bg-black flex items-center justify-center text-lime text-xl"><i
+                                class="ri-fullscreen-line"></i></div>
+                        <div>
+                            <h4 class="font-bold text-sm">Stay Fullscreen</h4>
+                            <p class="text-xs text-white/40">Switching tabs flags the test.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 border border-white/5 p-4 rounded-xl flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-black flex items-center justify-center text-red-500 text-xl">
+                            <i class="ri-timer-line"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm">30s Per Question</h4>
+                            <p class="text-xs text-white/40">Auto-skips if time runs out.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 border border-white/5 p-4 rounded-xl flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-black flex items-center justify-center text-blue-400 text-xl">
+                            <i class="ri-eye-line"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm">Eye Tracking</h4>
+                            <p class="text-xs text-white/40">Look at the screen.</p>
+                        </div>
+                    </div>
+                    <div class="bg-white/5 border border-white/5 p-4 rounded-xl flex items-center gap-4">
+                        <div
+                            class="w-10 h-10 rounded-lg bg-black flex items-center justify-center text-purple-400 text-xl">
+                            <i class="ri-volume-off-speaker-line"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm">Quiet Room</h4>
+                            <p class="text-xs text-white/40">Audio is monitored.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action -->
+                <button onclick="startAssessment()"
+                    class="group w-full py-4 bg-lime text-black font-bold text-lg rounded-xl hover:scale-[1.01] transition-transform shadow-[0_0_20px_rgba(223,255,0,0.4)] flex items-center justify-center gap-2">
+                    <span>I'm Ready, Start Assessment</span>
+                    <i class="ri-arrow-right-line group-hover:translate-x-1 transition-transform"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <header
+        class="h-16 border-b border-white/10 bg-dark-bg/80 backdrop-blur-md flex items-center justify-between px-6 z-40 opacity-50 transition-opacity duration-500"
+        id="main-header">
+        <div class="flex items-center gap-4">
+            <div class="w-8 h-8 bg-lime rounded-full flex items-center justify-center text-black font-bold">S</div>
+            <div class="h-6 w-[1px] bg-white/10"></div>
+            <span id="dept-badge"
+                class="text-xs font-mono uppercase tracking-widest text-lime bg-lime/10 px-2 py-1 rounded">LOADING...</span>
+        </div>
+
+        <div class="flex items-center gap-2 bg-dark-card border border-white/10 px-4 py-1.5 rounded-full min-w-[100px] justify-center transition-colors duration-300"
+            id="timer-box">
+            <i class="ri-timer-flash-line text-white/50"></i>
+            <span id="timer" class="font-mono font-bold text-lg text-center">00:30</span>
+        </div>
+
+        <div class="flex items-center gap-2 text-xs font-bold text-red-500 animate-pulse">
+            <div class="w-2 h-2 bg-red-500 rounded-full"></div>
+            LIVE PROCTOR
+        </div>
+    </header>
+
+    <!-- Progress Line -->
+    <div class="w-full h-1 bg-white/5">
+        <div id="progress-bar"
+            class="h-full bg-lime w-0 transition-all duration-500 ease-out shadow-[0_0_10px_#DFFF00]"></div>
+    </div>
+
+    <!-- MAIN TEST AREA -->
+    <main class="flex-grow flex flex-col items-center justify-center p-6 relative blur-sm transition-all duration-500"
+        id="main-content">
+
+        <div class="absolute inset-0 pointer-events-none">
+            <div class="absolute top-1/4 left-1/4 w-[600px] h-[600px] bg-lime/5 rounded-full blur-[150px]"></div>
+        </div>
+
+        <div id="quiz-container" class="w-full max-w-3xl relative z-10">
+
+            <div class="flex justify-between items-end mb-6 text-white/40 font-mono text-sm">
+                <span>QUESTION <span id="current-q">01</span> / <span id="total-q">10</span></span>
+                <span>ID: <span id="session-id">8X29-TEST</span></span>
+            </div>
+
+            <h2 id="question-text"
+                class="font-display text-2xl md:text-4xl font-bold mb-10 leading-tight min-h-[100px] animate-slide-in">
+                Waiting for initialization...
+            </h2>
+
+            <div id="options-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-10">
+                <!-- Buttons injected via JS -->
+            </div>
+
+            <div class="flex justify-between items-center border-t border-white/10 pt-6">
+                <button onclick="endTest()"
+                    class="text-white/30 hover:text-red-400 text-sm font-medium transition-colors">
+                    End Assessment
+                </button>
+
+                <button id="btn-next" onclick="nextQuestion()" disabled
+                    class="px-8 py-3 bg-white/10 text-white/30 rounded-full font-bold flex items-center gap-2 transition-all duration-300 disabled:cursor-not-allowed group">
+                    <span>Next Question</span>
+                    <i class="ri-arrow-right-line group-enabled:group-hover:translate-x-1"></i>
+                </button>
+            </div>
+
+        </div>
+    </main>
+
+    <!-- LOGIC & DATA -->
+    <script type="module">
+        import { AssessmentService } from './firebase.js';
+
+        // --------------------------------------------------
+        // 1. DATA & STATE MANAGEMENT
+        // --------------------------------------------------
+        let questions = [];
+        let currentDept = localStorage.getItem('skillfi_dept') || 'cs';
+        let wallet = localStorage.getItem('skillfi_wallet');
+
+        let currentQIndex = 0;
+        let score = 0;
+        const TIME_PER_QUESTION = 10; // 10 seconds
+        let timer = TIME_PER_QUESTION;
+        let timerInterval;
+        let selectedOptionIndex = null;
+        let firebaseSessionId = null;
+
+        // --------------------------------------------------
+        // SECURITY MODULES INTEGRATION
+        // --------------------------------------------------
+        const camManager = new window.TestSecurity.CameraManager();
+        // Callback for violations
+        const secSystem = new window.TestSecurity.SecuritySystem((reason) => terminateTest(reason));
+        // Verification Manager
+        const verifier = new window.TestSecurity.VerificationManager(
+            camManager,
+            () => loadQuestion(), // On Success: Resume
+            (reason) => terminateTest(reason) // On Fail
+        );
+
+        function terminateTest(reason) {
+            clearInterval(timerInterval);
+            camManager.stop();
+            secSystem.stop();
+
+            if (firebaseSessionId) {
+                AssessmentService.completeSession(firebaseSessionId, wallet, {
+                    violations: reason,
+                    score: (score / (questions.length || 10)) * 100
+                });
+            }
+
+            const main = document.querySelector('main');
+            main.innerHTML = `
+                <div class="flex flex-col items-center justify-center h-full animate-slide-in p-6 text-center">
+                    <div class="w-24 h-24 bg-red-500/10 rounded-full flex items-center justify-center mb-6 text-red-500 border border-red-500/50 shadow-[0_0_30px_rgba(239,68,68,0.2)]">
+                        <i class="ri-alarm-warning-fill text-5xl"></i>
+                    </div>
+                    <h2 class="text-4xl font-display font-bold mb-4 text-white">Test Terminated</h2>
+                    <p class="text-white/50 text-lg mb-2">A security violation was detected.</p>
+                    <div class="bg-red-500/10 border border-red-500/20 px-6 py-3 rounded-xl mb-8">
+                        <p class="text-red-400 font-mono font-bold tracking-wider uppercase">${reason}</p>
+                    </div>
+                    <button onclick="window.location.href='index.html'" class="px-8 py-4 bg-white text-black font-bold rounded-xl hover:scale-105 transition-transform">
+                        Return to Dashboard
+                    </button>
+                    <p class="mt-8 text-xs text-white/20">Session ID: ${document.getElementById('session-id').innerText} • Flagged to Admin</p>
+                </div>
+            `;
+        }
+
+        // --------------------------------------------------
+        // 3. INITIALIZATION
+        // --------------------------------------------------
+        window.onload = function () {
+            // Setup Header Info but DO NOT start test
+            document.getElementById('dept-badge').innerText = currentDept.replace('-', ' ');
+            document.getElementById('session-id').innerText = Math.random().toString(36).substring(7).toUpperCase();
+
+            if (!wallet) window.location.href = 'wallet.html';
+        };
+
+        // Called when user clicks "I'm Ready" in modal
+        async function startAssessment() {
+            // 0. INIT SECURE CAMERA
+            await camManager.start();
+            if (!camManager.isActive) return; // Stop if camera failed
+
+            // Start Monitors (Fullscreen, Tabs)
+            secSystem.start();
+
+            // --- FIREBASE INTEGRATION ---
+            try {
+                const sessionDoc = await AssessmentService.startSession(wallet);
+                firebaseSessionId = sessionDoc.id;
+                console.log("Firebase Session Started:", firebaseSessionId);
+            } catch (e) {
+                console.warn("Could not start Firebase session, continuing locally.");
+            }
+
+            // 1. Hide Modal
+            const modal = document.getElementById('instruction-modal');
+            modal.classList.add('opacity-0', 'pointer-events-none');
+            setTimeout(() => modal.remove(), 500);
+
+            // 2. Un-blur Main Content
+            document.getElementById('main-header').classList.remove('opacity-50');
+            document.getElementById('main-content').classList.remove('blur-sm');
+
+            // 3. Start Logic - Fetch Questions First
+            try {
+                // Try backend first
+                console.log(`Attempting to fetch questions from backend for dept: ${currentDept}`);
+                const response = await fetch(`http://127.0.0.1:5000/questions?dept=${currentDept}`);
+                if (response.ok) {
+                    questions = await response.json();
+                    console.log("Loaded questions from backend.");
+                } else {
+                    throw new Error('Backend responded with error');
+                }
+            } catch (err) {
+                console.warn("Backend fetch failed, trying local fallback:", err);
+                try {
+                    // Local fallback: Fetch the JSON file directly
+                    const response = await fetch(`data/${currentDept}.json`);
+                    if (!response.ok) throw new Error('Local fallback also failed');
+                    const allQuestions = await response.json();
+
+                    // Shuffle and pick 10 random questions (matching backend behavior)
+                    questions = allQuestions
+                        .sort(() => 0.5 - Math.random())
+                        .slice(0, 10);
+
+                    console.log("Loaded questions from local fallback.");
+                } catch (fallbackErr) {
+                    console.error("Critical: All fetch methods failed.", fallbackErr);
+                    alert("Could not load questions. Please ensure the backend is running or department data exists.");
+                    return;
+                }
+            }
+            loadQuestion();
+
+            // 4. Keyboard Listener
+            document.addEventListener('keydown', handleKeyInput);
+
+            // 5. Try Fullscreen
+            try {
+                if (document.documentElement.requestFullscreen) {
+                    document.documentElement.requestFullscreen().catch(e => console.log(e));
+                }
+            } catch (e) { }
+        }
+
+        // --------------------------------------------------
+        // 4. CORE FUNCTIONS
+        // --------------------------------------------------
+        function loadQuestion() {
+            if (!questions || questions.length === 0) {
+                alert("No questions found for this department.");
+                window.location.href = 'skill.html';
+                return;
+            }
+            const qData = questions[currentQIndex];
+            const qEl = document.getElementById('question-text');
+            const grid = document.getElementById('options-grid');
+            const counter = document.getElementById('current-q');
+            const nextBtn = document.getElementById('btn-next');
+
+            // Reset UI
+            grid.innerHTML = '';
+            nextBtn.disabled = true;
+            nextBtn.classList.remove('bg-lime', 'text-black', 'hover:scale-105');
+            nextBtn.classList.add('bg-white/10', 'text-white/30');
+            selectedOptionIndex = null;
+
+            // Animation Reset
+            qEl.classList.remove('animate-slide-in');
+            void qEl.offsetWidth;
+            qEl.classList.add('animate-slide-in');
+
+            qEl.innerText = qData.question;
+            counter.innerText = (currentQIndex + 1).toString().padStart(2, '0');
+
+            const progress = ((currentQIndex) / questions.length) * 100;
+            document.getElementById('progress-bar').style.width = `${progress}%`;
+
+            qData.options.forEach((opt, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'option-card group relative p-6 rounded-2xl bg-white/5 border border-white/10 text-left hover:bg-white/10 hover:border-lime/50 transition-all duration-200 flex items-center gap-4';
+                btn.onclick = () => selectOption(index, btn);
+
+                btn.innerHTML = `
+                    <div class="w-8 h-8 rounded-full border border-white/20 flex items-center justify-center text-sm font-mono text-white/50 group-hover:border-lime group-hover:text-lime transition-colors">
+                        ${index + 1}
+                    </div>
+                    <span class="text-lg font-medium group-hover:text-white transition-colors">${opt}</span>
+                    <div class="absolute right-6 opacity-0 group-hover:opacity-100 transition-opacity text-lime">
+                        <i class="ri-checkbox-circle-line text-xl"></i>
+                    </div>
+                `;
+                grid.appendChild(btn);
+            });
+
+            // START TIMER FOR THIS QUESTION
+            startTimer();
+        }
+
+        function selectOption(index, btnElement) {
+            selectedOptionIndex = index;
+
+            document.querySelectorAll('.option-card').forEach(el => {
+                el.classList.remove('bg-lime/10', 'border-lime');
+                el.classList.add('bg-white/5', 'border-white/10');
+            });
+
+            btnElement.classList.remove('bg-white/5', 'border-white/10');
+            btnElement.classList.add('bg-lime/10', 'border-lime');
+
+            const nextBtn = document.getElementById('btn-next');
+            nextBtn.disabled = false;
+            nextBtn.classList.remove('bg-white/10', 'text-white/30');
+            nextBtn.classList.add('bg-lime', 'text-black', 'hover:scale-105');
+        }
+
+        async function nextQuestion() {
+            const nextBtn = document.getElementById('btn-next');
+            nextBtn.disabled = true; // Prevent double clicks
+
+            // Stop previous timer so it doesn't overlap
+            clearInterval(timerInterval);
+
+            // API Check
+            const qData = questions[currentQIndex];
+            const selectedVal = qData.options[selectedOptionIndex];
+            const studentId = document.getElementById('session-id').innerText;
+
+            if (selectedOptionIndex !== null) {
+                try {
+                    const res = await fetch('http://127.0.0.1:5000/submit_answer', {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({
+                            student_id: studentId,
+                            question_id: qData.id,
+                            selected: selectedVal,
+                            dept: currentDept
+                        })
+                    });
+                    const data = await res.json();
+                    if (data.correct) {
+                        score++;
+                    }
+                } catch (e) {
+                    console.error("Submission error:", e);
+                }
+            }
+
+            currentQIndex++;
+            if (currentQIndex < questions.length) {
+                // VERIFICATION CHECK LOGIC
+                if (currentQIndex > 0 && currentQIndex % 5 === 0) {
+                    verifier.verify();
+                } else {
+                    loadQuestion();
+                }
+            } else {
+                finishTest();
+            }
+        }
+
+        function startTimer() {
+            timer = TIME_PER_QUESTION;
+            const timerEl = document.getElementById('timer');
+            const timerBox = document.getElementById('timer-box');
+
+            if (timerInterval) clearInterval(timerInterval);
+
+            updateTimerUI(timerEl, timerBox);
+
+            timerInterval = setInterval(() => {
+                timer--;
+                updateTimerUI(timerEl, timerBox);
+
+                if (timer <= 0) {
+                    clearInterval(timerInterval);
+                    currentQIndex++;
+                    if (currentQIndex < questions.length) {
+                        loadQuestion();
+                    } else {
+                        finishTest();
+                    }
+                }
+            }, 1000);
+        }
+
+        function updateTimerUI(el, box) {
+            const m = Math.floor(timer / 60).toString().padStart(2, '0');
+            const s = (timer % 60).toString().padStart(2, '0');
+            el.innerText = `${m}:${s}`;
+
+            if (timer <= 10) {
+                el.classList.add('text-red-500', 'animate-pulse');
+                box.classList.add('border-red-500/50', 'bg-red-500/10');
+            } else {
+                el.classList.remove('text-red-500', 'animate-pulse');
+                box.classList.remove('border-red-500/50', 'bg-red-500/10');
+            }
+        }
+
+        async function finishTest() {
+            camManager.stop();
+            secSystem.stop();
+            clearInterval(timerInterval);
+            const finalScore = (score / questions.length) * 100;
+
+            // --- FIREBASE INTEGRATION ---
+            if (firebaseSessionId) {
+                try {
+                    await AssessmentService.completeSession(firebaseSessionId, wallet, {
+                        score: finalScore,
+                        correctAnswers: score,
+                        totalQuestions: questions.length
+                    });
+                } catch (e) {
+                    console.warn("Could not save results to Firebase, using local only.");
+                }
+            }
+
+            localStorage.setItem('skillfi_score', finalScore);
+
+            const main = document.querySelector('main');
+            main.innerHTML = `
+                <div class="text-center animate-pulse">
+                    <div class="w-20 h-20 border-4 border-lime border-t-transparent rounded-full animate-spin mx-auto mb-6"></div>
+                    <h2 class="text-3xl font-bold mb-2">Calculating Trust Score...</h2>
+                    <p class="text-white/50">Verifying answers on-chain</p>
+                </div>
+            `;
+
+            setTimeout(() => {
+                window.location.href = 'result.html';
+            }, 2000);
+        }
+
+        window.startAssessment = startAssessment;
+        window.loadQuestion = loadQuestion;
+        window.nextQuestion = nextQuestion;
+        window.selectOption = selectOption;
+        window.endTest = function () {
+            if (confirm("Are you sure you want to end the test? Progress will be lost.")) {
+                camManager.stop();
+                secSystem.stop();
+                window.location.href = 'index.html';
+            }
+        };
+
+        function handleKeyInput(e) {
+            if (['1', '2', '3', '4'].includes(e.key)) {
+                const idx = parseInt(e.key) - 1;
+                const btn = document.querySelectorAll('.option-card')[idx];
+                if (btn) selectOption(idx, btn);
+            }
+            if (e.key === 'Enter' && selectedOptionIndex !== null) {
+                nextQuestion();
+            }
+        }
+    </script>
+    <script src="notification.js"></script>
+</body>
+
+</html>

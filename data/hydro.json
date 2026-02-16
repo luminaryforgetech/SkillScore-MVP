@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2501,
+    "question": "What is hydroponics primarily used for?",
+    "options": [
+      "Soil-based farming",
+      "Growing plants without soil",
+      "Animal farming",
+      "Forestry"
+    ],
+    "answer": "Growing plants without soil",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2502,
+    "question": "Which medium supports plants in hydroponics?",
+    "options": [
+      "Soil",
+      "Water and nutrient solution",
+      "Sand only",
+      "Compost"
+    ],
+    "answer": "Water and nutrient solution",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2503,
+    "question": "Which essential nutrients must be supplied in hydroponics?",
+    "options": [
+      "Carbon dioxide only",
+      "Nitrogen, phosphorus, potassium, and other minerals",
+      "Oxygen only",
+      "Water only"
+    ],
+    "answer": "Nitrogen, phosphorus, potassium, and other minerals",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2504,
+    "question": "Which system circulates nutrient solution continuously in hydroponics?",
+    "options": [
+      "Ebb and flow system",
+      "Soil bed system",
+      "Drip irrigation",
+      "Fertigation"
+    ],
+    "answer": "Ebb and flow system",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2505,
+    "question": "Which plants can be grown using hydroponics?",
+    "options": [
+      "Only trees",
+      "Vegetables, herbs, and fruits",
+      "Only grains",
+      "Only flowers"
+    ],
+    "answer": "Vegetables, herbs, and fruits",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2506,
+    "question": "Which type of hydroponic system uses nutrient film running over the roots?",
+    "options": [
+      "NFT (Nutrient Film Technique)",
+      "Ebb and flow",
+      "Deep water culture",
+      "Aeroponics"
+    ],
+    "answer": "NFT (Nutrient Film Technique)",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2507,
+    "question": "Which advantage does hydroponics offer over traditional farming?",
+    "options": [
+      "Slower growth",
+      "Less control over nutrients",
+      "Faster growth and higher yield",
+      "Requires more land"
+    ],
+    "answer": "Faster growth and higher yield",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2508,
+    "question": "Which factor is crucial for plant growth in hydroponics?",
+    "options": [
+      "Soil pH only",
+      "Light, temperature, oxygen, and nutrients",
+      "Rainfall only",
+      "Pesticides only"
+    ],
+    "answer": "Light, temperature, oxygen, and nutrients",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2509,
+    "question": "What is deep water culture in hydroponics?",
+    "options": [
+      "Plants grown in soil with water",
+      "Roots suspended in nutrient-rich water",
+      "Plants grown in sand beds",
+      "Plants grown in mist"
+    ],
+    "answer": "Roots suspended in nutrient-rich water",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2510,
+    "question": "Which system sprays nutrient solution directly onto roots?",
+    "options": [
+      "NFT",
+      "Aeroponics",
+      "Ebb and flow",
+      "Drip system"
+    ],
+    "answer": "Aeroponics",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2511,
+    "question": "Which pH range is ideal for most hydroponic plants?",
+    "options": [
+      "3.0–4.0",
+      "5.5–6.5",
+      "7.5–8.5",
+      "9.0–10.0"
+    ],
+    "answer": "5.5–6.5",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2512,
+    "question": "Which nutrient is essential for leaf and stem growth?",
+    "options": [
+      "Nitrogen",
+      "Phosphorus",
+      "Potassium",
+      "Calcium"
+    ],
+    "answer": "Nitrogen",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2513,
+    "question": "Which nutrient promotes root development and flowering?",
+    "options": [
+      "Nitrogen",
+      "Phosphorus",
+      "Magnesium",
+      "Iron"
+    ],
+    "answer": "Phosphorus",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2514,
+    "question": "What is a common growing medium in hydroponics?",
+    "options": [
+      "Clay pellets, coco peat, rockwool",
+      "Sandy soil only",
+      "Peat moss only",
+      "Loam soil only"
+    ],
+    "answer": "Clay pellets, coco peat, rockwool",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2515,
+    "question": "Which problem can occur if nutrient solution is not aerated?",
+    "options": [
+      "Root rot due to lack of oxygen",
+      "Excess leaf growth",
+      "Faster flowering",
+      "Improved fruit size"
+    ],
+    "answer": "Root rot due to lack of oxygen",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2516,
+    "question": "Which system uses intermittent flooding and draining of roots?",
+    "options": [
+      "Ebb and flow",
+      "NFT",
+      "Aeroponics",
+      "Drip irrigation"
+    ],
+    "answer": "Ebb and flow",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2517,
+    "question": "Which light spectrum is most important for photosynthesis in hydroponics?",
+    "options": [
+      "Red and blue light",
+      "Green light",
+      "UV light",
+      "Infrared light"
+    ],
+    "answer": "Red and blue light",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2518,
+    "question": "Why is monitoring electrical conductivity (EC) important?",
+    "options": [
+      "To control water temperature",
+      "To measure nutrient concentration",
+      "To adjust pH",
+      "To detect pests"
+    ],
+    "answer": "To measure nutrient concentration",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2519,
+    "question": "Which benefit is offered by hydroponics?",
+    "options": [
+      "Less water usage",
+      "Soil depletion",
+      "Higher pesticide use",
+      "Slower plant growth"
+    ],
+    "answer": "Less water usage",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2520,
+    "question": "Which crop is commonly grown hydroponically?",
+    "options": [
+      "Lettuce",
+      "Wheat",
+      "Rice",
+      "Maize"
+    ],
+    "answer": "Lettuce",
+    "difficulty": 1,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2521,
+    "question": "Which disease can spread quickly in hydroponic systems?",
+    "options": [
+      "Fungal infections like Pythium",
+      "Common cold",
+      "Skin infections",
+      "Animal parasites"
+    ],
+    "answer": "Fungal infections like Pythium",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2522,
+    "question": "Why is pH adjustment important in hydroponics?",
+    "options": [
+      "To prevent plant shading",
+      "To ensure nutrient availability",
+      "To reduce water usage",
+      "To prevent leaf growth"
+    ],
+    "answer": "To ensure nutrient availability",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2523,
+    "question": "Which monitoring device measures dissolved oxygen in nutrient solution?",
+    "options": [
+      "pH meter",
+      "EC meter",
+      "DO meter",
+      "Thermometer"
+    ],
+    "answer": "DO meter",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2524,
+    "question": "Which hydroponic method is most space-efficient?",
+    "options": [
+      "NFT (Nutrient Film Technique)",
+      "Deep water culture",
+      "Soil farming",
+      "Traditional irrigation"
+    ],
+    "answer": "NFT (Nutrient Film Technique)",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  },
+  {
+    "id": 2525,
+    "question": "Which factor affects the flavor of hydroponically grown plants?",
+    "options": [
+      "Nutrient composition and pH",
+      "Container color",
+      "Light source only",
+      "Humidity only"
+    ],
+    "answer": "Nutrient composition and pH",
+    "difficulty": 2,
+    "topic": "Hydroponics"
+  }
+]

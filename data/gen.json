@@ -1,0 +1,327 @@
+[
+    {
+        "id": 2201,
+        "question": "What is the capital of France?",
+        "options": [
+            "London",
+            "Berlin",
+            "Paris",
+            "Madrid"
+        ],
+        "answer": "Paris",
+        "difficulty": 1,
+        "topic": "Geography"
+    },
+    {
+        "id": 2202,
+        "question": "Which planet is known as the Red Planet?",
+        "options": [
+            "Venus",
+            "Mars",
+            "Jupiter",
+            "Saturn"
+        ],
+        "answer": "Mars",
+        "difficulty": 1,
+        "topic": "Science"
+    },
+    {
+        "id": 2203,
+        "question": "Who wrote 'Romeo and Juliet'?",
+        "options": [
+            "Charles Dickens",
+            "William Shakespeare",
+            "Mark Twain",
+            "Jane Austen"
+        ],
+        "answer": "William Shakespeare",
+        "difficulty": 1,
+        "topic": "Literature"
+    },
+    {
+        "id": 2204,
+        "question": "What is the largest ocean on Earth?",
+        "options": [
+            "Atlantic Ocean",
+            "Indian Ocean",
+            "Arctic Ocean",
+            "Pacific Ocean"
+        ],
+        "answer": "Pacific Ocean",
+        "difficulty": 1,
+        "topic": "Geography"
+    },
+    {
+        "id": 2205,
+        "question": "What is the chemical symbol for water?",
+        "options": [
+            "H2O",
+            "CO2",
+            "O2",
+            "NaCl"
+        ],
+        "answer": "H2O",
+        "difficulty": 1,
+        "topic": "Science"
+    },
+    {
+        "id": 2206,
+        "question": "Which element has the atomic symbol 'Au'?",
+        "options": [
+            "Silver",
+            "Copper",
+            "Gold",
+            "Iron"
+        ],
+        "answer": "Gold",
+        "difficulty": 2,
+        "topic": "Science"
+    },
+    {
+        "id": 2207,
+        "question": "In which year did World War II end?",
+        "options": [
+            "1918",
+            "1941",
+            "1945",
+            "1950"
+        ],
+        "answer": "1945",
+        "difficulty": 2,
+        "topic": "History"
+    },
+    {
+        "id": 2208,
+        "question": "What is the smallest prime number?",
+        "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+        ],
+        "answer": "2",
+        "difficulty": 1,
+        "topic": "Mathematics"
+    },
+    {
+        "id": 2209,
+        "question": "Which country is famous for the Great Barrier Reef?",
+        "options": [
+            "USA",
+            "Australia",
+            "Brazil",
+            "Japan"
+        ],
+        "answer": "Australia",
+        "difficulty": 1,
+        "topic": "Geography"
+    },
+    {
+        "id": 2210,
+        "question": "Who painted the 'Mona Lisa'?",
+        "options": [
+            "Vincent van Gogh",
+            "Pablo Picasso",
+            "Leonardo da Vinci",
+            "Claude Monet"
+        ],
+        "answer": "Leonardo da Vinci",
+        "difficulty": 1,
+        "topic": "Art"
+    },
+    {
+        "id": 2211,
+        "question": "What is the hardest natural substance on Earth?",
+        "options": [
+            "Gold",
+            "Iron",
+            "Diamond",
+            "Quartz"
+        ],
+        "answer": "Diamond",
+        "difficulty": 1,
+        "topic": "Science"
+    },
+    {
+        "id": 2212,
+        "question": "Which gas do plants absorb from the atmosphere for photosynthesis?",
+        "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon Dioxide",
+            "Hydrogen"
+        ],
+        "answer": "Carbon Dioxide",
+        "difficulty": 1,
+        "topic": "Science"
+    },
+    {
+        "id": 2213,
+        "question": "What is the currency of Japan?",
+        "options": [
+            "Yuan",
+            "Won",
+            "Yen",
+            "Baht"
+        ],
+        "answer": "Yen",
+        "difficulty": 1,
+        "topic": "Finance"
+    },
+    {
+        "id": 2214,
+        "question": "Which bone is the longest in the human body?",
+        "options": [
+            "Fibula",
+            "Tibia",
+            "Femur",
+            "Humerus"
+        ],
+        "answer": "Femur",
+        "difficulty": 2,
+        "topic": "Biology"
+    },
+    {
+        "id": 2215,
+        "question": "Who was the first man to walk on the moon?",
+        "options": [
+            "Yuri Gagarin",
+            "Buzz Aldrin",
+            "Neil Armstrong",
+            "John Glenn"
+        ],
+        "answer": "Neil Armstrong",
+        "difficulty": 1,
+        "topic": "History"
+    },
+    {
+        "id": 2216,
+        "question": "How many continents are there on Earth?",
+        "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+        ],
+        "answer": "7",
+        "difficulty": 1,
+        "topic": "Geography"
+    },
+    {
+        "id": 2217,
+        "question": "What is the main ingredient in hummus?",
+        "options": [
+            "Lentils",
+            "Chickpeas",
+            "Soybeans",
+            "Green peas"
+        ],
+        "answer": "Chickpeas",
+        "difficulty": 1,
+        "topic": "General"
+    },
+    {
+        "id": 2218,
+        "question": "Which musical instrument has 88 keys?",
+        "options": [
+            "Guitar",
+            "Violin",
+            "Piano",
+            "Flute"
+        ],
+        "answer": "Piano",
+        "difficulty": 1,
+        "topic": "Music"
+    },
+    {
+        "id": 2219,
+        "question": "What is the boiling point of water at sea level?",
+        "options": [
+            "90°C",
+            "100°C",
+            "110°C",
+            "120°C"
+        ],
+        "answer": "100°C",
+        "difficulty": 1,
+        "topic": "Science"
+    },
+    {
+        "id": 2220,
+        "question": "Which country is known as the Land of the Rising Sun?",
+        "options": [
+            "China",
+            "India",
+            "Japan",
+            "South Korea"
+        ],
+        "answer": "Japan",
+        "difficulty": 1,
+        "topic": "Geography"
+    },
+    {
+        "id": 2221,
+        "question": "What is the fastest land animal?",
+        "options": [
+            "Lion",
+            "Cheetah",
+            "Leopard",
+            "Pronghorn"
+        ],
+        "answer": "Cheetah",
+        "difficulty": 1,
+        "topic": "Nature"
+    },
+    {
+        "id": 2222,
+        "question": "How many legs does a spider have?",
+        "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+        ],
+        "answer": "8",
+        "difficulty": 1,
+        "topic": "Nature"
+    },
+    {
+        "id": 2223,
+        "question": "What is the largest desert in the world?",
+        "options": [
+            "Sahara",
+            "Gobi",
+            "Antarctic Desert",
+            "Arabian Desert"
+        ],
+        "answer": "Antarctic Desert",
+        "difficulty": 3,
+        "topic": "Geography"
+    },
+    {
+        "id": 2224,
+        "question": "Who developed the theory of relativity?",
+        "options": [
+            "Isaac Newton",
+            "Albert Einstein",
+            "Nikola Tesla",
+            "Marie Curie"
+        ],
+        "answer": "Albert Einstein",
+        "difficulty": 2,
+        "topic": "Science"
+    },
+    {
+        "id": 2225,
+        "question": "Which language has the most native speakers in the world?",
+        "options": [
+            "English",
+            "Spanish",
+            "Mandarin Chinese",
+            "Hindi"
+        ],
+        "answer": "Mandarin Chinese",
+        "difficulty": 2,
+        "topic": "General"
+    }
+]

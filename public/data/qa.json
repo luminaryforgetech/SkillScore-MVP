@@ -1,0 +1,328 @@
+[
+  {
+    "id": 1901,
+    "question": "What is the primary goal of Quality Assurance (QA)?",
+    "options": [
+      "To write code",
+      "To ensure software meets quality standards",
+      "To deploy applications",
+      "To design user interfaces"
+    ],
+    "answer": "To ensure software meets quality standards",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1902,
+    "question": "What is software testing?",
+    "options": [
+      "Writing software code",
+      "Evaluating software to find defects",
+      "Designing databases",
+      "Managing servers"
+    ],
+    "answer": "Evaluating software to find defects",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1903,
+    "question": "Which testing is done without executing the code?",
+    "options": [
+      "Unit testing",
+      "Integration testing",
+      "Static testing",
+      "System testing"
+    ],
+    "answer": "Static testing",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1904,
+    "question": "What is manual testing?",
+    "options": [
+      "Testing using scripts",
+      "Testing performed by humans without automation",
+      "Testing done by AI",
+      "Testing databases only"
+    ],
+    "answer": "Testing performed by humans without automation",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1905,
+    "question": "What is automation testing?",
+    "options": [
+      "Manual execution of test cases",
+      "Using tools to execute test cases",
+      "Testing hardware",
+      "Testing networks"
+    ],
+    "answer": "Using tools to execute test cases",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1906,
+    "question": "Which testing level tests individual components?",
+    "options": [
+      "System testing",
+      "Integration testing",
+      "Unit testing",
+      "Acceptance testing"
+    ],
+    "answer": "Unit testing",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1907,
+    "question": "What is integration testing?",
+    "options": [
+      "Testing complete software",
+      "Testing individual modules",
+      "Testing interaction between modules",
+      "Testing user acceptance"
+    ],
+    "answer": "Testing interaction between modules",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1908,
+    "question": "What is system testing?",
+    "options": [
+      "Testing individual units",
+      "Testing integrated modules",
+      "Testing the complete system",
+      "Testing only UI"
+    ],
+    "answer": "Testing the complete system",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1909,
+    "question": "What is user acceptance testing (UAT)?",
+    "options": [
+      "Testing by developers",
+      "Testing by testers",
+      "Testing by end users",
+      "Testing by automation tools"
+    ],
+    "answer": "Testing by end users",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1910,
+    "question": "What is a test case?",
+    "options": [
+      "A software bug",
+      "A document with test steps and expected results",
+      "A testing tool",
+      "A code module"
+    ],
+    "answer": "A document with test steps and expected results",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1911,
+    "question": "What is regression testing?",
+    "options": [
+      "Testing new features only",
+      "Testing after code changes to ensure existing functionality works",
+      "Testing performance",
+      "Testing security"
+    ],
+    "answer": "Testing after code changes to ensure existing functionality works",
+    "difficulty": 2,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1912,
+    "question": "Which testing focuses on system speed and scalability?",
+    "options": [
+      "Functional testing",
+      "Security testing",
+      "Performance testing",
+      "Usability testing"
+    ],
+    "answer": "Performance testing",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1913,
+    "question": "What is smoke testing?",
+    "options": [
+      "Detailed testing of features",
+      "Testing critical functionalities build-wise",
+      "Testing UI design",
+      "Testing database performance"
+    ],
+    "answer": "Testing critical functionalities build-wise",
+    "difficulty": 2,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1914,
+    "question": "What is sanity testing?",
+    "options": [
+      "Full regression testing",
+      "Testing after minor changes",
+      "Testing hardware",
+      "Testing documentation"
+    ],
+    "answer": "Testing after minor changes",
+    "difficulty": 2,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1915,
+    "question": "Which testing ensures the application is secure?",
+    "options": [
+      "Performance testing",
+      "Usability testing",
+      "Security testing",
+      "Compatibility testing"
+    ],
+    "answer": "Security testing",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1916,
+    "question": "What is a bug or defect?",
+    "options": [
+      "Expected behavior",
+      "Error in software functionality",
+      "Test case",
+      "Requirement document"
+    ],
+    "answer": "Error in software functionality",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1917,
+    "question": "Which document describes what the software should do?",
+    "options": [
+      "Test plan",
+      "Bug report",
+      "Requirement specification",
+      "Test summary"
+    ],
+    "answer": "Requirement specification",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1918,
+    "question": "What is a test plan?",
+    "options": [
+      "A list of bugs",
+      "A strategy document for testing activities",
+      "A test script",
+      "A deployment plan"
+    ],
+    "answer": "A strategy document for testing activities",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1919,
+    "question": "Which tool is commonly used for automation testing?",
+    "options": [
+      "JIRA",
+      "Selenium",
+      "Postman",
+      "Git"
+    ],
+    "answer": "Selenium",
+    "difficulty": 2,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1920,
+    "question": "What is black box testing?",
+    "options": [
+      "Testing internal code structure",
+      "Testing without knowledge of internal code",
+      "Testing databases",
+      "Testing algorithms"
+    ],
+    "answer": "Testing without knowledge of internal code",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1921,
+    "question": "What is white box testing?",
+    "options": [
+      "Testing UI only",
+      "Testing without code access",
+      "Testing internal code structure",
+      "Testing performance"
+    ],
+    "answer": "Testing internal code structure",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1922,
+    "question": "What is compatibility testing?",
+    "options": [
+      "Testing security",
+      "Testing across devices, browsers, or OS",
+      "Testing databases",
+      "Testing algorithms"
+    ],
+    "answer": "Testing across devices, browsers, or OS",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1923,
+    "question": "What is usability testing?",
+    "options": [
+      "Testing speed",
+      "Testing ease of use",
+      "Testing security",
+      "Testing code logic"
+    ],
+    "answer": "Testing ease of use",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1924,
+    "question": "Who is responsible for fixing defects?",
+    "options": [
+      "Tester",
+      "Project manager",
+      "Developer",
+      "Client"
+    ],
+    "answer": "Developer",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  },
+  {
+    "id": 1925,
+    "question": "Why is QA and testing important?",
+    "options": [
+      "To increase code length",
+      "To reduce software cost",
+      "To improve software quality and reliability",
+      "To delay releases"
+    ],
+    "answer": "To improve software quality and reliability",
+    "difficulty": 1,
+    "topic": "QA and Testing"
+  }
+]
+

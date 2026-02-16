@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" class="lenis lenis-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ScoreSkill</title>
+
+    <!-- Fonts -->
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@300,400,500,600,700&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#CCFF00', // Acid Lime
+                            accent: '#aaff00',
+                            dark: '#050505',
+                            card: '#0A0A0A',
+                            border: 'rgba(255,255,255,0.08)'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Clash Display', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    letterSpacing: {
+                        'tightest': '-0.04em',
+                    },
+                    backgroundImage: {
+                        'noise': "url('data:image/svg+xml,%3Csvg viewBox=\"0 0 200 200\" xmlns=\"http://www.w3.org/2000/svg\"%3E%3Cfilter id=\"noiseFilter\"%3E%3CfeTurbulence type=\"fractalNoise\" baseFrequency=\"0.65\" numOctaves=\"3\" stitchTiles=\"stitch\"/%3E%3C/filter%3E%3Crect width=\"100%25\" height=\"100%25\" filter=\"url(%23noiseFilter)\"/%3E%3C/svg%3E')",
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --brand: #CCFF00;
+        }
+
+        body {
+            background-color: #020202;
+            color: #ffffff;
+            cursor: none;
+            overflow-x: hidden;
+        }
+
+        /* --- Premium Cursor --- */
+        .cursor-dot {
+            width: 8px;
+            height: 8px;
+            background: var(--brand);
+            position: fixed;
+            top: 0;
+            left: 0;
+            border-radius: 50%;
+            z-index: 9999;
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            mix-blend-mode: difference;
+        }
+
+        .cursor-outline {
+            width: 40px;
+            height: 40px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            position: fixed;
+            top: 0;
+            left: 0;
+            border-radius: 50%;
+            z-index: 9998;
+            pointer-events: none;
+            transform: translate(-50%, -50%);
+            transition: width 0.3s, height 0.3s, background 0.3s;
+        }
+
+        /* --- Next-Gen Grid Background --- */
+        .cyber-grid {
+            background-size: 50px 50px;
+            background-image:
+                linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+            mask-image: radial-gradient(ellipse at center, black 40%, transparent 80%);
+            perspective: 1000px;
+            transform-style: preserve-3d;
+        }
+
+        /* --- Spotlight Card Effect --- */
+        .spotlight-card {
+            background: rgba(10, 10, 10, 0.6);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+
+        .spotlight-card::before {
+            content: "";
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: radial-gradient(800px circle at var(--mouse-x) var(--mouse-y),
+                    rgba(255, 255, 255, 0.06),
+                    transparent 40%);
+            z-index: 1;
+            opacity: 0;
+            transition: opacity 0.5s;
+            pointer-events: none;
+        }
+
+        .spotlight-card:hover::before {
+            opacity: 1;
+        }
+
+        .spotlight-card::after {
+            content: "";
+            position: absolute;
+            height: 100%;
+            width: 100%;
+            top: 0;
+            left: 0;
+            background: radial-gradient(600px circle at var(--mouse-x) var(--mouse-y),
+                    rgba(204, 255, 0, 0.15),
+                    transparent 40%);
+            z-index: 3;
+            opacity: 0;
+            transition: opacity 0.5s;
+            pointer-events: none;
+        }
+
+        .spotlight-card:hover::after {
+            opacity: 1;
+        }
+
+        .card-content {
+            position: relative;
+            z-index: 10;
+        }
+
+        /* --- Utilities --- */
+        .text-glow {
+            text-shadow: 0 0 30px rgba(204, 255, 0, 0.3);
+        }
+
+        .hero-title-stroke {
+            -webkit-text-stroke: 1px rgba(255, 255, 255, 0.2);
+            color: transparent;
+        }
+
+        /* Floating HUD Nav */
+        .hud-nav {
+            background: rgba(10, 10, 10, 0.6);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.5);
+        }
+
+        /* Marquee Skew */
+        .skew-scroll {
+            transform: rotate(-2deg) scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="antialiased selection:bg-brand selection:text-black">
+
+    <!-- Cursor -->
+    <div class="cursor-dot hidden md:block"></div>
+    <div class="cursor-outline hidden md:block"></div>
+
+    <!-- Backgrounds -->
+    <div class="fixed inset-0 z-[-1] opacity-20 bg-noise pointer-events-none"></div>
+    <div class="fixed inset-0 z-[-2] cyber-grid"></div>
+
+    <!-- Ambient Light -->
+    <div
+        class="fixed top-[-20%] left-[50%] -translate-x-1/2 w-[80vw] h-[60vh] bg-brand/10 rounded-full blur-[150px] pointer-events-none z-[-2]">
+    </div>
+
+    <!-- Navigation (Floating HUD) -->
+    <nav class="fixed top-6 left-0 w-full z-50 px-4 flex justify-center">
+        <div class="hud-nav max-w-4xl w-full rounded-2xl px-2 py-2 flex justify-between items-center pl-6">
+            <!-- Brand -->
+            <a href="#" class="flex items-center gap-2 group">
+                <div class="w-2 h-2 bg-brand rounded-full animate-pulse"></div>
+                <span
+                    class="font-display font-semibold text-lg tracking-tight group-hover:text-brand transition-colors">SkillFi</span>
+            </a>
+
+            <!-- Links -->
+            <div class="hidden md:flex items-center">
+                <a href="#section"
+                    class="px-5 py-2 text-[11px] font-mono uppercase text-white/50 hover:text-white transition-colors">Workflow</a>
+                <a href="#footer"
+                    class="px-5 py-2 text-[11px] font-mono uppercase text-white/50 hover:text-white transition-colors">Footer</a>
+
+            </div>
+
+            <!-- Action -->
+            <button onclick="window.location.href='wallet.html'"
+                class="bg-white text-black px-5 py-2.5 rounded-xl font-medium text-xs font-mono uppercase tracking-wide hover:bg-brand transition-colors duration-300">
+                Get Started
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex flex-col justify-center items-center pt-24 overflow-hidden">
+
+        <!-- Technical Badges -->
+        <div class="flex flex-col items-center gap-4 mb-8 hero-anim opacity-0">
+            <div class="flex items-center gap-2 px-3 py-1 rounded-full border border-white/10 bg-white/5 backdrop-blur">
+                <span class="w-1.5 h-1.5 rounded-full bg-brand"></span>
+
+            </div>
+        </div>
+
+        <!-- Typography -->
+        <div class="relative z-10 text-center px-4">
+            <h1 class="font-display font-medium text-[13vw] leading-[0.85] tracking-tightest mix-blend-screen">
+                <div class="overflow-hidden"><span class="block hero-text-reveal">Skills as a </span></div>
+                <div class="overflow-hidden"><span class="block hero-text-reveal text-white/20 italic font-serif">new
+                        form </span></div>
+                <div class="overflow-hidden"><span class="block hero-text-reveal text-brand text-glow">of Credit </span>
+                </div>
+            </h1>
+        </div>
+
+        <!-- Subtext -->
+        <div class="mt-12 max-w-md text-center hero-anim opacity-0 px-6">
+            <p class="text-white/60 text-base leading-relaxed">
+                Turn your on-chain history and professional reputation into a liquid asset.
+                <span class="text-white border-b border-white/20 pb-0.5">No collateral required.</span>
+            </p>
+        </div>
+
+        <!-- CTA -->
+        <div class="mt-12 hero-anim opacity-0 magnetic-wrap">
+            <a href="#"
+                class="group relative inline-flex items-center gap-4 px-8 py-4 bg-brand rounded-full overflow-hidden">
+                <span class="relative z-10 font-bold text-black text-sm tracking-wide">START BUILDING</span>
+                <i
+                    class="ri-arrow-right-line relative z-10 text-black text-lg transition-transform group-hover:translate-x-1"></i>
+                <div
+                    class="absolute inset-0 bg-white translate-y-full group-hover:translate-y-0 transition-transform duration-300 ease-in-out">
+                </div>
+            </a>
+        </div>
+
+    </header>
+
+    <!-- Skewed Marquee -->
+    <div class="relative py-12 bg-black overflow-hidden z-20 skew-scroll border-y border-white/10">
+        <div class="marquee-track flex whitespace-nowrap gap-12 opacity-80">
+            <span class="text-6xl font-display font-medium text-white/20 uppercase">Zero Knowledge <span
+                    class="text-brand">///</span></span>
+            <span class="text-6xl font-display font-medium text-white/20 uppercase">Liquid Identity <span
+                    class="text-brand">///</span></span>
+            <span class="text-6xl font-display font-medium text-white/20 uppercase">Trust Scoring <span
+                    class="text-brand">///</span></span>
+            <span class="text-6xl font-display font-medium text-white/20 uppercase">Zero Knowledge <span
+                    class="text-brand">///</span></span>
+            <span class="text-6xl font-display font-medium text-white/20 uppercase">Liquid Identity <span
+                    class="text-brand">///</span></span>
+        </div>
+    </div>
+
+    <!-- Ecosystem Bento -->
+
+
+    <!-- Stacking Process Cards -->
+    <section id="workflow" class="py-32 bg-[#020202] relative border-t border-white/5">
+        <div class="container max-w-[1400px] mx-auto px-6 flex flex-col lg:flex-row gap-20">
+
+            <!-- Sticky Text -->
+            <div class="lg:w-1/3 lg:h-screen lg:sticky lg:top-0 flex flex-col justify-center py-20">
+                <span class="font-mono text-brand mb-6 text-xs tracking-widest">[ WORKFLOW ]</span>
+                <h2 class="font-display text-6xl md:text-7xl mb-6 leading-none">From Skill <br><span
+                        class="text-white/20">To Capital.</span></h2>
+                <p class="text-white/50">Three automated steps to unlock liquidity, secured by Chainlink CCIP.</p>
+            </div>
+
+            <!-- Cards -->
+            <div class="lg:w-2/3 flex flex-col gap-[10vh] pb-32 pt-20">
+
+                <!-- Step 1 -->
+                <div
+                    class="card-stack bg-[#080808] border border-white/10 p-12 rounded-[3rem] sticky top-32 min-h-[400px] flex flex-col justify-between transition-transform hover:scale-[1.02]">
+                    <div class="flex justify-between items-start">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-brand/10 text-brand flex items-center justify-center text-2xl border border-brand/20">
+                            <i class="ri-link-m"></i>
+                        </div>
+                        <span class="font-display text-6xl text-white/5 font-bold">01</span>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-display mb-4">Connect Identities</h3>
+                        <p class="text-white/50 max-w-md">Link Web2 accounts securely. We scan verified work history and
+                            code commits.</p>
+                    </div>
+                </div>
+
+                <!-- Step 2 -->
+                <div
+                    class="card-stack bg-[#080808] border border-white/10 p-12 rounded-[3rem] sticky top-40 min-h-[400px] flex flex-col justify-between transition-transform hover:scale-[1.02] shadow-2xl shadow-black">
+                    <div class="flex justify-between items-start">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-blue-500/10 text-blue-400 flex items-center justify-center text-2xl border border-blue-500/20">
+                            <i class="ri-cpu-line"></i>
+                        </div>
+                        <span class="font-display text-6xl text-white/5 font-bold">02</span>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-display mb-4">Algorithmic Scoring</h3>
+                        <p class="text-white/50 max-w-md">AI generates a Trust Score (0-100), minted as a dynamic
+                            Soulbound Token.</p>
+                    </div>
+                </div>
+
+                <!-- Step 3 -->
+                <div
+                    class="card-stack bg-[#080808] border border-white/10 p-12 rounded-[3rem] sticky top-48 min-h-[400px] flex flex-col justify-between transition-transform hover:scale-[1.02] shadow-2xl shadow-black">
+                    <div class="flex justify-between items-start">
+                        <div
+                            class="w-16 h-16 rounded-2xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-2xl border border-purple-500/20">
+                            <i class="ri-safe-2-line"></i>
+                        </div>
+                        <span class="font-display text-6xl text-white/5 font-bold">03</span>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-display mb-4">Unlock Liquidity</h3>
+                        <p class="text-white/50 max-w-md">Access undercollateralized loans or instant treasury payouts
+                            without KYC.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="bg-black border-t border-white/10 pt-32 pb-12 relative overflow-hidden">
+        <!-- Footer Glow -->
+        <div
+            class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-[500px] bg-gradient-to-b from-brand/5 to-transparent pointer-events-none">
+        </div>
+
+        <div class="container mx-auto px-6 relative z-10 text-center">
+            <h2
+                class="font-display text-[15vw] leading-none text-white/10 tracking-tighter hover:text-white/20 transition-colors duration-500 select-none">
+                SKILLFI
+            </h2>
+
+            <div class="mt-12 flex flex-wrap justify-center gap-8 mb-20">
+                <a href="#" class="font-mono text-xs text-white/40 hover:text-brand uppercase">Twitter</a>
+                <a href="#" class="font-mono text-xs text-white/40 hover:text-brand uppercase">Discord</a>
+                <a href="#" class="font-mono text-xs text-white/40 hover:text-brand uppercase">GitHub</a>
+                <a href="#" class="font-mono text-xs text-white/40 hover:text-brand uppercase">Docs</a>
+            </div>
+
+            <div class="flex justify-between items-center border-t border-white/10 pt-8">
+                <span class="font-mono text-[10px] text-white/20">© 2026 SkillFi Protocol</span>
+                <div class="flex items-center gap-2">
+                    <span class="w-1.5 h-1.5 rounded-full bg-brand animate-pulse"></span>
+                    <span class="font-mono text-[10px] text-brand">All Systems Normal</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/studio-freight/lenis@1.0.29/bundled/lenis.min.js"></script>
+
+    <script>
+        // --- 1. Lenis Smooth Scroll ---
+        const lenis = new Lenis({ lerp: 0.08, wheelMultiplier: 1.2 });
+        function raf(time) {
+            lenis.raf(time);
+            requestAnimationFrame(raf);
+        }
+        requestAnimationFrame(raf);
+
+        // --- 2. Custom Cursor ---
+        const cursorDot = document.querySelector('.cursor-dot');
+        const cursorOutline = document.querySelector('.cursor-outline');
+
+        window.addEventListener('mousemove', (e) => {
+            const posX = e.clientX;
+            const posY = e.clientY;
+
+            cursorDot.style.left = `${posX}px`;
+            cursorDot.style.top = `${posY}px`;
+
+            cursorOutline.animate({
+                left: `${posX}px`,
+                top: `${posY}px`
+            }, { duration: 500, fill: "forwards" });
+        });
+
+        // Hover States
+        document.querySelectorAll('a, button, .spotlight-card').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                cursorOutline.style.transform = 'translate(-50%, -50%) scale(1.5)';
+                cursorOutline.style.backgroundColor = 'rgba(255,255,255,0.1)';
+                cursorOutline.style.borderColor = 'transparent';
+            });
+            el.addEventListener('mouseleave', () => {
+                cursorOutline.style.transform = 'translate(-50%, -50%) scale(1)';
+                cursorOutline.style.backgroundColor = 'transparent';
+                cursorOutline.style.borderColor = 'rgba(255,255,255,0.2)';
+            });
+        });
+
+        // --- 3. Spotlight Effect on Cards ---
+        document.querySelectorAll('.spotlight-card').forEach(card => {
+            card.addEventListener('mousemove', e => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                card.style.setProperty('--mouse-x', `${x}px`);
+                card.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+
+        // --- 4. GSAP Animations ---
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero Reveal
+        const heroTimeline = gsap.timeline();
+        heroTimeline.from(".hero-text-reveal", {
+            y: 150, rotationX: -20, opacity: 0,
+            duration: 1.5, stagger: 0.1, ease: "power4.out"
+        }).to(".hero-anim", {
+            opacity: 1, y: 0, duration: 1, stagger: 0.1, ease: "power2.out"
+        }, "-=0.8");
+
+        // Marquee
+        gsap.to(".marquee-track", {
+            xPercent: -50, ease: "none", duration: 20, repeat: -1
+        });
+
+        // Stack Cards Parallax
+        document.querySelectorAll('.card-stack').forEach((card, i) => {
+            gsap.from(card, {
+                scrollTrigger: {
+                    trigger: card,
+                    start: "top bottom",
+                    scrub: 1
+                },
+                y: 100,
+                opacity: 0.8,
+                scale: 0.95
+            })
+        });
+    </script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <script src="contracts-config.js"></script>
+    <script src="web3.js"></script>
+    <script src="notification.js"></script>
+</body>
+
+</html>

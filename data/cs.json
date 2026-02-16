@@ -1,0 +1,327 @@
+[
+  {
+    "id": 201,
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "Hyper Transfer Markup Language",
+      "HyperText Multiple Language"
+    ],
+    "answer": "HyperText Markup Language",
+    "difficulty": 1,
+    "topic": "Web Development"
+  },
+  {
+    "id": 202,
+    "question": "Which language is primarily used for styling web pages?",
+    "options": [
+      "HTML",
+      "JavaScript",
+      "CSS",
+      "Python"
+    ],
+    "answer": "CSS",
+    "difficulty": 1,
+    "topic": "Web Development"
+  },
+  {
+    "id": 203,
+    "question": "Which of the following is NOT a programming language?",
+    "options": [
+      "Python",
+      "Java",
+      "HTTP",
+      "C++"
+    ],
+    "answer": "HTTP",
+    "difficulty": 1,
+    "topic": "Programming Basics"
+  },
+  {
+    "id": 204,
+    "question": "What does CSS stand for?",
+    "options": [
+      "Computer Style Sheets",
+      "Cascading Style Sheets",
+      "Creative Style System",
+      "Colorful Style Sheets"
+    ],
+    "answer": "Cascading Style Sheets",
+    "difficulty": 1,
+    "topic": "Web Development"
+  },
+  {
+    "id": 205,
+    "question": "Which symbol is used for single-line comments in JavaScript?",
+    "options": [
+      "<!-- -->",
+      "//",
+      "/* */",
+      "#"
+    ],
+    "answer": "//",
+    "difficulty": 1,
+    "topic": "JavaScript"
+  },
+  {
+    "id": 206,
+    "question": "What is the output of: console.log(typeof null)?",
+    "options": [
+      "null",
+      "object",
+      "undefined",
+      "number"
+    ],
+    "answer": "object",
+    "difficulty": 2,
+    "topic": "JavaScript"
+  },
+  {
+    "id": 207,
+    "question": "Which keyword is used to declare a constant in JavaScript?",
+    "options": [
+      "let",
+      "var",
+      "const",
+      "static"
+    ],
+    "answer": "const",
+    "difficulty": 1,
+    "topic": "JavaScript"
+  },
+  {
+    "id": 208,
+    "question": "What does API stand for?",
+    "options": [
+      "Application Programming Interface",
+      "Advanced Programming Interface",
+      "Application Process Integration",
+      "Automated Programming Interface"
+    ],
+    "answer": "Application Programming Interface",
+    "difficulty": 1,
+    "topic": "Software Engineering"
+  },
+  {
+    "id": 209,
+    "question": "Which data structure follows FIFO principle?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Tree",
+      "Graph"
+    ],
+    "answer": "Queue",
+    "difficulty": 2,
+    "topic": "Data Structures"
+  },
+  {
+    "id": 210,
+    "question": "Which data structure follows LIFO principle?",
+    "options": [
+      "Queue",
+      "Array",
+      "Stack",
+      "Linked List"
+    ],
+    "answer": "Stack",
+    "difficulty": 2,
+    "topic": "Data Structures"
+  },
+  {
+    "id": 211,
+    "question": "What is Git primarily used for?",
+    "options": [
+      "Code execution",
+      "Version control",
+      "Database management",
+      "Testing"
+    ],
+    "answer": "Version control",
+    "difficulty": 1,
+    "topic": "Dev Tools"
+  },
+  {
+    "id": 212,
+    "question": "Which command is used to upload local commits to a remote repository?",
+    "options": [
+      "git pull",
+      "git push",
+      "git clone",
+      "git commit"
+    ],
+    "answer": "git push",
+    "difficulty": 2,
+    "topic": "Git"
+  },
+  {
+    "id": 213,
+    "question": "Which HTTP method is typically used to retrieve data?",
+    "options": [
+      "POST",
+      "PUT",
+      "GET",
+      "DELETE"
+    ],
+    "answer": "GET",
+    "difficulty": 1,
+    "topic": "Web Development"
+  },
+  {
+    "id": 214,
+    "question": "Which HTTP status code means 'Not Found'?",
+    "options": [
+      "200",
+      "301",
+      "404",
+      "500"
+    ],
+    "answer": "404",
+    "difficulty": 1,
+    "topic": "Web Development"
+  },
+  {
+    "id": 215,
+    "question": "What is a primary key in a database?",
+    "options": [
+      "A duplicate value",
+      "A unique identifier",
+      "A foreign key",
+      "An index"
+    ],
+    "answer": "A unique identifier",
+    "difficulty": 2,
+    "topic": "Databases"
+  },
+  {
+    "id": 216,
+    "question": "Which SQL command is used to retrieve data?",
+    "options": [
+      "INSERT",
+      "DELETE",
+      "SELECT",
+      "UPDATE"
+    ],
+    "answer": "SELECT",
+    "difficulty": 1,
+    "topic": "Databases"
+  },
+  {
+    "id": 217,
+    "question": "Which of the following is a NoSQL database?",
+    "options": [
+      "MySQL",
+      "PostgreSQL",
+      "MongoDB",
+      "Oracle"
+    ],
+    "answer": "MongoDB",
+    "difficulty": 2,
+    "topic": "Databases"
+  },
+  {
+    "id": 218,
+    "question": "What does OOP stand for?",
+    "options": [
+      "Object Oriented Programming",
+      "Open Object Protocol",
+      "Operational Object Programming",
+      "Object Operation Process"
+    ],
+    "answer": "Object Oriented Programming",
+    "difficulty": 1,
+    "topic": "Programming Concepts"
+  },
+  {
+    "id": 219,
+    "question": "Which OOP concept allows using the same function name with different implementations?",
+    "options": [
+      "Inheritance",
+      "Encapsulation",
+      "Polymorphism",
+      "Abstraction"
+    ],
+    "answer": "Polymorphism",
+    "difficulty": 2,
+    "topic": "Programming Concepts"
+  },
+  {
+    "id": 220,
+    "question": "Which keyword is used to inherit a class in Java?",
+    "options": [
+      "this",
+      "extends",
+      "implements",
+      "super"
+    ],
+    "answer": "extends",
+    "difficulty": 2,
+    "topic": "Java"
+  },
+  {
+    "id": 221,
+    "question": "What is the time complexity of binary search?",
+    "options": [
+      "O(n)",
+      "O(log n)",
+      "O(n log n)",
+      "O(1)"
+    ],
+    "answer": "O(log n)",
+    "difficulty": 3,
+    "topic": "Algorithms"
+  },
+  {
+    "id": 222,
+    "question": "Which sorting algorithm has the best average-case time complexity?",
+    "options": [
+      "Bubble Sort",
+      "Insertion Sort",
+      "Quick Sort",
+      "Selection Sort"
+    ],
+    "answer": "Quick Sort",
+    "difficulty": 3,
+    "topic": "Algorithms"
+  },
+  {
+    "id": 223,
+    "question": "What does REST stand for?",
+    "options": [
+      "Remote Execution State Transfer",
+      "Representational State Transfer",
+      "Reliable State Transfer",
+      "Resource Execution Service Tool"
+    ],
+    "answer": "Representational State Transfer",
+    "difficulty": 2,
+    "topic": "Web APIs"
+  },
+  {
+    "id": 224,
+    "question": "Which layer of OSI model handles routing?",
+    "options": [
+      "Transport",
+      "Network",
+      "Session",
+      "Data Link"
+    ],
+    "answer": "Network",
+    "difficulty": 3,
+    "topic": "Computer Networks"
+  },
+  {
+    "id": 225,
+    "question": "Which testing ensures individual units of code work correctly?",
+    "options": [
+      "Integration Testing",
+      "System Testing",
+      "Unit Testing",
+      "Acceptance Testing"
+    ],
+    "answer": "Unit Testing",
+    "difficulty": 2,
+    "topic": "Software Testing"
+  }
+]

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Domain - SkillFi</title>
+
+    <!-- Fonts & Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lime: '#DFFF00',
+                        dark: { bg: '#030303', panel: '#0A0A0A', border: '#1F1F1F' }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    animation: {
+                        'slide-in': 'slideIn 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                        'fade-scale': 'fadeScale 0.3s ease-out forwards',
+                    },
+                    keyframes: {
+                        slideIn: {
+                            '0%': { opacity: '0', transform: 'translateX(20px)' },
+                            '100%': { opacity: '1', transform: 'translateX(0)' }
+                        },
+                        fadeScale: {
+                            '0%': { opacity: '0', transform: 'scale(0.95)' },
+                            '100%': { opacity: '1', transform: 'scale(1)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Subtle Grid Background */
+        .bg-grid {
+            background-size: 40px 40px;
+            background-image: linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+        }
+
+        /* Custom Scroll for internal lists */
+        .scroller::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .scroller::-webkit-scrollbar-track {
+            background: transparent;
+        }
+
+        .scroller::-webkit-scrollbar-thumb {
+            background: #333;
+            border-radius: 10px;
+        }
+
+        /* Card Active Logic */
+        .domain-card {
+            transition: all 0.3s ease;
+        }
+
+        .domain-card:hover {
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .domain-card.active {
+            background: linear-gradient(90deg, rgba(223, 255, 0, 0.1) 0%, transparent 100%);
+            border-left: 4px solid #DFFF00;
+        }
+
+        .domain-card.active i {
+            color: #DFFF00;
+        }
+
+        .domain-card.active h3 {
+            color: white;
+        }
+
+        /* Dept Button Logic */
+        .dept-btn.active {
+            background-color: #DFFF00;
+            color: black;
+            border-color: #DFFF00;
+            box-shadow: 0 0 20px rgba(223, 255, 0, 0.3);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-dark-bg text-white h-screen w-screen overflow-hidden font-sans selection:bg-lime selection:text-black flex">
+
+    <!-- LEFT PANEL: DOMAINS (Fixed width) -->
+    <aside class="w-[400px] h-full flex flex-col border-r border-dark-border bg-dark-panel z-20 shadow-2xl relative">
+
+        <!-- Logo Area -->
+        <div class="p-8 border-b border-dark-border">
+            <a href="index.html" class="flex items-center gap-2 group w-fit mb-6">
+                <div class="w-8 h-8 bg-lime rounded-lg flex items-center justify-center text-black font-bold text-lg">S
+                </div>
+                <span class="font-display font-bold text-xl tracking-tight">SkillFi</span>
+            </a>
+            <div class="flex items-center gap-2 px-3 py-1.5 bg-white/5 rounded-md border border-white/5 w-fit">
+                <div class="w-2 h-2 bg-green-500 rounded-full animate-pulse"></div>
+                <span id="wallet-text" class="text-xs font-mono text-white/50">0x89...2A</span>
+            </div>
+        </div>
+
+        <!-- Domain List -->
+        <div class="flex-1 overflow-y-auto scroller p-4 space-y-2">
+            <div class="text-xs font-mono text-white/30 uppercase tracking-widest px-4 mb-2">Select Domain</div>
+
+            <!-- Engineering -->
+            <button onclick="selectDomain('engineering', this)"
+                class="domain-card w-full p-4 rounded-r-xl border-l-4 border-transparent text-left group">
+                <div class="flex items-center gap-4">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white/40 group-hover:text-white transition-colors">
+                        <i class="ri-code-s-slash-line text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white/70 group-hover:text-white transition-colors">Engineering</h3>
+                        <p class="text-xs text-white/30">Dev, Civil, Mech</p>
+                    </div>
+                </div>
+            </button>
+
+            <!-- Medical -->
+            <button onclick="selectDomain('medical', this)"
+                class="domain-card w-full p-4 rounded-r-xl border-l-4 border-transparent text-left group">
+                <div class="flex items-center gap-4">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white/40 group-hover:text-white transition-colors">
+                        <i class="ri-heart-pulse-line text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white/70 group-hover:text-white transition-colors">Healthcare</h3>
+                        <p class="text-xs text-white/30">MD, Nurse, Pharma</p>
+                    </div>
+                </div>
+            </button>
+
+            <!-- Farming -->
+            <button onclick="selectDomain('farming', this)"
+                class="domain-card w-full p-4 rounded-r-xl border-l-4 border-transparent text-left group">
+                <div class="flex items-center gap-4">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white/40 group-hover:text-white transition-colors">
+                        <i class="ri-leaf-line text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white/70 group-hover:text-white transition-colors">Agriculture</h3>
+                        <p class="text-xs text-white/30">Farming, Livestock</p>
+                    </div>
+                </div>
+            </button>
+
+            <!-- Creative -->
+            <button onclick="selectDomain('creative', this)"
+                class="domain-card w-full p-4 rounded-r-xl border-l-4 border-transparent text-left group">
+                <div class="flex items-center gap-4">
+                    <div
+                        class="w-10 h-10 rounded-lg bg-white/5 flex items-center justify-center text-white/40 group-hover:text-white transition-colors">
+                        <i class="ri-palette-line text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-white/70 group-hover:text-white transition-colors">Creative</h3>
+                        <p class="text-xs text-white/30">Design, Art, Media</p>
+                    </div>
+                </div>
+            </button>
+        </div>
+
+        <!-- Footer Info -->
+        <div class="p-6 border-t border-dark-border">
+            <div class="text-xs text-white/20">Step 2 of 3 • Selection Required</div>
+            <div class="h-1 w-full bg-white/5 mt-2 rounded-full overflow-hidden">
+                <div class="h-full bg-lime w-2/3"></div>
+            </div>
+        </div>
+    </aside>
+
+    <!-- RIGHT PANEL: DYNAMIC STAGE (Fluid width) -->
+    <main class="flex-1 relative bg-grid flex flex-col">
+
+        <!-- Ambient Glow -->
+        <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-lime/5 rounded-full blur-[120px] pointer-events-none">
+        </div>
+
+        <!-- Top Actions -->
+        <div class="p-8 flex justify-between items-center">
+            <a href="wallet.html"
+                class="flex items-center gap-2 text-white/40 hover:text-white text-sm transition-colors">
+                <i class="ri-arrow-left-line"></i> Back
+            </a>
+            <div class="text-right">
+                <h2 class="font-display font-bold text-xl">Define Role</h2>
+                <p class="text-sm text-white/40">Choose your specialization</p>
+            </div>
+        </div>
+
+        <!-- Content Area (Centered) -->
+        <div class="flex-1 flex items-center justify-center p-8 overflow-hidden relative">
+
+            <!-- EMPTY STATE -->
+            <div id="preview-empty" class="text-center">
+                <div
+                    class="w-32 h-32 border border-white/10 rounded-full flex items-center justify-center mx-auto mb-6 bg-white/5 animate-pulse">
+                    <i class="ri-cursor-line text-4xl text-white/20"></i>
+                </div>
+                <h3 class="text-3xl font-display font-bold text-white/30">Select a Domain</h3>
+                <p class="text-white/20 mt-2">Choose from the left panel to proceed</p>
+            </div>
+
+            <!-- ACTIVE CONTENT (Hidden by default) -->
+            <div id="preview-content" class="hidden w-full max-w-4xl h-full flex flex-col">
+
+                <!-- Dynamic Header -->
+                <div class="mb-10 flex items-end gap-4 animate-fade-scale">
+                    <div class="p-4 bg-lime text-black rounded-xl">
+                        <i id="dept-icon-main" class="ri-code-s-slash-line text-3xl"></i>
+                    </div>
+                    <div>
+                        <span class="text-xs font-mono text-lime uppercase tracking-widest">Selected Industry</span>
+                        <h1 id="dept-title" class="text-5xl font-display font-bold mt-1">Engineering</h1>
+                    </div>
+                </div>
+
+                <!-- Bento Grid for Sub-options -->
+                <div id="dept-grid" class="grid grid-cols-2 md:grid-cols-3 gap-4 flex-1 overflow-y-auto scroller pb-20">
+                    <!-- JS Injected Buttons -->
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Floating Action Bar (Bottom Right) -->
+        <div class="absolute bottom-8 right-8 z-50">
+            <button id="btn-next" onclick="goToNextStep()" disabled
+                class="group flex items-center gap-4 px-8 py-4 bg-dark-panel border border-white/10 rounded-full text-white/30 font-bold shadow-2xl backdrop-blur-xl transition-all duration-300 disabled:opacity-70 disabled:cursor-not-allowed hover:bg-lime hover:border-lime hover:text-black hover:scale-105 hover:shadow-[0_0_40px_rgba(223,255,0,0.2)]">
+                <span class="text-lg">Start Assessment</span>
+                <div class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-black/10">
+                    <i class="ri-arrow-right-line group-enabled:group-hover:translate-x-1 transition-transform"></i>
+                </div>
+            </button>
+        </div>
+
+    </main>
+
+    <script type="module">
+        import { UserProfile } from './firebase.js';
+
+        // 1. Data Structure
+        const data = {
+            engineering: {
+                title: "Engineering",
+                icon: "ri-code-s-slash-line",
+                subs: [
+                    { id: 'cs', name: 'Software Development', desc: 'Frontend, Backend, Fullstack' },
+                    { id: 'mech', name: 'Mechanical Eng.', desc: 'CAD, Thermodynamics' },
+                    { id: 'civil', name: 'Civil Engineering', desc: 'Structural, Construction' },
+                    { id: 'elec', name: 'Electrical Eng.', desc: 'Circuits, Power Systems' },
+                    { id: 'ai', name: 'AI & Data Science', desc: 'ML Models, Big Data' },
+                    { id: 'qa', name: 'QA & Testing', desc: 'Automation, Manual' }
+                ]
+            },
+            medical: {
+                title: "Healthcare",
+                icon: "ri-heart-pulse-line",
+                subs: [
+                    { id: 'gen', name: 'General Medicine', desc: 'Diagnosis, Patient Care' },
+                    { id: 'surg', name: 'Surgery', desc: 'Operations, Trauma' },
+                    { id: 'dent', name: 'Dentistry', desc: 'Oral Health, Ortho' },
+                    { id: 'nur', name: 'Nursing', desc: 'Patient Support, ICU' },
+                    { id: 'phar', name: 'Pharmacy', desc: 'Drug Interaction' }
+                ]
+            },
+            farming: {
+                title: "Agriculture",
+                icon: "ri-leaf-line",
+                subs: [
+                    { id: 'org', name: 'Organic Farming', desc: 'Sustainable, Non-GMO' },
+                    { id: 'hydro', name: 'Hydroponics', desc: 'Soilless Systems' },
+                    { id: 'live', name: 'Livestock Mgmt', desc: 'Animal Health' },
+                    { id: 'tech', name: 'Agri-Tech', desc: 'Drones, Sensors' }
+                ]
+            },
+            creative: {
+                title: "Creative Arts",
+                icon: "ri-palette-line",
+                subs: [
+                    { id: 'ui', name: 'UI/UX Design', desc: 'Figma, User Research' },
+                    { id: 'vid', name: 'Video Production', desc: 'Editing, VFX' },
+                    { id: 'writ', name: 'Copywriting', desc: 'SEO, Content Strategy' },
+                    { id: '3d', name: '3D Modeling', desc: 'Blender, Maya' }
+                ]
+            }
+        };
+
+        let selectedDomain = null;
+        let selectedDept = null;
+
+        // 2. Initialize
+        const wallet = localStorage.getItem('skillfi_wallet');
+        if (wallet) {
+            document.getElementById('wallet-text').innerText = wallet.slice(0, 6) + "..." + wallet.slice(-4);
+        } else {
+            window.location.href = 'wallet.html';
+        }
+
+        // 3. Logic: Domain Select
+        window.selectDomain = function (key, btn) {
+            selectedDomain = key;
+            selectedDept = null;
+            updateNextButton();
+
+            // Left Panel Styles
+            document.querySelectorAll('.domain-card').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            // Right Panel Styles (Reveal)
+            document.getElementById('preview-empty').classList.add('hidden');
+            const content = document.getElementById('preview-content');
+            content.classList.remove('hidden');
+
+            // Update Header info
+            const info = data[key];
+            document.getElementById('dept-title').innerText = info.title;
+            document.getElementById('dept-icon-main').className = `${info.icon} text-3xl`;
+
+            // Render Grid
+            const grid = document.getElementById('dept-grid');
+            grid.innerHTML = '';
+
+            info.subs.forEach((item, idx) => {
+                const b = document.createElement('button');
+                b.className = 'dept-btn p-6 rounded-2xl border border-white/10 bg-white/5 hover:bg-white/10 hover:border-white/30 transition-all text-left flex flex-col justify-between group animate-slide-in';
+                b.style.animationDelay = `${idx * 0.05}s`;
+
+                b.innerHTML = `
+                    <div class="flex justify-between w-full mb-4">
+                        <div class="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center text-white/30 group-hover:bg-white/10">
+                            <i class="ri-checkbox-blank-circle-line group-[.active]:ri-checkbox-circle-fill"></i>
+                        </div>
+                        <i class="ri-arrow-right-up-line text-white/20 group-hover:text-white transition-colors"></i>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-lg mb-1 group-[.active]:text-black">${item.name}</h4>
+                        <p class="text-xs text-white/40 group-[.active]:text-black/60">${item.desc}</p>
+                    </div>
+                `;
+                b.onclick = () => selectDept(item.id, b);
+                grid.appendChild(b);
+            });
+        }
+
+        // 4. Logic: Dept Select
+        window.selectDept = function (id, btn) {
+            selectedDept = id;
+
+            document.querySelectorAll('.dept-btn').forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+
+            updateNextButton();
+        }
+
+        // 5. Button State
+        function updateNextButton() {
+            const btn = document.getElementById('btn-next');
+            if (selectedDomain && selectedDept) {
+                btn.disabled = false;
+                btn.classList.remove('bg-dark-panel', 'text-white/30', 'border-white/10');
+                btn.classList.add('bg-lime', 'text-black', 'border-lime');
+            } else {
+                btn.disabled = true;
+                btn.classList.add('bg-dark-panel', 'text-white/30', 'border-white/10');
+                btn.classList.remove('bg-lime', 'text-black', 'border-lime');
+            }
+        }
+
+        // 6. Navigation
+        async function goToNextStep() {
+            const btn = document.getElementById('btn-next');
+            btn.innerHTML = `<i class="ri-loader-4-line animate-spin text-xl"></i>`;
+            btn.disabled = true;
+
+            try {
+                // --- FIREBASE INTEGRATION ---
+                await UserProfile.update(wallet, {
+                    domain: selectedDomain,
+                    department: selectedDept
+                });
+
+                localStorage.setItem('skillfi_domain', selectedDomain);
+                localStorage.setItem('skillfi_dept', selectedDept);
+
+                setTimeout(() => window.location.href = 'instructions.html', 500);
+            } catch (error) {
+                console.error("Firebase update failed", error);
+                btn.innerHTML = `<span>Start Assessment</span> <i class="ri-arrow-right-line"></i>`;
+                btn.disabled = false;
+                alert("Failed to save selection. Using local session.");
+                // Fallback to local
+                localStorage.setItem('skillfi_domain', selectedDomain);
+                localStorage.setItem('skillfi_dept', selectedDept);
+                setTimeout(() => window.location.href = 'instructions.html', 500);
+            }
+        }
+
+        window.goToNextStep = goToNextStep;
+    </script>
+</body>
+
+</html>

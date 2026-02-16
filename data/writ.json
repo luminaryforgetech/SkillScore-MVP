@@ -1,0 +1,327 @@
+[
+  {
+    "id": 3001,
+    "question": "What is the main goal of copywriting?",
+    "options": [
+      "To create persuasive content that drives action",
+      "To write technical manuals",
+      "To design websites",
+      "To manage social media analytics"
+    ],
+    "answer": "To create persuasive content that drives action",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3002,
+    "question": "Which element is crucial for a successful copy?",
+    "options": [
+      "Clarity, conciseness, and persuasiveness",
+      "Complex vocabulary only",
+      "Long sentences only",
+      "Excessive jargon"
+    ],
+    "answer": "Clarity, conciseness, and persuasiveness",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3003,
+    "question": "Which type of copywriting focuses on selling products or services?",
+    "options": [
+      "Marketing copywriting",
+      "Technical writing",
+      "Academic writing",
+      "Journalism"
+    ],
+    "answer": "Marketing copywriting",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3004,
+    "question": "Which type of copywriting is used for websites and blogs to engage readers?",
+    "options": [
+      "Content copywriting",
+      "Technical copywriting",
+      "Email copywriting",
+      "Sales copywriting"
+    ],
+    "answer": "Content copywriting",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3005,
+    "question": "Which element makes a headline effective in copywriting?",
+    "options": [
+      "Catchiness and relevance to the audience",
+      "Lengthy paragraphs",
+      "Complex vocabulary",
+      "Excessive punctuation"
+    ],
+    "answer": "Catchiness and relevance to the audience",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3006,
+    "question": "Which copywriting technique encourages readers to take immediate action?",
+    "options": [
+      "Call-to-action (CTA)",
+      "Background research",
+      "SEO optimization",
+      "Storytelling only"
+    ],
+    "answer": "Call-to-action (CTA)",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3007,
+    "question": "Which tool helps copywriters optimize content for search engines?",
+    "options": [
+      "SEO (Search Engine Optimization)",
+      "Excel",
+      "Photoshop",
+      "Database management"
+    ],
+    "answer": "SEO (Search Engine Optimization)",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3008,
+    "question": "Which principle focuses on writing content that resonates with the audience?",
+    "options": [
+      "Audience-centric writing",
+      "Technical accuracy only",
+      "Complex vocabulary",
+      "Random topics"
+    ],
+    "answer": "Audience-centric writing",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3009,
+    "question": "Which type of copywriting is used in email marketing campaigns?",
+    "options": [
+      "Email copywriting",
+      "Technical writing",
+      "Academic writing",
+      "Scriptwriting"
+    ],
+    "answer": "Email copywriting",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3010,
+    "question": "Which technique in copywriting tells a story to engage readers?",
+    "options": [
+      "Storytelling",
+      "Call-to-action only",
+      "SEO only",
+      "Technical writing"
+    ],
+    "answer": "Storytelling",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3011,
+    "question": "Which type of copywriting focuses on product descriptions?",
+    "options": [
+      "Sales copywriting",
+      "Academic writing",
+      "Technical manuals",
+      "Journalism"
+    ],
+    "answer": "Sales copywriting",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3012,
+    "question": "Which element ensures copy is easy to read and understand?",
+    "options": [
+      "Clear language and short sentences",
+      "Complex words",
+      "Long paragraphs only",
+      "Technical jargon only"
+    ],
+    "answer": "Clear language and short sentences",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3013,
+    "question": "Which copywriting strategy uses social proof to influence readers?",
+    "options": [
+      "Testimonials and reviews",
+      "Call-to-action only",
+      "SEO keywords only",
+      "Headlines only"
+    ],
+    "answer": "Testimonials and reviews",
+    "difficulty": 2,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3014,
+    "question": "Which type of copywriting focuses on persuasive scripts for ads or videos?",
+    "options": [
+      "Scriptwriting or advertising copywriting",
+      "Email copywriting",
+      "Technical writing",
+      "Blog writing"
+    ],
+    "answer": "Scriptwriting or advertising copywriting",
+    "difficulty": 2,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3015,
+    "question": "Which copywriting technique creates urgency to encourage immediate action?",
+    "options": [
+      "Scarcity and urgency tactics",
+      "Storytelling only",
+      "SEO optimization only",
+      "Long descriptions"
+    ],
+    "answer": "Scarcity and urgency tactics",
+    "difficulty": 2,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3016,
+    "question": "Which type of copywriting aims to educate or inform readers?",
+    "options": [
+      "Informational or educational copywriting",
+      "Sales copywriting",
+      "Email copywriting",
+      "Scriptwriting"
+    ],
+    "answer": "Informational or educational copywriting",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3017,
+    "question": "Which element helps maintain a consistent tone and style across copy?",
+    "options": [
+      "Brand voice",
+      "SEO keywords only",
+      "Storytelling only",
+      "Headlines only"
+    ],
+    "answer": "Brand voice",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3018,
+    "question": "Which tool helps copywriters research trending topics and keywords?",
+    "options": [
+      "Keyword research tools (e.g., Google Keyword Planner)",
+      "Excel",
+      "Photoshop",
+      "Illustrator"
+    ],
+    "answer": "Keyword research tools (e.g., Google Keyword Planner)",
+    "difficulty": 2,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3019,
+    "question": "Which type of copywriting is used for social media posts?",
+    "options": [
+      "Social media copywriting",
+      "Technical manuals",
+      "Email copywriting",
+      "Academic writing"
+    ],
+    "answer": "Social media copywriting",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3020,
+    "question": "Which technique emphasizes the benefits of a product over its features?",
+    "options": [
+      "Benefit-focused writing",
+      "Feature listing only",
+      "Storytelling only",
+      "SEO optimization only"
+    ],
+    "answer": "Benefit-focused writing",
+    "difficulty": 2,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3021,
+    "question": "Which type of copywriting improves engagement on websites?",
+    "options": [
+      "Web copywriting",
+      "Technical writing",
+      "Academic writing",
+      "Scriptwriting"
+    ],
+    "answer": "Web copywriting",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3022,
+    "question": "Which principle ensures copy is easy to scan and read online?",
+    "options": [
+      "Use of headings, bullet points, and short paragraphs",
+      "Long blocks of text",
+      "Complex sentences only",
+      "Technical jargon only"
+    ],
+    "answer": "Use of headings, bullet points, and short paragraphs",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3023,
+    "question": "Which type of copywriting encourages repeat engagement or loyalty?",
+    "options": [
+      "Email newsletters and retention copywriting",
+      "Sales copywriting only",
+      "Technical writing",
+      "Blog writing only"
+    ],
+    "answer": "Email newsletters and retention copywriting",
+    "difficulty": 2,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3024,
+    "question": "Which type of copywriting requires storytelling to connect emotionally with readers?",
+    "options": [
+      "Brand storytelling copywriting",
+      "Technical manuals",
+      "Email copywriting",
+      "SEO copywriting only"
+    ],
+    "answer": "Brand storytelling copywriting",
+    "difficulty": 2,
+    "topic": "Copywriting"
+  },
+  {
+    "id": 3025,
+    "question": "Why is audience research important in copywriting?",
+    "options": [
+      "To understand their needs, preferences, and motivations",
+      "To write complex sentences only",
+      "To create backend code",
+      "To manage databases"
+    ],
+    "answer": "To understand their needs, preferences, and motivations",
+    "difficulty": 1,
+    "topic": "Copywriting"
+  }
+    ]

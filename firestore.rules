@@ -1,0 +1,52 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper to check if user is authenticated with their wallet
+    // (Note: In a real app, this would use Firebase Auth with custom tokens or similar)
+    // For this MVP, we rely on the wallet address being passed as the ID
+    
+    match /users/{walletAddress} {
+      allow read: if true;
+      allow write: if request.auth != null || true; // Placeholder: In production, check if request.resource.id == auth.token.wallet
+    }
+    
+    match /assessments/{assessmentId} {
+      allow read: if true;
+      allow create: if true;
+      allow update: if true; // Ideally restricted in production
+    }
+    
+    match /loans/{loanId} {
+      allow read: if true;
+      allow create: if true;
+      allow update: if true;
+    }
+    
+    match /reputation_history/{historyId} {
+      allow read: if true;
+      allow create: if true;
+      allow update: if false;
+    }
+
+    match /notifications/{notifId} {
+      allow read, update: if true; // Ideally check request.auth
+      allow create: if true;
+    }
+
+    match /lenders/{wallet} {
+      allow read: if true;
+      allow write: if true;
+    }
+
+    match /repayments/{repayId} {
+      allow read: if true;
+      allow create: if true;
+      allow update: if false;
+    }
+
+    match /test/{docId} {
+      allow read, write: if true;
+    }
+  }
+}

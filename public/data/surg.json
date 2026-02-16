@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2101,
+    "question": "What is the primary purpose of surgery?",
+    "options": [
+      "Diagnose diseases",
+      "Treat diseases or injuries by operative procedures",
+      "Prescribe medications",
+      "Conduct laboratory tests"
+    ],
+    "answer": "Treat diseases or injuries by operative procedures",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2102,
+    "question": "Who performs a surgical operation?",
+    "options": [
+      "Physician",
+      "Nurse",
+      "Surgeon",
+      "Pharmacist"
+    ],
+    "answer": "Surgeon",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2103,
+    "question": "What does asepsis mean in surgery?",
+    "options": [
+      "Pain control",
+      "Absence of infection",
+      "Use of anesthesia",
+      "Blood transfusion"
+    ],
+    "answer": "Absence of infection",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2104,
+    "question": "Which type of surgery is planned in advance?",
+    "options": [
+      "Emergency surgery",
+      "Elective surgery",
+      "Trauma surgery",
+      "Urgent surgery"
+    ],
+    "answer": "Elective surgery",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2105,
+    "question": "What is anesthesia used for?",
+    "options": [
+      "Prevent infection",
+      "Stop bleeding",
+      "Relieve pain during surgery",
+      "Speed wound healing"
+    ],
+    "answer": "Relieve pain during surgery",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2106,
+    "question": "Which anesthesia makes the patient completely unconscious?",
+    "options": [
+      "Local anesthesia",
+      "Regional anesthesia",
+      "General anesthesia",
+      "Topical anesthesia"
+    ],
+    "answer": "General anesthesia",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2107,
+    "question": "What is a surgical incision?",
+    "options": [
+      "A stitch",
+      "A surgical cut made in the body",
+      "A surgical instrument",
+      "A dressing material"
+    ],
+    "answer": "A surgical cut made in the body",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2108,
+    "question": "What is the role of sutures?",
+    "options": [
+      "Stop pain",
+      "Join wound edges",
+      "Prevent anesthesia",
+      "Reduce swelling"
+    ],
+    "answer": "Join wound edges",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2109,
+    "question": "Which surgery involves removal of the appendix?",
+    "options": [
+      "Cholecystectomy",
+      "Appendectomy",
+      "Herniorrhaphy",
+      "Gastrectomy"
+    ],
+    "answer": "Appendectomy",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2110,
+    "question": "What is postoperative care?",
+    "options": [
+      "Care before surgery",
+      "Care during surgery",
+      "Care after surgery",
+      "Emergency treatment"
+    ],
+    "answer": "Care after surgery",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2111,
+    "question": "Which complication involves excessive bleeding?",
+    "options": [
+      "Infection",
+      "Hemorrhage",
+      "Edema",
+      "Fibrosis"
+    ],
+    "answer": "Hemorrhage",
+    "difficulty": 2,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2112,
+    "question": "What is minimally invasive surgery?",
+    "options": [
+      "Surgery without anesthesia",
+      "Surgery using large incisions",
+      "Surgery using small incisions and special tools",
+      "Surgery without instruments"
+    ],
+    "answer": "Surgery using small incisions and special tools",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2113,
+    "question": "Which instrument is used to cut tissue?",
+    "options": [
+      "Forceps",
+      "Scalpel",
+      "Retractor",
+      "Suction tip"
+    ],
+    "answer": "Scalpel",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2114,
+    "question": "What is sterilization in surgery?",
+    "options": [
+      "Cleaning wounds",
+      "Killing all microorganisms",
+      "Reducing pain",
+      "Controlling bleeding"
+    ],
+    "answer": "Killing all microorganisms",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2115,
+    "question": "Which surgery removes the gallbladder?",
+    "options": [
+      "Gastrectomy",
+      "Appendectomy",
+      "Cholecystectomy",
+      "Nephrectomy"
+    ],
+    "answer": "Cholecystectomy",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2116,
+    "question": "What is a biopsy?",
+    "options": [
+      "Removal of an organ",
+      "Examination of tissue sample",
+      "Blood transfusion",
+      "Wound closure"
+    ],
+    "answer": "Examination of tissue sample",
+    "difficulty": 2,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2117,
+    "question": "Which surgery involves removal of a kidney?",
+    "options": [
+      "Hepatectomy",
+      "Nephrectomy",
+      "Cystectomy",
+      "Lobectomy"
+    ],
+    "answer": "Nephrectomy",
+    "difficulty": 2,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2118,
+    "question": "What is the function of surgical drains?",
+    "options": [
+      "Provide anesthesia",
+      "Remove excess fluids",
+      "Close wounds",
+      "Reduce pain"
+    ],
+    "answer": "Remove excess fluids",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2119,
+    "question": "Which term refers to infection at the surgical site?",
+    "options": [
+      "Sepsis",
+      "Surgical site infection",
+      "Edema",
+      "Necrosis"
+    ],
+    "answer": "Surgical site infection",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2120,
+    "question": "What is preoperative assessment?",
+    "options": [
+      "Evaluation after surgery",
+      "Evaluation before surgery",
+      "Emergency treatment",
+      "Post-discharge care"
+    ],
+    "answer": "Evaluation before surgery",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2121,
+    "question": "Which surgery repairs a hernia?",
+    "options": [
+      "Herniorrhaphy",
+      "Appendectomy",
+      "Laparotomy",
+      "Thoracotomy"
+    ],
+    "answer": "Herniorrhaphy",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2122,
+    "question": "What is laparoscopic surgery?",
+    "options": [
+      "Open surgery with large incision",
+      "Surgery using a camera and small incisions",
+      "Brain surgery",
+      "Heart surgery"
+    ],
+    "answer": "Surgery using a camera and small incisions",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2123,
+    "question": "Which condition often requires emergency surgery?",
+    "options": [
+      "Appendicitis",
+      "Hypertension",
+      "Diabetes",
+      "Anemia"
+    ],
+    "answer": "Appendicitis",
+    "difficulty": 1,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2124,
+    "question": "What is necrosis?",
+    "options": [
+      "Inflammation",
+      "Tissue death",
+      "Infection",
+      "Swelling"
+    ],
+    "answer": "Tissue death",
+    "difficulty": 2,
+    "topic": "Surgery"
+  },
+  {
+    "id": 2125,
+    "question": "Why is surgical consent important?",
+    "options": [
+      "For legal documentation only",
+      "To inform and get patient approval",
+      "To schedule surgery",
+      "To reduce cost"
+    ],
+    "answer": "To inform and get patient approval",
+    "difficulty": 1,
+    "topic": "Surgery"
+  }
+]

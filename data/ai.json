@@ -1,0 +1,327 @@
+[
+    {
+        "id": 2101,
+        "question": "What does AI stand for?",
+        "options": [
+            "Artificial Intelligence",
+            "Automated Interface",
+            "Advanced Integration",
+            "Analytical Insight"
+        ],
+        "answer": "Artificial Intelligence",
+        "difficulty": 1,
+        "topic": "AI Basics"
+    },
+    {
+        "id": 2102,
+        "question": "Which of the following is a subfield of AI that focuses on teaching computers to learn from data?",
+        "options": [
+            "Web Development",
+            "Machine Learning",
+            "Cloud Computing",
+            "Cybersecurity"
+        ],
+        "answer": "Machine Learning",
+        "difficulty": 1,
+        "topic": "Machine Learning"
+    },
+    {
+        "id": 2103,
+        "question": "Who is often considered the 'father of Artificial Intelligence'?",
+        "options": [
+            "Bill Gates",
+            "Alan Turing",
+            "John McCarthy",
+            "Steve Jobs"
+        ],
+        "answer": "John McCarthy",
+        "difficulty": 2,
+        "topic": "History"
+    },
+    {
+        "id": 2104,
+        "question": "What is a Neural Network modeled after?",
+        "options": [
+            "Social Networks",
+            "Biological Brain",
+            "Electrical Circuits",
+            "Planetary Systems"
+        ],
+        "answer": "Biological Brain",
+        "difficulty": 1,
+        "topic": "Neural Networks"
+    },
+    {
+        "id": 2105,
+        "question": "Which term describes an AI's ability to process and understand human language?",
+        "options": [
+            "NFC",
+            "NLP",
+            "NRG",
+            "NPP"
+        ],
+        "answer": "NLP",
+        "difficulty": 1,
+        "topic": "NLP"
+    },
+    {
+        "id": 2106,
+        "question": "What does a Turing Test measure?",
+        "options": [
+            "Processor speed",
+            "AI's ability to exhibit intelligent behavior equivalent to a human",
+            "Data storage capacity",
+            "Internet connection stability"
+        ],
+        "answer": "AI's ability to exhibit intelligent behavior equivalent to a human",
+        "difficulty": 2,
+        "topic": "AI Basics"
+    },
+    {
+        "id": 2107,
+        "question": "Which type of learning involves training an AI with labeled datasets?",
+        "options": [
+            "Unsupervised Learning",
+            "Reinforcement Learning",
+            "Supervised Learning",
+            "Deep Learning"
+        ],
+        "answer": "Supervised Learning",
+        "difficulty": 1,
+        "topic": "Machine Learning"
+    },
+    {
+        "id": 2108,
+        "question": "What is the primary goal of Reinforcement Learning?",
+        "options": [
+            "Predicting weather",
+            "Sorting images",
+            "Maximizing rewards through trial and error",
+            "Compressing files"
+        ],
+        "answer": "Maximizing rewards through trial and error",
+        "difficulty": 2,
+        "topic": "Machine Learning"
+    },
+    {
+        "id": 2109,
+        "question": "Which company developed the AI system AlphaGo?",
+        "options": [
+            "IBM",
+            "Microsoft",
+            "Google DeepMind",
+            "Tesla"
+        ],
+        "answer": "Google DeepMind",
+        "difficulty": 2,
+        "topic": "AI Highlights"
+    },
+    {
+        "id": 2110,
+        "question": "What is 'Deep Learning' a subset of?",
+        "options": [
+            "Machine Learning",
+            "Data Mining",
+            "Robotics",
+            "Statistical Analysis"
+        ],
+        "answer": "Machine Learning",
+        "difficulty": 1,
+        "topic": "Deep Learning"
+    },
+    {
+        "id": 2111,
+        "question": "What does LLM stand for in modern AI?",
+        "options": [
+            "Large Language Model",
+            "Linear Logic Mapper",
+            "Local Link Manager",
+            "Logical Learning Module"
+        ],
+        "answer": "Large Language Model",
+        "difficulty": 1,
+        "topic": "Modern AI"
+    },
+    {
+        "id": 2112,
+        "question": "In AI, what is 'Computer Vision'?",
+        "options": [
+            "Using computers to watch TV",
+            "Enabling computers to see and interpret visual information",
+            "Designing new eyeglasses",
+            "Measuring light intensity"
+        ],
+        "answer": "Enabling computers to see and interpret visual information",
+        "difficulty": 1,
+        "topic": "Computer Vision"
+    },
+    {
+        "id": 2113,
+        "question": "What is an 'Algorithm' in the context of AI?",
+        "options": [
+            "A type of computer hardware",
+            "A set of step-by-step instructions for solving a problem",
+            "An AI's memory bank",
+            "A robotic arm"
+        ],
+        "answer": "A set of step-by-step instructions for solving a problem",
+        "difficulty": 1,
+        "topic": "Foundations"
+    },
+    {
+        "id": 2114,
+        "question": "Which of these is a popular programming language widely used for AI development?",
+        "options": [
+            "PHP",
+            "Swift",
+            "Python",
+            "SQL"
+        ],
+        "answer": "Python",
+        "difficulty": 1,
+        "topic": "Tools"
+    },
+    {
+        "id": 2115,
+        "question": "What is 'Bias' in Artificial Intelligence?",
+        "options": [
+            "A way to speed up algorithms",
+            "Prejudice in data or algorithms leading to unfair outcomes",
+            "A type of electrical interference",
+            "The physical weight of a robot"
+        ],
+        "answer": "Prejudice in data or algorithms leading to unfair outcomes",
+        "difficulty": 2,
+        "topic": "AI Ethics"
+    },
+    {
+        "id": 2116,
+        "question": "What is 'Artificial General Intelligence' (AGI)?",
+        "options": [
+            "AI specialized in playing Chess",
+            "AI that can perform any intellectual task a human can",
+            "A chatbot that uses templates",
+            "A weather forecasting tool"
+        ],
+        "answer": "AI that can perform any intellectual task a human can",
+        "difficulty": 3,
+        "topic": "AI Future"
+    },
+    {
+        "id": 2117,
+        "question": "Which AI category describes systems like Siri or Alexa?",
+        "options": [
+            "General AI",
+            "Strong AI",
+            "Narrow AI (Weak AI)",
+            "Super AI"
+        ],
+        "answer": "Narrow AI (Weak AI)",
+        "difficulty": 2,
+        "topic": "AI Basics"
+    },
+    {
+        "id": 2118,
+        "question": "What is a 'Chatbot'?",
+        "options": [
+            "A robot that talks physically",
+            "A computer program designed to simulate conversation with human users",
+            "A tool for fixing hardware",
+            "A device used for secure messaging"
+        ],
+        "answer": "A computer program designed to simulate conversation with human users",
+        "difficulty": 1,
+        "topic": "NLP"
+    },
+    {
+        "id": 2119,
+        "question": "What does a 'Backpropagation' algorithm do in a Neural Network?",
+        "options": [
+            "Increases power consumption",
+            "Adjusts weights to minimize errors",
+            "Deletes redundant data",
+            "Formats the input data"
+        ],
+        "answer": "Adjusts weights to minimize errors",
+        "difficulty": 3,
+        "topic": "Neural Networks"
+    },
+    {
+        "id": 2120,
+        "question": "What is 'Overfitting' in Machine Learning?",
+        "options": [
+            "When a model performs too well on training data but poorly on new data",
+            "When a model is too small to fit the memory",
+            "When data is perfectly organized",
+            "When the training takes too long"
+        ],
+        "answer": "When a model performs too well on training data but poorly on new data",
+        "difficulty": 3,
+        "topic": "Machine Learning"
+    },
+    {
+        "id": 2121,
+        "question": "Which of these is used for 'Handwriting Recognition'?",
+        "options": [
+            "Simple filters",
+            "OCR (Optical Character Recognition)",
+            "Sorting algorithms",
+            "Binary search"
+        ],
+        "answer": "OCR (Optical Character Recognition)",
+        "difficulty": 2,
+        "topic": "Computer Vision"
+    },
+    {
+        "id": 2122,
+        "question": "What is 'Transfer Learning'?",
+        "options": [
+            "Moving data between hard drives",
+            "Using a pre-trained model for a new, similar task",
+            "Teaching two AIs at the same time",
+            "Learning while transferring files"
+        ],
+        "answer": "Using a pre-trained model for a new, similar task",
+        "difficulty": 3,
+        "topic": "Deep Learning"
+    },
+    {
+        "id": 2123,
+        "question": "What is a 'Generative' AI?",
+        "options": [
+            "AI that consumes electricity",
+            "AI that creates new content, such as text or images",
+            "AI used only for calculations",
+            "AI that generates energy"
+        ],
+        "answer": "AI that creates new content, such as text or images",
+        "difficulty": 2,
+        "topic": "Generative AI"
+    },
+    {
+        "id": 2124,
+        "question": "Which technique allows AI to improve based on positive and negative feedback?",
+        "options": [
+            "Data Mining",
+            "Reinforcement Learning",
+            "Linear Regression",
+            "Hashing"
+        ],
+        "answer": "Reinforcement Learning",
+        "difficulty": 2,
+        "topic": "Machine Learning"
+    },
+    {
+        "id": 2125,
+        "question": "What is the primary purpose of an 'Epoch' in AI training?",
+        "options": [
+            "Measuring time in years",
+            "One complete pass through the entire training dataset",
+            "Deleting the model",
+            "Saving the progress"
+        ],
+        "answer": "One complete pass through the entire training dataset",
+        "difficulty": 2,
+        "topic": "Foundations"
+    }
+]

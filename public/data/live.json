@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2601,
+    "question": "What is the primary focus of livestock management?",
+    "options": [
+      "Crop production",
+      "Breeding, feeding, and care of farm animals",
+      "Fisheries management",
+      "Poultry farming only"
+    ],
+    "answer": "Breeding, feeding, and care of farm animals",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2602,
+    "question": "Which factor is crucial for livestock productivity?",
+    "options": [
+      "Animal nutrition",
+      "Soil fertility",
+      "Weather only",
+      "Crop rotation"
+    ],
+    "answer": "Animal nutrition",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2603,
+    "question": "Which animal is commonly reared for milk production?",
+    "options": [
+      "Goat",
+      "Cow",
+      "Sheep",
+      "Chicken"
+    ],
+    "answer": "Cow",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2604,
+    "question": "What is a common method of livestock breeding?",
+    "options": [
+      "Artificial insemination",
+      "Cloning plants",
+      "Irrigation",
+      "Crop rotation"
+    ],
+    "answer": "Artificial insemination",
+    "difficulty": 2,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2605,
+    "question": "Which livestock product is obtained from sheep?",
+    "options": [
+      "Milk",
+      "Wool",
+      "Eggs",
+      "Honey"
+    ],
+    "answer": "Wool",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2606,
+    "question": "Which nutrient is essential for growth and milk production in livestock?",
+    "options": [
+      "Carbohydrates only",
+      "Proteins",
+      "Fiber only",
+      "Vitamin C only"
+    ],
+    "answer": "Proteins",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2607,
+    "question": "Which disease affects cattle and is caused by bacteria?",
+    "options": [
+      "Foot-and-mouth disease",
+      "Anthrax",
+      "Avian flu",
+      "Swine fever"
+    ],
+    "answer": "Anthrax",
+    "difficulty": 2,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2608,
+    "question": "Which animal is commonly reared for meat?",
+    "options": [
+      "Chicken",
+      "Cow",
+      "Pig",
+      "All of the above"
+    ],
+    "answer": "All of the above",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2609,
+    "question": "Which practice improves reproduction efficiency in livestock?",
+    "options": [
+      "Proper housing and nutrition",
+      "Limited feeding",
+      "Isolation from water",
+      "No veterinary care"
+    ],
+    "answer": "Proper housing and nutrition",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2610,
+    "question": "Which type of livestock is used for draft purposes?",
+    "options": [
+      "Cattle and buffaloes",
+      "Sheep and goats",
+      "Poultry",
+      "Rabbits"
+    ],
+    "answer": "Cattle and buffaloes",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2611,
+    "question": "Which method is used to prevent diseases in livestock?",
+    "options": [
+      "Vaccination",
+      "Overfeeding",
+      "Isolating from pasture",
+      "Regular grooming only"
+    ],
+    "answer": "Vaccination",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2612,
+    "question": "Which livestock is commonly used for wool production?",
+    "options": [
+      "Goats",
+      "Sheep",
+      "Cattle",
+      "Pigs"
+    ],
+    "answer": "Sheep",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2613,
+    "question": "What is the purpose of deworming livestock?",
+    "options": [
+      "Control internal parasites",
+      "Increase milk fat only",
+      "Improve wool color",
+      "Enhance growth speed only"
+    ],
+    "answer": "Control internal parasites",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2614,
+    "question": "Which livestock requires a balanced diet of forage and concentrates?",
+    "options": [
+      "Poultry",
+      "Cattle and buffalo",
+      "Sheep only",
+      "Goats only"
+    ],
+    "answer": "Cattle and buffalo",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2615,
+    "question": "Which housing system protects livestock from extreme weather?",
+    "options": [
+      "Open pasture",
+      "Proper shelter",
+      "Temporary tents only",
+      "Outdoor pens only"
+    ],
+    "answer": "Proper shelter",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2616,
+    "question": "Which livestock management practice increases productivity?",
+    "options": [
+      "Routine feeding and health monitoring",
+      "Irregular feeding",
+      "No veterinary care",
+      "Neglect of housing"
+    ],
+    "answer": "Routine feeding and health monitoring",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2617,
+    "question": "Which livestock is most suitable for small-scale milk production?",
+    "options": [
+      "Goats",
+      "Cattle",
+      "Buffaloes",
+      "Sheep"
+    ],
+    "answer": "Goats",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2618,
+    "question": "Which vitamin is important for calcium metabolism in livestock?",
+    "options": [
+      "Vitamin A",
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin K"
+    ],
+    "answer": "Vitamin D",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2619,
+    "question": "Which livestock product comes from pigs?",
+    "options": [
+      "Milk",
+      "Meat (pork)",
+      "Eggs",
+      "Wool"
+    ],
+    "answer": "Meat (pork)",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2620,
+    "question": "Which disease is contagious among poultry?",
+    "options": [
+      "Avian influenza",
+      "Anthrax",
+      "Foot-and-mouth disease",
+      "Rabies"
+    ],
+    "answer": "Avian influenza",
+    "difficulty": 2,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2621,
+    "question": "Which management practice ensures proper animal welfare?",
+    "options": [
+      "Adequate space, clean water, and ventilation",
+      "Overcrowding",
+      "No water supply",
+      "Neglect of hygiene"
+    ],
+    "answer": "Adequate space, clean water, and ventilation",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2622,
+    "question": "Which livestock is reared primarily for fiber production?",
+    "options": [
+      "Sheep and goats",
+      "Cattle only",
+      "Pigs only",
+      "Chickens only"
+    ],
+    "answer": "Sheep and goats",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2623,
+    "question": "Which practice is used to identify and record animals individually?",
+    "options": [
+      "Tagging or branding",
+      "Feeding",
+      "Grazing",
+      "Vaccination only"
+    ],
+    "answer": "Tagging or branding",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2624,
+    "question": "Which livestock product is obtained from bees?",
+    "options": [
+      "Milk",
+      "Honey",
+      "Wool",
+      "Meat"
+    ],
+    "answer": "Honey",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  },
+  {
+    "id": 2625,
+    "question": "Why is proper record keeping important in livestock management?",
+    "options": [
+      "Track animal health, breeding, and productivity",
+      "Increase labor cost",
+      "Avoid feeding",
+      "Reduce water supply"
+    ],
+    "answer": "Track animal health, breeding, and productivity",
+    "difficulty": 1,
+    "topic": "Livestock Management"
+  }
+]

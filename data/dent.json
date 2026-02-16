@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2201,
+    "question": "What is the primary focus of dentistry?",
+    "options": [
+      "Treatment of heart diseases",
+      "Care and treatment of teeth and oral cavity",
+      "Treatment of skin conditions",
+      "Treatment of bone fractures"
+    ],
+    "answer": "Care and treatment of teeth and oral cavity",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2202,
+    "question": "Who is a dentist?",
+    "options": [
+      "A doctor for bones",
+      "A doctor for teeth and mouth",
+      "A doctor for eyes",
+      "A doctor for heart"
+    ],
+    "answer": "A doctor for teeth and mouth",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2203,
+    "question": "What is dental caries commonly known as?",
+    "options": [
+      "Gum disease",
+      "Tooth decay",
+      "Tooth fracture",
+      "Oral cancer"
+    ],
+    "answer": "Tooth decay",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2204,
+    "question": "Which tissue surrounds and supports the teeth?",
+    "options": [
+      "Enamel",
+      "Dentin",
+      "Gingiva",
+      "Pulp"
+    ],
+    "answer": "Gingiva",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2205,
+    "question": "What is plaque?",
+    "options": [
+      "Hard tooth covering",
+      "Sticky bacterial film on teeth",
+      "Dental filling",
+      "Tooth enamel"
+    ],
+    "answer": "Sticky bacterial film on teeth",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2206,
+    "question": "Which dental procedure removes tooth pulp?",
+    "options": [
+      "Crown",
+      "Root canal treatment",
+      "Scaling",
+      "Braces"
+    ],
+    "answer": "Root canal treatment",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2207,
+    "question": "What is the hardest substance in the human body?",
+    "options": [
+      "Bone",
+      "Dentin",
+      "Enamel",
+      "Cementum"
+    ],
+    "answer": "Enamel",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2208,
+    "question": "Which condition affects the gums?",
+    "options": [
+      "Caries",
+      "Gingivitis",
+      "Malocclusion",
+      "Bruxism"
+    ],
+    "answer": "Gingivitis",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2209,
+    "question": "What is orthodontics?",
+    "options": [
+      "Study of tooth decay",
+      "Branch of dentistry correcting teeth alignment",
+      "Treatment of gum disease",
+      "Dental surgery"
+    ],
+    "answer": "Branch of dentistry correcting teeth alignment",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2210,
+    "question": "Which appliance is used to straighten teeth?",
+    "options": [
+      "Denture",
+      "Crown",
+      "Braces",
+      "Implant"
+    ],
+    "answer": "Braces",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2211,
+    "question": "What is scaling?",
+    "options": [
+      "Tooth extraction",
+      "Removal of plaque and tartar",
+      "Filling cavities",
+      "Teeth whitening"
+    ],
+    "answer": "Removal of plaque and tartar",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2212,
+    "question": "Which vitamin is essential for healthy gums?",
+    "options": [
+      "Vitamin A",
+      "Vitamin C",
+      "Vitamin D",
+      "Vitamin K"
+    ],
+    "answer": "Vitamin C",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2213,
+    "question": "What is halitosis?",
+    "options": [
+      "Tooth decay",
+      "Bad breath",
+      "Tooth sensitivity",
+      "Jaw pain"
+    ],
+    "answer": "Bad breath",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2214,
+    "question": "Which procedure replaces missing teeth permanently?",
+    "options": [
+      "Denture",
+      "Bridge",
+      "Dental implant",
+      "Crown"
+    ],
+    "answer": "Dental implant",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2215,
+    "question": "What is a dental crown?",
+    "options": [
+      "A removable denture",
+      "A cap placed over a tooth",
+      "A tooth filling",
+      "A gum treatment"
+    ],
+    "answer": "A cap placed over a tooth",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2216,
+    "question": "Which dental specialist treats gum diseases?",
+    "options": [
+      "Orthodontist",
+      "Periodontist",
+      "Endodontist",
+      "Prosthodontist"
+    ],
+    "answer": "Periodontist",
+    "difficulty": 2,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2217,
+    "question": "What is an endodontist specialized in?",
+    "options": [
+      "Gum treatment",
+      "Root canal treatment",
+      "Tooth alignment",
+      "Dental implants"
+    ],
+    "answer": "Root canal treatment",
+    "difficulty": 2,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2218,
+    "question": "Which condition causes tooth sensitivity?",
+    "options": [
+      "Enamel erosion",
+      "Healthy gums",
+      "Strong dentin",
+      "Dental crown"
+    ],
+    "answer": "Enamel erosion",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2219,
+    "question": "What is fluorosis?",
+    "options": [
+      "Excess fluoride affecting teeth",
+      "Lack of calcium",
+      "Gum infection",
+      "Tooth fracture"
+    ],
+    "answer": "Excess fluoride affecting teeth",
+    "difficulty": 2,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2220,
+    "question": "Which habit increases the risk of oral cancer?",
+    "options": [
+      "Brushing teeth",
+      "Chewing tobacco",
+      "Drinking water",
+      "Using mouthwash"
+    ],
+    "answer": "Chewing tobacco",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2221,
+    "question": "What is a denture?",
+    "options": [
+      "Artificial replacement of missing teeth",
+      "A tooth filling",
+      "A gum treatment",
+      "A dental tool"
+    ],
+    "answer": "Artificial replacement of missing teeth",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2222,
+    "question": "Which condition involves grinding of teeth?",
+    "options": [
+      "Malocclusion",
+      "Bruxism",
+      "Caries",
+      "Gingivitis"
+    ],
+    "answer": "Bruxism",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2223,
+    "question": "What is malocclusion?",
+    "options": [
+      "Tooth decay",
+      "Improper alignment of teeth",
+      "Gum infection",
+      "Jaw fracture"
+    ],
+    "answer": "Improper alignment of teeth",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2224,
+    "question": "Which dental procedure whitens teeth?",
+    "options": [
+      "Scaling",
+      "Bleaching",
+      "Filling",
+      "Extraction"
+    ],
+    "answer": "Bleaching",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  },
+  {
+    "id": 2225,
+    "question": "Why are regular dental check-ups important?",
+    "options": [
+      "To increase treatment cost",
+      "To detect and prevent oral diseases early",
+      "To replace brushing",
+      "To avoid dental care"
+    ],
+    "answer": "To detect and prevent oral diseases early",
+    "difficulty": 1,
+    "topic": "Dentistry"
+  }
+]

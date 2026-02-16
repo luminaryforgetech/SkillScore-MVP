@@ -1,0 +1,61 @@
+﻿
+WARNING: You are using Node.js 20.20.0 which is not supported by Hardhat.
+Please upgrade to 22.10.0 or a later LTS version (even major version number)
+
+npx : Error HHE3: No 
+Hardhat config file 
+found.
+At line:1 char:1
++ npx hardhat 
+compile 
+--show-stack-traces 
+2>&1 | Out-File 
+-Encoding utf ...
++ ~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~
+~~~~
+    + CategoryInfo   
+           : NotSpe  
+  cified: (Error H   
+ HE3: No ...fig f    
+ile found.:Strin    
+g) [], RemoteExc    
+eption
+    + FullyQualified 
+   ErrorId : Native  
+  CommandError
+ 
+
+You can initialize a 
+new project by 
+running Hardhat with 
+--init
+
+HardhatError: HHE3: 
+No Hardhat config 
+file found.
+
+You can initialize a 
+new project by 
+running Hardhat with 
+--init
+    at findClosestHar
+dhatConfig 
+(C:\Users\D Hariprasa
+th\Desktop\work\Lumin
+ary forge\node_module
+s\hardhat\src\interna
+l\config-loading.ts:6
+7:9)
+    at async main 
+(C:\Users\D Hariprasa
+th\Desktop\work\Lumin
+ary forge\node_module
+s\hardhat\src\interna
+l\cli\main.ts:99:18)
+    at async file:///
+C:/Users/D%20Haripras
+ath/Desktop/work/Lumi
+nary%20forge/node_mod
+ules/hardhat/dist/src
+/cli.js:21:1

@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment Result - SkillFi</title>
+
+    <!-- Fonts & Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <!-- Ethers.js v6 (Required for BrowserProvider) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+    <!-- Config -->
+    <script src="contracts-config.js"></script>
+    <!-- Web3 Service -->
+    <script src="web3.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        lime: '#DFFF00',
+                        dark: { bg: '#050505', card: '#121212', border: '#222222' }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Space Grotesk', 'sans-serif'],
+                    },
+                    animation: {
+                        'fade-up': 'fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards',
+                        'scale-in': 'scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards',
+                    },
+                    keyframes: {
+                        fadeUp: { '0%': { opacity: '0', transform: 'translateY(30px)' }, '100%': { opacity: '1', transform: 'translateY(0)' } },
+                        scaleIn: { '0%': { opacity: '0', transform: 'scale(0.8)' }, '100%': { opacity: '1', transform: 'scale(1)' } }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Circular Progress Animation */
+        .circle-bg {
+            fill: none;
+            stroke: #222;
+            stroke-width: 8;
+        }
+
+        .circle-progress {
+            fill: none;
+            stroke: #DFFF00;
+            stroke-width: 8;
+            stroke-linecap: round;
+            stroke-dasharray: 283;
+            /* 2 * pi * 45 */
+            stroke-dashoffset: 283;
+            /* Starts empty */
+            transition: stroke-dashoffset 1.5s ease-out;
+            filter: drop-shadow(0 0 8px rgba(223, 255, 0, 0.5));
+        }
+
+        /* Glassmorphism */
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+    </style>
+</head>
+
+<body
+    class="bg-dark-bg text-white h-screen overflow-hidden font-sans selection:bg-lime selection:text-black flex flex-col relative">
+
+    <!-- Background Glows -->
+    <div class="absolute inset-0 pointer-events-none z-0">
+        <div
+            class="absolute top-[-10%] left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-lime/10 rounded-full blur-[120px]">
+        </div>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="w-full px-6 py-6 flex justify-between items-center relative z-20">
+        <div class="flex items-center gap-2">
+            <div class="w-8 h-8 bg-lime rounded-full flex items-center justify-center text-black font-bold">S</div>
+            <span class="font-display font-bold text-xl">SkillFi</span>
+        </div>
+        <div class="px-3 py-1 bg-white/5 rounded-full text-xs font-mono text-white/40 border border-white/5">
+            SESSION ID: <span id="session-id">8X29</span>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="flex-grow flex items-center justify-center p-6 relative z-10 w-full hover:z-20">
+        <div class="max-w-4xl w-full grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+
+            <!-- LEFT: Score Visual -->
+            <div class="flex flex-col items-center animate-scale-in">
+                <!-- Circular Gauge -->
+                <div class="relative w-64 h-64 mb-6">
+                    <svg class="w-full h-full transform -rotate-90">
+                        <circle cx="50%" cy="50%" r="45%" class="circle-bg"></circle>
+                        <circle cx="50%" cy="50%" r="45%" class="circle-progress" id="score-circle"></circle>
+                    </svg>
+                    <!-- Center Text -->
+                    <div class="absolute inset-0 flex flex-col items-center justify-center">
+                        <span class="text-white/40 text-sm font-mono uppercase tracking-widest">Trust Score</span>
+                        <h1 id="score-text" class="text-6xl font-display font-bold text-white">0</h1>
+                        <span class="text-lime text-sm font-bold mt-1">/ 100</span>
+                    </div>
+                </div>
+
+                <!-- Status Badge -->
+                <div id="status-badge"
+                    class="px-6 py-2 rounded-full bg-lime/10 border border-lime/20 text-lime font-bold tracking-wide uppercase text-sm animate-pulse">
+                    Calculating...
+                </div>
+            </div>
+
+            <!-- RIGHT: Details & Actions -->
+            <div class="space-y-6 animate-fade-up" style="animation-delay: 0.3s">
+
+                <div>
+                    <h2 class="text-4xl font-display font-bold mb-2">Assessment Complete</h2>
+                    <p class="text-white/50 text-lg">Your on-chain reputation profile has been updated based on your
+                        performance.</p>
+                </div>
+
+                <!-- Stats Grid -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="glass-panel p-4 rounded-xl">
+                        <div class="text-white/40 text-xs uppercase font-mono mb-1">Accuracy</div>
+                        <div class="text-2xl font-bold flex items-center gap-2">
+                            <span id="accuracy-text">0%</span>
+                            <i class="ri-bar-chart-fill text-lime text-base"></i>
+                        </div>
+                    </div>
+                    <div class="glass-panel p-4 rounded-xl">
+                        <div class="text-white/40 text-xs uppercase font-mono mb-1">Global Rank</div>
+                        <div class="text-2xl font-bold flex items-center gap-2">
+                            Top 5%
+                            <i class="ri-global-line text-blue-400 text-base"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="pt-4 space-y-3 relative z-30">
+                    <button onclick="mintCredential()" id="btn-mint"
+                        class="w-full py-4 bg-lime text-black font-bold rounded-xl hover:scale-[1.02] transition-transform shadow-[0_0_20px_rgba(223,255,0,0.3)] flex items-center justify-center gap-2">
+                        <span>Mint Verified Credential</span>
+                        <i class="ri-nft-fill"></i>
+                    </button>
+
+                    <button onclick="window.location.href='loan.html'"
+                        class="w-full py-4 bg-white/5 text-white font-bold rounded-xl hover:bg-white/10 transition-colors border border-white/10 flex items-center justify-center gap-2">
+                        <span>Manage Liquidity & Loans</span>
+                        <i class="ri-arrow-right-line"></i>
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <script type="module">
+        import { UserProfile, db } from './firebase.js';
+        import { collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js";
+
+        // 1. Get Score from Storage 
+        const rawScore = localStorage.getItem('skillfi_score') || 80;
+        const score = Math.round(parseFloat(rawScore));
+        const wallet = localStorage.getItem('skillfi_wallet');
+
+        // 2. Elements
+        const circle = document.getElementById('score-circle');
+        const scoreText = document.getElementById('score-text');
+        const statusBadge = document.getElementById('status-badge');
+        const accuracyText = document.getElementById('accuracy-text');
+
+        // 3. Logic: Determine Tier
+        let tier = "Unverified";
+        if (score >= 90) { tier = "Elite Expert"; }
+        else if (score >= 70) { tier = "Verified Pro"; }
+        else if (score >= 50) { tier = "Competent"; }
+        else { tier = "Needs Improvement"; }
+
+        // 4. Animation Function
+        window.onload = () => {
+            if (!wallet) window.location.href = 'wallet.html';
+
+            // Set ID
+            document.getElementById('session-id').innerText = Math.random().toString(36).substring(2, 6).toUpperCase();
+
+            // Animate Circle
+            const offset = 283 - (283 * score / 100);
+            setTimeout(() => {
+                circle.style.strokeDashoffset = offset;
+            }, 500);
+
+            // Animate Number Counter
+            let currentNum = 0;
+            const interval = setInterval(() => {
+                if (currentNum >= score) {
+                    clearInterval(interval);
+                    statusBadge.innerText = tier;
+                    accuracyText.innerText = score + "%";
+
+                    if (score >= 50) triggerConfetti();
+                } else {
+                    currentNum++;
+                    scoreText.innerText = currentNum;
+                }
+            }, 20);
+        };
+
+        // 5. Confetti Effect
+        function triggerConfetti() {
+            var duration = 3 * 1000;
+            var animationEnd = Date.now() + duration;
+            var defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 0 };
+            var random = function (min, max) { return Math.random() * (max - min) + min; }
+
+            var interval = setInterval(function () {
+                var timeLeft = animationEnd - Date.now();
+                if (timeLeft <= 0) return clearInterval(interval);
+
+                var particleCount = 50 * (timeLeft / duration);
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: random(0.1, 0.3), y: Math.random() - 0.2 }, colors: ['#DFFF00', '#ffffff'] }));
+                confetti(Object.assign({}, defaults, { particleCount, origin: { x: random(0.7, 0.9), y: Math.random() - 0.2 }, colors: ['#DFFF00', '#ffffff'] }));
+            }, 250);
+        }
+
+        // 6. Mint Button Action
+        async function mintCredential() {
+            const btn = document.getElementById('btn-mint');
+            const originalText = btn.innerHTML;
+
+            // Connect Wallet First
+            const userAddress = await Web3Service.connectWallet();
+            if (!userAddress) return;
+
+            btn.innerHTML = `<i class="ri-loader-4-line animate-spin"></i> Minting on Polygon...`;
+            btn.disabled = true;
+            btn.classList.add('opacity-75');
+
+            const sessionId = document.getElementById('session-id').innerText;
+            const res = await Web3Service.mintCredential(score, sessionId);
+
+            if (res && res.success) {
+                // --- FIREBASE INTEGRATION ---
+                try {
+                    await addDoc(collection(db, "mints"), {
+                        wallet: userAddress.toLowerCase(),
+                        score: score,
+                        txHash: res.txHash,
+                        timestamp: serverTimestamp()
+                    });
+
+                    await UserProfile.update(userAddress, {
+                        lastMint: serverTimestamp(),
+                        hasCredential: true
+                    });
+                } catch (e) {
+                    console.warn("Could not save mint record to Firebase", e);
+                }
+
+                btn.innerHTML = `<span>Minted Successfully!</span> <i class="ri-check-double-line"></i>`;
+                btn.classList.replace('bg-lime', 'bg-white');
+                alert(`Credential Minted!\nTx: ${res.txHash}\nView on PolygonScan`);
+            } else {
+                console.error("Minting failed result:", res);
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                btn.classList.remove('opacity-75');
+                const errMsg = res ? res.error : "Unknown Error";
+                alert("Minting Failed: " + errMsg);
+            }
+        }
+
+        window.mintCredential = mintCredential;
+    </script>
+    <script src="notification.js"></script>
+</body>
+
+</html>

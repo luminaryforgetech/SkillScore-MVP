@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2001,
+    "question": "What does CAD stand for?",
+    "options": [
+      "Computer-Aided Design",
+      "Computer-Animated Draft",
+      "Central Auto Design",
+      "Complex Algorithm Design"
+    ],
+    "answer": "Computer-Aided Design",
+    "difficulty": 1,
+    "topic": "General CAD"
+  },
+  {
+    "id": 2002,
+    "question": "Which of these is a popular open-source 3D modeling software?",
+    "options": [
+      "Photoshop",
+      "Blender",
+      "After Effects",
+      "Illustrator"
+    ],
+    "answer": "Blender",
+    "difficulty": 1,
+    "topic": "3D Software"
+  },
+  {
+    "id": 2003,
+    "question": "What is 'Vertex' in 3D modeling?",
+    "options": [
+      "A flat surface",
+      "A point where edges meet",
+      "A type of texture",
+      "A light source"
+    ],
+    "answer": "A point where edges meet",
+    "difficulty": 1,
+    "topic": "Geometry"
+  },
+  {
+    "id": 2004,
+    "question": "Which process converts a 3D scene into a 2D image?",
+    "options": [
+      "Modeling",
+      "Sculpting",
+      "Rendering",
+      "Rigging"
+    ],
+    "answer": "Rendering",
+    "difficulty": 1,
+    "topic": "Rendering"
+  },
+  {
+    "id": 2005,
+    "question": "What is the process of adding a skeletal structure to a 3D model for animation?",
+    "options": [
+      "Texturing",
+      "Rigging",
+      "Extruding",
+      "Mapping"
+    ],
+    "answer": "Rigging",
+    "difficulty": 2,
+    "topic": "Animation"
+  },
+  {
+    "id": 2006,
+    "question": "Which of these is a common file format for 3D models?",
+    "options": [
+      "PNG",
+      "MP3",
+      "OBJ",
+      "PDF"
+    ],
+    "answer": "OBJ",
+    "difficulty": 1,
+    "topic": "Formats"
+  },
+  {
+    "id": 2007,
+    "question": "What does 'Extrude' do in 3D modeling?",
+    "options": [
+      "Deletes a face",
+      "Pushes or pulls a face to create depth",
+      "Changes the color",
+      "Merges two objects"
+    ],
+    "answer": "Pushes or pulls a face to create depth",
+    "difficulty": 2,
+    "topic": "Modeling Techniques"
+  },
+  {
+    "id": 2008,
+    "question": "What is a 'Polygon' in the context of 3D computer graphics?",
+    "options": [
+      "A round sphere",
+      "A flat shape consisting of at least three vertices",
+      "A type of shader",
+      "A camera angle"
+    ],
+    "answer": "A flat shape consisting of at least three vertices",
+    "difficulty": 1,
+    "topic": "Geometry"
+  },
+  {
+    "id": 2009,
+    "question": "Which term describes the 'skin' or image wrapped around a 3D object?",
+    "options": [
+      "Texture",
+      "Wireframe",
+      "Light",
+      "Shadow"
+    ],
+    "answer": "Texture",
+    "difficulty": 1,
+    "topic": "Texturing"
+  },
+  {
+    "id": 2010,
+    "question": "What is 'UV Mapping'?",
+    "options": [
+      "Projecting 2D textures onto a 3D model",
+      "Setting up virtual cameras",
+      "Measuring ultraviolet light",
+      "Increasing the poly count"
+    ],
+    "answer": "Projecting 2D textures onto a 3D model",
+    "difficulty": 2,
+    "topic": "Texturing"
+  },
+  {
+    "id": 2011,
+    "question": "Which light source mimics sunlight with parallel rays?",
+    "options": [
+      "Point Light",
+      "Spotlight",
+      "Directional Light",
+      "Area Light"
+    ],
+    "answer": "Directional Light",
+    "difficulty": 2,
+    "topic": "Lighting"
+  },
+  {
+    "id": 2012,
+    "question": "What is the purpose of 'Ambient Occlusion'?",
+    "options": [
+      "Changing the model's shape",
+      "Simulating soft shadows in crevices",
+      "Speeding up the internet",
+      "Increasing object weight"
+    ],
+    "answer": "Simulating soft shadows in crevices",
+    "difficulty": 3,
+    "topic": "Rendering"
+  },
+  {
+    "id": 2013,
+    "question": "What is 'Topology' in 3D modeling?",
+    "options": [
+      "The study of maps",
+      "The flow and organization of polygons",
+      "The speed of the processor",
+      "The total file size"
+    ],
+    "answer": "The flow and organization of polygons",
+    "difficulty": 3,
+    "topic": "Modeling Techniques"
+  },
+  {
+    "id": 2014,
+    "question": "Which mode is used to manually manipulate vertices, edges, and faces?",
+    "options": [
+      "Object Mode",
+      "Edit Mode",
+      "Sculpt Mode",
+      "Render Mode"
+    ],
+    "answer": "Edit Mode",
+    "difficulty": 1,
+    "topic": "3D Software"
+  },
+  {
+    "id": 2015,
+    "question": "What is 'Lathe' or 'Revolve' used for?",
+    "options": [
+      "Creating symmetrical shapes by spinning a profile",
+      "Cutting an object in half",
+      "Joining two vertices",
+      "Deleting hidden faces"
+    ],
+    "answer": "Creating symmetrical shapes by spinning a profile",
+    "difficulty": 2,
+    "topic": "Modeling Techniques"
+  },
+  {
+    "id": 2016,
+    "question": "What does 'Retopology' mean?",
+    "options": [
+      "Deleting the mesh",
+      "Simplifying a complex mesh into a cleaner structure",
+      "Adding high-resolution textures",
+      "Rendering a scene"
+    ],
+    "answer": "Simplifying a complex mesh into a cleaner structure",
+    "difficulty": 3,
+    "topic": "Modeling Techniques"
+  },
+  {
+    "id": 2017,
+    "question": "What is a 'Normal Map' used for?",
+    "options": [
+      "A map for navigation",
+      "Simulating surface detail without increasing poly count",
+      "Calculating object mass",
+      "Displaying vertex colors"
+    ],
+    "answer": "Simulating surface detail without increasing poly count",
+    "difficulty": 2,
+    "topic": "Texturing"
+  },
+  {
+    "id": 2018,
+    "question": "Which type of modeling is best for organic shapes like characters?",
+    "options": [
+      "Boolean Modeling",
+      "Parametric Modeling",
+      "Sculpting",
+      "Box Modeling"
+    ],
+    "answer": "Sculpting",
+    "difficulty": 2,
+    "topic": "Modeling Techniques"
+  },
+  {
+    "id": 2019,
+    "question": "What is 'Keyframing'?",
+    "options": [
+      "Locking the keyboard",
+      "Defining specific points in time for an animation property",
+      "Selecting the best frame",
+      "Adding text to video"
+    ],
+    "answer": "Defining specific points in time for an animation property",
+    "difficulty": 1,
+    "topic": "Animation"
+  },
+  {
+    "id": 2020,
+    "question": "What is 'Ray Tracing'?",
+    "options": [
+      "Tracing a drawing with a pen",
+      "A rendering technique that simulates the path of light",
+      "A method for measuring distance",
+      "A type of 3D printing"
+    ],
+    "answer": "A rendering technique that simulates the path of light",
+    "difficulty": 3,
+    "topic": "Rendering"
+  },
+  {
+    "id": 2021,
+    "question": "What does 'LOD' stand for in 3D gaming?",
+    "options": [
+      "Level of Detail",
+      "Length of Design",
+      "Line of Defense",
+      "List of Data"
+    ],
+    "answer": "Level of Detail",
+    "difficulty": 2,
+    "topic": "Game Optimization"
+  },
+  {
+    "id": 2022,
+    "question": "Which coordinate system is commonly used in 3D space?",
+    "options": [
+      "X, Y",
+      "A, B, C",
+      "X, Y, Z",
+      "Lat, Long"
+    ],
+    "answer": "X, Y, Z",
+    "difficulty": 1,
+    "topic": "Geometry"
+  },
+  {
+    "id": 2023,
+    "question": "What is 'Bump Mapping'?",
+    "options": [
+      "Creating bumps on a physical 3D print",
+      "A technique to simulate surface irregularities via lighting",
+      "Deleting unneeded polygons",
+      "Smoothing a surface"
+    ],
+    "answer": "A technique to simulate surface irregularities via lighting",
+    "difficulty": 2,
+    "topic": "Texturing"
+  },
+  {
+    "id": 2024,
+    "question": "What is a 'Material' in a 3D engine?",
+    "options": [
+      "The plastic used in a 3D printer",
+      "A set of properties defining how light interacts with a surface",
+      "The source code of the object",
+      "The weight of the object"
+    ],
+    "answer": "A set of properties defining how light interacts with a surface",
+    "difficulty": 2,
+    "topic": "Texturing"
+  },
+  {
+    "id": 2025,
+    "question": "What is the primary benefit of 'NURBS' modeling?",
+    "options": [
+      "Creating low-poly assets",
+      "Mathematically precise curves and surfaces",
+      "Faster rendering times",
+      "Easier texturing"
+    ],
+    "answer": "Mathematically precise curves and surfaces",
+    "difficulty": 3,
+    "topic": "Modeling Techniques"
+  }
+]

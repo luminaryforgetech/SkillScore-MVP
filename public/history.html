@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transaction History - SkillFi</title>
+
+    <!-- Fonts -->
+    <link href="https://api.fontshare.com/v2/css?f[]=clash-display@200,300,400,500,600,700&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            DEFAULT: '#CCFF00',
+                            dim: '#b3e600',
+                            dark: '#0A0A0A',
+                            surface: '#111111',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Clash Display', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+        }
+
+        .glass-card {
+            background: rgba(20, 20, 20, 0.6);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        /* Table Styles */
+        th {
+            text-align: left;
+            padding: 1rem;
+            font-family: 'JetBrains Mono';
+            font-size: 0.75rem;
+            color: rgba(255, 255, 255, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+        }
+
+        td {
+            padding: 1rem;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        tr:last-child td {
+            border-bottom: none;
+        }
+
+        tr:hover td {
+            background: rgba(255, 255, 255, 0.02);
+        }
+    </style>
+</head>
+
+<body class="h-screen flex overflow-hidden">
+
+    <!-- Sidebar (Simplified Copy of loan.html sidebar) -->
+    <aside class="w-72 bg-[#080808] border-r border-white/5 flex flex-col hidden md:flex">
+        <div class="p-8 flex items-center gap-3">
+            <div
+                class="w-10 h-10 border border-white/10 bg-white/5 rounded-full flex items-center justify-center text-brand font-display font-bold text-xl">
+                S</div>
+            <span class="font-display font-bold text-xl tracking-wide text-white">SkillFi</span>
+        </div>
+        <nav class="flex-1 px-6 space-y-2">
+            <a href="loan.html"
+                class="flex items-center gap-4 px-4 py-3.5 rounded-xl transition-all duration-300 font-medium text-white/50 hover:bg-white/5 hover:text-white">
+                <i data-lucide="layout-dashboard" class="w-5 h-5"></i> <span class="font-display">Liquidity</span>
+            </a>
+            <a href="#"
+                class="flex items-center gap-4 px-4 py-3.5 rounded-xl transition-all duration-300 font-medium bg-brand text-black">
+                <i data-lucide="file-text" class="w-5 h-5"></i> <span class="font-display">History</span>
+            </a>
+            <a href="index.html"
+                class="flex items-center gap-4 px-4 py-3.5 rounded-xl transition-all duration-300 font-medium text-white/50 hover:bg-white/5 hover:text-white">
+                <i data-lucide="home" class="w-5 h-5"></i> <span class="font-display">Home</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="flex-1 overflow-y-auto relative bg-[#050505] p-4 lg:p-8">
+        <div class="max-w-7xl mx-auto">
+            <header class="mb-10">
+                <h1 class="text-4xl font-display font-medium text-white">History</h1>
+                <p class="text-white/40 mt-2 font-mono text-sm">On-Chain Transaction Log</p>
+            </header>
+
+            <div class="glass-card rounded-[32px] overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-sm">
+                        <thead>
+                            <tr>
+                                <th>Tx ID</th>
+                                <th>Wallet</th>
+                                <th>Date</th>
+                                <th>Type</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+                        <tbody id="history-table-body">
+                            <!-- JS Injected -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="loan-app.js"></script>
+    <script>
+        lucide.createIcons();
+
+        async function initHistory() {
+            // Wait for App to be available
+            const checkApp = setInterval(async () => {
+                if (window.App) {
+                    clearInterval(checkApp);
+                    const currentUser = await window.App.UI.requireAuth();
+                    if (currentUser) {
+                        const loans = await window.App.Service.getLoans();
+                        renderHistory(loans, currentUser.id);
+                        setupNotifications(currentUser.id);
+                    }
+                }
+            }, 100);
+        }
+
+        async function setupNotifications(wallet) {
+            const { db } = await import('./firebase.js');
+            const { collection, query, where, onSnapshot, orderBy } = await import("https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore.js");
+
+            const q = query(
+                collection(db, "notifications"),
+                where("wallet", "==", wallet.toLowerCase()),
+                where("read", "==", false),
+                orderBy("timestamp", "desc")
+            );
+
+            onSnapshot(q, (snapshot) => {
+                snapshot.docChanges().forEach((change) => {
+                    if (change.type === "added") {
+                        const notif = change.doc.data();
+                        alert(`${notif.title}: ${notif.message}`);
+                    }
+                });
+            });
+        }
+
+        initHistory();
+
+        function renderHistory(loans, wallet) {
+            const tbody = document.getElementById('history-table-body');
+            if (loans.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="6" class="text-center py-12 text-white/30">No transaction history found</td></tr>`;
+                return;
+            }
+
+            // Descending by date (Firestore should already handle this if using orderBy, but safe to sort)
+            loans.sort((a, b) => {
+                const dateA = a.createdAt?.toDate ? a.createdAt.toDate() : new Date(a.createdAt);
+                const dateB = b.createdAt?.toDate ? b.createdAt.toDate() : new Date(b.createdAt);
+                return dateB - dateA;
+            });
+
+            tbody.innerHTML = loans.map(loan => {
+                const status = (loan.status || 'PENDING').toUpperCase();
+                let statusClass = 'bg-white/5 text-white/50';
+                if (status === 'ACTIVE') statusClass = 'bg-blue-500/10 text-blue-400 border border-blue-500/20';
+                if (status === 'REPAID' || status === 'COMPLETED') statusClass = 'bg-brand/10 text-brand border border-brand/20';
+                if (status === 'REJECTED') statusClass = 'bg-red-500/10 text-red-400 border border-red-500/20';
+                if (status === 'PENDING') statusClass = 'bg-yellow-500/10 text-yellow-400 border border-yellow-500/20';
+
+                const date = loan.createdAt?.toDate ? loan.createdAt.toDate().toLocaleDateString() : new Date(loan.createdAt).toLocaleDateString();
+
+                return `
+                    <tr>
+                        <td class="font-mono text-white/30">#${loan.id.substring(loan.id.length - 6)}</td>
+                        <td class="font-mono text-brand text-xs">${wallet.substring(0, 6)}...${wallet.substring(38)}</td>
+                        <td class="text-white/70">${date}</td>
+                        <td class="font-medium text-white">${loan.purpose || 'Capital Request'}</td>
+                        <td class="font-mono font-bold">$${parseFloat(loan.amount).toFixed(2)}</td>
+                        <td>
+                            <span class="px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wide ${statusClass}">
+                                ${status}
+                            </span>
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+    </script>
+    <script src="notification.js"></script>
+</body>
+
+</html>

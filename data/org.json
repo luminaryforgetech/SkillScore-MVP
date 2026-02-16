@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1301,
+    "question": "What is the main goal of organic farming?",
+    "options": [
+      "Maximizing chemical fertilizer use",
+      "Improving soil health naturally",
+      "Increasing monoculture farming",
+      "Eliminating crop rotation"
+    ],
+    "answer": "Improving soil health naturally",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1302,
+    "question": "Which of the following is avoided in organic farming?",
+    "options": [
+      "Composting",
+      "Crop rotation",
+      "Synthetic pesticides",
+      "Green manure"
+    ],
+    "answer": "Synthetic pesticides",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1303,
+    "question": "What is green manure used for in organic farming?",
+    "options": [
+      "Pest control",
+      "Soil fertility improvement",
+      "Water conservation",
+      "Seed preservation"
+    ],
+    "answer": "Soil fertility improvement",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1304,
+    "question": "Which farming practice helps reduce soil erosion in organic farming?",
+    "options": [
+      "Monocropping",
+      "Over-irrigation",
+      "Cover cropping",
+      "Deep ploughing"
+    ],
+    "answer": "Cover cropping",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1305,
+    "question": "What type of seeds are preferred in organic farming?",
+    "options": [
+      "Genetically modified seeds",
+      "Hybrid seeds only",
+      "Untreated and organic seeds",
+      "Chemically coated seeds"
+    ],
+    "answer": "Untreated and organic seeds",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1306,
+    "question": "Which natural input is commonly used for pest control in organic farming?",
+    "options": [
+      "Neem oil",
+      "Synthetic insecticide",
+      "Chemical spray",
+      "Artificial hormones"
+    ],
+    "answer": "Neem oil",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1307,
+    "question": "What does crop rotation help prevent?",
+    "options": [
+      "Soil nutrients loss",
+      "Pest and disease buildup",
+      "Water absorption",
+      "Seed germination"
+    ],
+    "answer": "Pest and disease buildup",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1308,
+    "question": "Which animal waste is commonly used as organic manure?",
+    "options": [
+      "Plastic waste",
+      "Cow dung",
+      "Industrial waste",
+      "Chemical residue"
+    ],
+    "answer": "Cow dung",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1309,
+    "question": "What is vermicomposting?",
+    "options": [
+      "Composting using chemicals",
+      "Composting using earthworms",
+      "Burning crop residues",
+      "Soil sterilization"
+    ],
+    "answer": "Composting using earthworms",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1310,
+    "question": "Which practice improves biodiversity on farms?",
+    "options": [
+      "Monoculture",
+      "Mixed cropping",
+      "Heavy pesticide use",
+      "Deforestation"
+    ],
+    "answer": "Mixed cropping",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1311,
+    "question": "What is the role of compost in organic farming?",
+    "options": [
+      "Increase soil acidity",
+      "Provide organic nutrients",
+      "Kill beneficial microbes",
+      "Reduce soil structure"
+    ],
+    "answer": "Provide organic nutrients",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1312,
+    "question": "Which certification ensures organic produce standards?",
+    "options": [
+      "ISO",
+      "Organic certification",
+      "GMP",
+      "FDA"
+    ],
+    "answer": "Organic certification",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1313,
+    "question": "What is the main source of nutrients in organic farming?",
+    "options": [
+      "Chemical fertilizers",
+      "Organic matter",
+      "Synthetic supplements",
+      "Industrial by-products"
+    ],
+    "answer": "Organic matter",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1314,
+    "question": "Which farming method conserves water effectively?",
+    "options": [
+      "Flood irrigation",
+      "Drip irrigation",
+      "Overwatering",
+      "Surface runoff"
+    ],
+    "answer": "Drip irrigation",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1315,
+    "question": "What is biofertilizer?",
+    "options": [
+      "Chemical nutrient source",
+      "Living microorganisms enriching soil",
+      "Artificial growth enhancer",
+      "Synthetic pesticide"
+    ],
+    "answer": "Living microorganisms enriching soil",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1316,
+    "question": "Which organism helps in natural pest control?",
+    "options": [
+      "Predatory insects",
+      "Weeds",
+      "Fungi pathogens",
+      "Synthetic chemicals"
+    ],
+    "answer": "Predatory insects",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1317,
+    "question": "Why is soil testing important in organic farming?",
+    "options": [
+      "To increase chemical use",
+      "To understand soil nutrient status",
+      "To reduce crop yield",
+      "To eliminate microbes"
+    ],
+    "answer": "To understand soil nutrient status",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1318,
+    "question": "Which practice improves soil aeration?",
+    "options": [
+      "Compaction",
+      "Mulching",
+      "Overgrazing",
+      "Waterlogging"
+    ],
+    "answer": "Mulching",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1319,
+    "question": "What is mulching mainly used for?",
+    "options": [
+      "Weed control and moisture retention",
+      "Pest breeding",
+      "Soil contamination",
+      "Chemical absorption"
+    ],
+    "answer": "Weed control and moisture retention",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1320,
+    "question": "Which practice reduces dependency on external inputs?",
+    "options": [
+      "Farm-made compost",
+      "Chemical fertilizers",
+      "Synthetic pesticides",
+      "Industrial feed"
+    ],
+    "answer": "Farm-made compost",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1321,
+    "question": "What is the benefit of organic farming to consumers?",
+    "options": [
+      "Higher chemical residue",
+      "Healthier food",
+      "Lower nutritional value",
+      "Artificial taste"
+    ],
+    "answer": "Healthier food",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1322,
+    "question": "Which farming system promotes sustainability?",
+    "options": [
+      "Organic farming",
+      "Intensive chemical farming",
+      "Slash and burn",
+      "Over-cultivation"
+    ],
+    "answer": "Organic farming",
+    "difficulty": 1,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1323,
+    "question": "What is crop diversity important for?",
+    "options": [
+      "Reducing ecosystem balance",
+      "Enhancing resilience",
+      "Increasing pest attack",
+      "Lowering soil fertility"
+    ],
+    "answer": "Enhancing resilience",
+    "difficulty": 3,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1324,
+    "question": "Which of the following is a challenge in organic farming?",
+    "options": [
+      "Higher initial labor requirement",
+      "Excess chemical use",
+      "Soil degradation",
+      "Water pollution"
+    ],
+    "answer": "Higher initial labor requirement",
+    "difficulty": 3,
+    "topic": "Organic Farming"
+  },
+  {
+    "id": 1325,
+    "question": "What is the long-term benefit of organic farming?",
+    "options": [
+      "Soil degradation",
+      "Environmental sustainability",
+      "Chemical dependency",
+      "Reduced biodiversity"
+    ],
+    "answer": "Environmental sustainability",
+    "difficulty": 2,
+    "topic": "Organic Farming"
+  }
+]

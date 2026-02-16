@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2801,
+    "question": "What is the main goal of UI/UX design?",
+    "options": [
+      "Developing backend code",
+      "Improving user experience and interface usability",
+      "Writing marketing content",
+      "Managing databases"
+    ],
+    "answer": "Improving user experience and interface usability",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2802,
+    "question": "What does UI stand for in UI/UX?",
+    "options": [
+      "User Interaction",
+      "User Interface",
+      "Universal Integration",
+      "Usage Implementation"
+    ],
+    "answer": "User Interface",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2803,
+    "question": "What does UX stand for in UI/UX?",
+    "options": [
+      "User Experience",
+      "User Expansion",
+      "Universal Experience",
+      "Usage Exploration"
+    ],
+    "answer": "User Experience",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2804,
+    "question": "Which tool is commonly used for UI design?",
+    "options": [
+      "Sketch",
+      "MySQL",
+      "Python",
+      "Excel"
+    ],
+    "answer": "Sketch",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2805,
+    "question": "Which tool is commonly used for prototyping UX designs?",
+    "options": [
+      "Figma",
+      "C++",
+      "Photoshop only",
+      "SQL"
+    ],
+    "answer": "Figma",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2806,
+    "question": "What is wireframing in UI/UX?",
+    "options": [
+      "Creating a basic layout of an interface",
+      "Writing backend code",
+      "Designing logos",
+      "Managing databases"
+    ],
+    "answer": "Creating a basic layout of an interface",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2807,
+    "question": "Which principle ensures elements are easy to find and use?",
+    "options": [
+      "Usability",
+      "Scalability",
+      "Responsiveness",
+      "Testing"
+    ],
+    "answer": "Usability",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2808,
+    "question": "Which principle focuses on designing for different devices?",
+    "options": [
+      "Responsiveness",
+      "Accessibility",
+      "Typography",
+      "Color theory"
+    ],
+    "answer": "Responsiveness",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2809,
+    "question": "What is the purpose of user testing?",
+    "options": [
+      "To evaluate design effectiveness and usability",
+      "To write backend code",
+      "To manage databases",
+      "To create marketing content"
+    ],
+    "answer": "To evaluate design effectiveness and usability",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2810,
+    "question": "Which design principle uses consistent visual elements?",
+    "options": [
+      "Consistency",
+      "Flexibility",
+      "Responsiveness",
+      "Hierarchy"
+    ],
+    "answer": "Consistency",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2811,
+    "question": "What is the main focus of UX design?",
+    "options": [
+      "User satisfaction, usability, and engagement",
+      "Logo creation",
+      "Database optimization",
+      "Backend development"
+    ],
+    "answer": "User satisfaction, usability, and engagement",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2812,
+    "question": "Which principle focuses on highlighting important elements first?",
+    "options": [
+      "Visual hierarchy",
+      "Consistency",
+      "Responsiveness",
+      "Accessibility"
+    ],
+    "answer": "Visual hierarchy",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2813,
+    "question": "Which design element improves accessibility for users with disabilities?",
+    "options": [
+      "Alt text, color contrast, and keyboard navigation",
+      "High-resolution images only",
+      "Complex layouts",
+      "Large icons only"
+    ],
+    "answer": "Alt text, color contrast, and keyboard navigation",
+    "difficulty": 2,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2814,
+    "question": "Which principle ensures design elements are intuitive and predictable?",
+    "options": [
+      "Learnability",
+      "Scalability",
+      "Responsiveness",
+      "Testing"
+    ],
+    "answer": "Learnability",
+    "difficulty": 2,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2815,
+    "question": "Which method collects feedback from users during design?",
+    "options": [
+      "User interviews and surveys",
+      "Backend programming",
+      "Database queries",
+      "Manual testing only"
+    ],
+    "answer": "User interviews and surveys",
+    "difficulty": 2,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2816,
+    "question": "Which design tool allows real-time collaboration?",
+    "options": [
+      "Figma",
+      "Photoshop only",
+      "Sketch offline only",
+      "Illustrator only"
+    ],
+    "answer": "Figma",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2817,
+    "question": "Which UX design element ensures smooth navigation?",
+    "options": [
+      "Information architecture",
+      "Color palette",
+      "Typography only",
+      "Icons only"
+    ],
+    "answer": "Information architecture",
+    "difficulty": 2,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2818,
+    "question": "Which principle ensures the interface is understandable and clear?",
+    "options": [
+      "Clarity",
+      "Flexibility",
+      "Consistency",
+      "Responsiveness"
+    ],
+    "answer": "Clarity",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2819,
+    "question": "Which method visualizes user flows and interaction paths?",
+    "options": [
+      "User journey mapping",
+      "Wireframing only",
+      "Prototyping only",
+      "Backend coding"
+    ],
+    "answer": "User journey mapping",
+    "difficulty": 2,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2820,
+    "question": "Which principle ensures users can recover from mistakes easily?",
+    "options": [
+      "Error prevention and recovery",
+      "Consistency",
+      "Responsiveness",
+      "Visual hierarchy"
+    ],
+    "answer": "Error prevention and recovery",
+    "difficulty": 2,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2821,
+    "question": "Which design aspect focuses on colors, fonts, and icons?",
+    "options": [
+      "Visual design",
+      "UX research",
+      "Backend logic",
+      "Database design"
+    ],
+    "answer": "Visual design",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2822,
+    "question": "Which UX research method observes users interacting with a product?",
+    "options": [
+      "Usability testing",
+      "Backend testing",
+      "Database queries",
+      "Wireframing"
+    ],
+    "answer": "Usability testing",
+    "difficulty": 2,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2823,
+    "question": "Which principle focuses on reducing unnecessary steps in user tasks?",
+    "options": [
+      "Efficiency",
+      "Clarity",
+      "Consistency",
+      "Learnability"
+    ],
+    "answer": "Efficiency",
+    "difficulty": 2,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2824,
+    "question": "Which principle ensures the design is adaptable to different screen sizes?",
+    "options": [
+      "Responsiveness",
+      "Consistency",
+      "Visual hierarchy",
+      "Learnability"
+    ],
+    "answer": "Responsiveness",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  },
+  {
+    "id": 2825,
+    "question": "Why is prototyping important in UI/UX design?",
+    "options": [
+      "To test ideas and gather user feedback before final development",
+      "To write backend code",
+      "To manage databases",
+      "To create marketing content"
+    ],
+    "answer": "To test ideas and gather user feedback before final development",
+    "difficulty": 1,
+    "topic": "UI/UX Design"
+  }
+]

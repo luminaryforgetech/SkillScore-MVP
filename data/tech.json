@@ -1,0 +1,327 @@
+[
+  {
+    "id": 2701,
+    "question": "What is the main goal of Agri-Tech?",
+    "options": [
+      "Traditional farming",
+      "Using technology to improve agricultural productivity",
+      "Livestock management only",
+      "Crop rotation only"
+    ],
+    "answer": "Using technology to improve agricultural productivity",
+    "difficulty": 1,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2702,
+    "question": "Which technology helps farmers monitor crop health?",
+    "options": [
+      "Drones and remote sensing",
+      "Manual plowing",
+      "Traditional irrigation",
+      "Hand weeding"
+    ],
+    "answer": "Drones and remote sensing",
+    "difficulty": 1,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2703,
+    "question": "Which Agri-Tech tool helps optimize irrigation?",
+    "options": [
+      "IoT sensors and smart irrigation systems",
+      "Manual watering",
+      "Tractors only",
+      "Hand sprinklers"
+    ],
+    "answer": "IoT sensors and smart irrigation systems",
+    "difficulty": 1,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2704,
+    "question": "Which technology is used for precision agriculture?",
+    "options": [
+      "GPS mapping and soil sensors",
+      "Hand plowing",
+      "Traditional fertilizers",
+      "Manual weeding"
+    ],
+    "answer": "GPS mapping and soil sensors",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2705,
+    "question": "Which technology allows real-time monitoring of farm conditions?",
+    "options": [
+      "Weather stations and IoT devices",
+      "Manual observation",
+      "Soil plowing",
+      "Traditional irrigation"
+    ],
+    "answer": "Weather stations and IoT devices",
+    "difficulty": 1,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2706,
+    "question": "Which Agri-Tech solution helps in pest and disease control?",
+    "options": [
+      "Drones for pesticide spraying",
+      "Manual hand spraying",
+      "Crop rotation only",
+      "Traditional composting"
+    ],
+    "answer": "Drones for pesticide spraying",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2707,
+    "question": "Which technology helps farmers analyze soil nutrients?",
+    "options": [
+      "Soil sensors and lab testing kits",
+      "Manual plowing",
+      "Hand watering",
+      "Animal manure only"
+    ],
+    "answer": "Soil sensors and lab testing kits",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2708,
+    "question": "Which Agri-Tech tool helps predict crop yield?",
+    "options": [
+      "Machine learning models and AI algorithms",
+      "Hand counting",
+      "Traditional estimates",
+      "Manual irrigation"
+    ],
+    "answer": "Machine learning models and AI algorithms",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2709,
+    "question": "Which technology enables vertical farming?",
+    "options": [
+      "Hydroponics and controlled environment agriculture",
+      "Traditional soil farming",
+      "Livestock rearing",
+      "Open field irrigation"
+    ],
+    "answer": "Hydroponics and controlled environment agriculture",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2710,
+    "question": "Which Agri-Tech application improves seed quality?",
+    "options": [
+      "Seed genetic modification and treatment",
+      "Manual sowing",
+      "Crop rotation",
+      "Traditional composting"
+    ],
+    "answer": "Seed genetic modification and treatment",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2711,
+    "question": "Which technology helps monitor livestock health?",
+    "options": [
+      "Wearable sensors and RFID tags",
+      "Hand feeding only",
+      "Traditional fencing",
+      "Manual observation"
+    ],
+    "answer": "Wearable sensors and RFID tags",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2712,
+    "question": "Which Agri-Tech tool reduces manual labor in harvesting?",
+    "options": [
+      "Automated harvesters and robotics",
+      "Hand harvesting",
+      "Traditional sickles",
+      "Manual irrigation"
+    ],
+    "answer": "Automated harvesters and robotics",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2713,
+    "question": "Which technology helps detect water stress in crops?",
+    "options": [
+      "Drones with thermal sensors",
+      "Hand watering",
+      "Traditional soil tilling",
+      "Manual fertilizer application"
+    ],
+    "answer": "Drones with thermal sensors",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2714,
+    "question": "Which technology allows automated farm machinery navigation?",
+    "options": [
+      "GPS-based autonomous tractors",
+      "Manual tractors only",
+      "Hand tools",
+      "Livestock-drawn plows"
+    ],
+    "answer": "GPS-based autonomous tractors",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2715,
+    "question": "Which Agri-Tech method improves crop storage and reduces spoilage?",
+    "options": [
+      "Smart cold storage and IoT monitoring",
+      "Open-air storage",
+      "Manual stacking",
+      "Traditional silos only"
+    ],
+    "answer": "Smart cold storage and IoT monitoring",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2716,
+    "question": "Which technology helps in farm data management and decision-making?",
+    "options": [
+      "Farm management software and apps",
+      "Manual notebooks",
+      "Oral communication only",
+      "Hand tools"
+    ],
+    "answer": "Farm management software and apps",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2717,
+    "question": "Which Agri-Tech application helps in climate-smart farming?",
+    "options": [
+      "AI-based weather forecasting",
+      "Manual irrigation",
+      "Crop rotation",
+      "Animal manure application"
+    ],
+    "answer": "AI-based weather forecasting",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2718,
+    "question": "Which technology helps reduce pesticide overuse?",
+    "options": [
+      "Precision spraying using drones",
+      "Hand spraying",
+      "Manual irrigation",
+      "Traditional composting"
+    ],
+    "answer": "Precision spraying using drones",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2719,
+    "question": "Which technology improves greenhouse crop production?",
+    "options": [
+      "Automated climate control and sensors",
+      "Manual watering only",
+      "Traditional soil beds",
+      "Hand pruning"
+    ],
+    "answer": "Automated climate control and sensors",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2720,
+    "question": "Which Agri-Tech method enhances seed germination rate?",
+    "options": [
+      "Seed priming and coating",
+      "Hand sowing",
+      "Manual plowing",
+      "Traditional irrigation"
+    ],
+    "answer": "Seed priming and coating",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2721,
+    "question": "Which technology enables remote farm monitoring?",
+    "options": [
+      "IoT and satellite imagery",
+      "Manual field visits only",
+      "Traditional irrigation",
+      "Hand harvesting"
+    ],
+    "answer": "IoT and satellite imagery",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2722,
+    "question": "Which Agri-Tech solution assists in supply chain tracking?",
+    "options": [
+      "Blockchain technology",
+      "Manual record keeping",
+      "Hand tools",
+      "Traditional weighing scales"
+    ],
+    "answer": "Blockchain technology",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2723,
+    "question": "Which technology reduces water usage in farming?",
+    "options": [
+      "Drip irrigation with IoT control",
+      "Flood irrigation",
+      "Hand watering",
+      "Rain-fed only"
+    ],
+    "answer": "Drip irrigation with IoT control",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2724,
+    "question": "Which Agri-Tech practice improves pest detection accuracy?",
+    "options": [
+      "AI-based image recognition",
+      "Manual inspection only",
+      "Traditional hand tools",
+      "Open field observation"
+    ],
+    "answer": "AI-based image recognition",
+    "difficulty": 2,
+    "topic": "Agri-Tech"
+  },
+  {
+    "id": 2725,
+    "question": "Why is Agri-Tech important for modern agriculture?",
+    "options": [
+      "Enhances productivity, sustainability, and reduces labor",
+      "Only increases manual work",
+      "Reduces crop yield",
+      "Eliminates irrigation"
+    ],
+    "answer": "Enhances productivity, sustainability, and reduces labor",
+    "difficulty": 1,
+    "topic": "Agri-Tech"
+  }
+    ]

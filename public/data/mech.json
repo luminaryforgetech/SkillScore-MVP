@@ -1,0 +1,327 @@
+[
+  {
+    "id": 1501,
+    "question": "What is the primary focus of mechanical engineering?",
+    "options": [
+      "Designing electrical circuits",
+      "Designing and analyzing machines",
+      "Developing software systems",
+      "Studying chemical reactions"
+    ],
+    "answer": "Designing and analyzing machines",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1502,
+    "question": "Which branch of mechanical engineering deals with energy and heat transfer?",
+    "options": [
+      "Thermodynamics",
+      "Mechanics of materials",
+      "Manufacturing",
+      "Mechatronics"
+    ],
+    "answer": "Thermodynamics",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1503,
+    "question": "What does CAD stand for?",
+    "options": [
+      "Computer Aided Design",
+      "Computer Applied Dynamics",
+      "Creative Assembly Design",
+      "Core Automation Development"
+    ],
+    "answer": "Computer Aided Design",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1504,
+    "question": "Which material is commonly used for machine frames?",
+    "options": [
+      "Cast iron",
+      "Rubber",
+      "Plastic",
+      "Glass"
+    ],
+    "answer": "Cast iron",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1505,
+    "question": "What is stress in mechanical engineering?",
+    "options": [
+      "Force per unit area",
+      "Total applied force",
+      "Change in length",
+      "Material weight"
+    ],
+    "answer": "Force per unit area",
+    "difficulty": 2,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1506,
+    "question": "Which law states that energy cannot be created or destroyed?",
+    "options": [
+      "Newton’s First Law",
+      "First Law of Thermodynamics",
+      "Second Law of Thermodynamics",
+      "Hooke’s Law"
+    ],
+    "answer": "First Law of Thermodynamics",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1507,
+    "question": "What is strain?",
+    "options": [
+      "Force per unit area",
+      "Change in length divided by original length",
+      "Total deformation",
+      "Applied load"
+    ],
+    "answer": "Change in length divided by original length",
+    "difficulty": 2,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1508,
+    "question": "Which type of engine is commonly used in cars?",
+    "options": [
+      "Steam engine",
+      "Internal combustion engine",
+      "Jet engine",
+      "Stirling engine"
+    ],
+    "answer": "Internal combustion engine",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1509,
+    "question": "What is the purpose of a bearing?",
+    "options": [
+      "Increase friction",
+      "Reduce friction between moving parts",
+      "Join two shafts",
+      "Store energy"
+    ],
+    "answer": "Reduce friction between moving parts",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1510,
+    "question": "Which process is used to permanently join metal parts?",
+    "options": [
+      "Casting",
+      "Welding",
+      "Machining",
+      "Forging"
+    ],
+    "answer": "Welding",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1511,
+    "question": "What does CNC stand for?",
+    "options": [
+      "Computer Numerical Control",
+      "Computer Network Control",
+      "Central Numerical Code",
+      "Controlled Network Computer"
+    ],
+    "answer": "Computer Numerical Control",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1512,
+    "question": "Which device converts mechanical energy into electrical energy?",
+    "options": [
+      "Motor",
+      "Generator",
+      "Compressor",
+      "Pump"
+    ],
+    "answer": "Generator",
+    "difficulty": 2,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1513,
+    "question": "What is the unit of force?",
+    "options": [
+      "Watt",
+      "Pascal",
+      "Newton",
+      "Joule"
+    ],
+    "answer": "Newton",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1514,
+    "question": "Which manufacturing process involves molten metal poured into a mold?",
+    "options": [
+      "Forging",
+      "Casting",
+      "Machining",
+      "Extrusion"
+    ],
+    "answer": "Casting",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1515,
+    "question": "What is fatigue in materials?",
+    "options": [
+      "Sudden fracture under high load",
+      "Failure under repeated cyclic loading",
+      "Elastic deformation",
+      "Plastic deformation"
+    ],
+    "answer": "Failure under repeated cyclic loading",
+    "difficulty": 3,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1516,
+    "question": "Which law relates stress and strain within elastic limit?",
+    "options": [
+      "Newton’s Law",
+      "Pascal’s Law",
+      "Hooke’s Law",
+      "Bernoulli’s Principle"
+    ],
+    "answer": "Hooke’s Law",
+    "difficulty": 2,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1517,
+    "question": "What is a gear used for?",
+    "options": [
+      "Storing energy",
+      "Transmitting motion and power",
+      "Reducing temperature",
+      "Supporting loads"
+    ],
+    "answer": "Transmitting motion and power",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1518,
+    "question": "Which instrument is used to measure pressure?",
+    "options": [
+      "Thermometer",
+      "Manometer",
+      "Hygrometer",
+      "Tachometer"
+    ],
+    "answer": "Manometer",
+    "difficulty": 2,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1519,
+    "question": "What is the SI unit of power?",
+    "options": [
+      "Joule",
+      "Newton",
+      "Watt",
+      "Pascal"
+    ],
+    "answer": "Watt",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1520,
+    "question": "Which fluid property resists flow?",
+    "options": [
+      "Density",
+      "Viscosity",
+      "Pressure",
+      "Temperature"
+    ],
+    "answer": "Viscosity",
+    "difficulty": 2,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1521,
+    "question": "What is the function of a flywheel?",
+    "options": [
+      "Increase speed",
+      "Store rotational energy",
+      "Reduce friction",
+      "Transmit heat"
+    ],
+    "answer": "Store rotational energy",
+    "difficulty": 2,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1522,
+    "question": "Which process increases the hardness of steel?",
+    "options": [
+      "Annealing",
+      "Normalizing",
+      "Quenching",
+      "Tempering"
+    ],
+    "answer": "Quenching",
+    "difficulty": 3,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1523,
+    "question": "What does HVAC stand for?",
+    "options": [
+      "High Voltage Air Control",
+      "Heating, Ventilation, and Air Conditioning",
+      "Hydraulic Valve and Control",
+      "Heat Velocity and Cooling"
+    ],
+    "answer": "Heating, Ventilation, and Air Conditioning",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1524,
+    "question": "Which machine element absorbs shock and vibration?",
+    "options": [
+      "Spring",
+      "Shaft",
+      "Bearing",
+      "Gear"
+    ],
+    "answer": "Spring",
+    "difficulty": 2,
+    "topic": "Mechanical Engineering"
+  },
+  {
+    "id": 1525,
+    "question": "What is the primary role of mechanical engineers in industry?",
+    "options": [
+      "Design, analyze, and maintain mechanical systems",
+      "Write software applications",
+      "Manage financial systems",
+      "Design electrical grids"
+    ],
+    "answer": "Design, analyze, and maintain mechanical systems",
+    "difficulty": 1,
+    "topic": "Mechanical Engineering"
+  }
+]
